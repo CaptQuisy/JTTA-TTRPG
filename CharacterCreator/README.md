@@ -1,4 +1,4 @@
-# JTTA Character Creator 1.5
+# JTTA Character Creator 1.6
 
 Extract the entire ZIP, then open `index.html` in a modern browser. No server, installation, internet connection, or third-party dependencies are required. Keep the folders together. For GitHub Pages, publish the folder unchanged and link to its index.html.
 

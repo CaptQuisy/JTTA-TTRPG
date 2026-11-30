@@ -5,7 +5,7 @@
 - **Character Creator**
   - [Read Me](CharacterCreator/README.md)
   - [Online Character Creator](CharacterCreator/JTTA-Character-Creator/index.html ':ignore :target= blank')
-  - [Download Offline Character Creator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-Character-Creator-v1.2.zip ':ignore')
+  - [Download Offline Character Creator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-Character-Creator-v1.6.zip ':ignore')
     
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)

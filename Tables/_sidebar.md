@@ -26,7 +26,7 @@
   - [Vehicles](Vehicles/03.4-Vehicles.md)
  
 - **Character Creator**
-  - [Start Here](CharacterCreator/README-v1.2.md)
+  - [Start Here](CharacterCreator/README.md)
         
 - **Adventures**
   - [WW2 D-Day Broken Causeway](Adventures/WW2/BrokenCausewaySummary.md)

@@ -19,7 +19,7 @@
   - [Tables](Tables/Tables.md)
  
 - **Character Creator**
-  - [Start Here](CharacterCreator/README-v1.2.md)
+  - [Start Here](CharacterCreator/README.md)
     
 - **Additional Information**
   - [Licensing](Credits-and-Legal.md)

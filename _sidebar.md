@@ -3,7 +3,7 @@
   - [Welcome to Journey Through The Ages](01.0-Welcome-to-Journey-Through-The-Ages.md)
  
 - **Character Creator**
-  - [Start Here](CharacterCreator/README-v1.2.md)
+  - [Start Here](CharacterCreator/README.md)
       
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)

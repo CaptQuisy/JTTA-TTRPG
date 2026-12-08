@@ -1,314 +1,9 @@
-<!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>JTTA NPC Generator v4.0</title>
+// JTTA NPC Generator — reference data
+// Loaded before app.js.
 
-    <!-- Styles -->
-    <style>
-        /* Base styles and page layout */
-        * {
-            box-sizing: border-box;
-        }
+const split = s => s.split('|');
 
-        body {
-            margin: 0;
-            background: #e9e5dc;
-            color: #252b2b;
-            font: 16px system-ui,sans-serif;
-        }
-
-        header {
-            background: #243638;
-            color: #fff;
-            padding: 30px max(5%,calc((100% - 1150px)/2));
-            border-bottom: 5px solid #b58a48;
-        }
-
-        h1 {
-            margin: 5px 0;
-            font-family: Georgia,serif;
-            font-size: 34px;
-        }
-
-        header p {
-            margin: 5px 0;
-            color: #d4dedb;
-        }
-
-        main {
-            max-width: 1150px;
-            margin: auto;
-            padding: 22px;
-        }
-
-        section,article {
-            background: #fffdf7;
-            border: 1px solid #cfc9bc;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 16px;
-        }
-
-        .controls {
-            display: grid;
-            grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
-            gap: 14px;
-        }
-
-        /* Form controls */
-        label {
-            display: block;
-            font-size: 13px;
-            font-weight: bold;
-        }
-
-        select,input,button {
-            font: inherit;
-            padding: 10px;
-            border: 1px solid #aaa;
-            border-radius: 5px;
-        }
-
-        select,input {
-            width: 100%;
-            background: white;
-            margin-top: 5px;
-        }
-
-        button {
-            cursor: pointer;
-            background: #304e4d;
-            color: white;
-            border: 0;
-        }
-
-        button.secondary {
-            background: #e5e3da;
-            color: #263535;
-        }
-
-        button:hover {
-            filter: brightness(.9);
-        }
-
-        .actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 18px;
-        }
-
-        /* NPC cards and results */
-        #results {
-            display: grid;
-            grid-template-columns: repeat(auto-fit,minmax(min(100%,340px),1fr));
-            gap: 16px;
-        }
-
-        article {
-            margin: 0;
-            break-inside: avoid;
-        }
-
-        h2 {
-            font: bold 25px Georgia;
-            margin: 0 0 5px;
-        }
-
-        h3 {
-            font-size: 14px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 5px;
-            margin: 18px 0 8px;
-        }
-
-        .muted,small {
-            color: #626962;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(6,1fr);
-            gap: 4px;
-            text-align: center;
-        }
-
-        .stats div {
-            background: #e8eeea;
-            padding: 8px 2px;
-            font-size: 12px;
-        }
-
-        .stats b {
-            display: block;
-            font-size: 23px;
-        }
-
-        p {
-            margin: 7px 0;
-            line-height: 1.45;
-        }
-
-        .tag {
-            color: #88612c;
-            font-weight: bold;
-            font-size: 12px;
-            letter-spacing: 1px;
-        }
-
-        /* Wound tracker */
-        .wounds {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-
-        .wounds input {
-            width: 16px;
-            margin: 4px 2px;
-            accent-color: #304e4d;
-        }
-
-        details {
-            margin-top: 12px;
-        }
-
-        /* Print layout */
-        @media print {
-            header {
-                background: white;
-                color: black;
-                padding: 0;
-            }
-
-            header p,.controls,.actions,details,.no-print {
-                display: none !important;
-            }
-
-            main {
-                padding: 0;
-            }
-
-            section {
-                display: none;
-            }
-
-            body {
-                background: white;
-            }
-
-            #results {
-                display: block;
-            }
-
-            article {
-                margin-bottom: 12px;
-            }
-
-        }
-    </style>
-</head>
-<body>
-    <!-- Generator interface -->
-        <header>
-            <div class="tag" style="color:#e5c28b">GAME MASTER TOOLKIT</div>
-            <h1>Journeys Through the Ages</h1>
-            <p>Random Non-Player Character Generator</p>
-        </header>
-        <main>
-            <section>
-                <div class="controls">
-                    <label>
-                        Time period
-                        <select id="era"></select>
-                    </label>
-                    <label>
-                        NPC type
-                        <select id="type">
-                            <option>Any</option>
-                            <option>Civilian</option>
-                            <option>Specialist</option>
-                            <option>Combatant</option>
-                        </select>
-                    </label>
-                    <label>
-                        Rules format
-                        <select id="format">
-                            <option>Fixed-rating opponent</option>
-                            <option>Full character</option>
-                            <option>Narrative only</option>
-                        </select>
-                    </label>
-                    <label>
-                        Competence
-                        <select id="tier">
-                            <option>Random</option>
-                            <option>Novice</option>
-                            <option>Regular</option>
-                            <option>Veteran</option>
-                            <option>Elite</option>
-                        </select>
-                    </label>
-                    <label>
-                        Gender
-                        <select id="gender">
-                            <option>Random</option>
-                            <option>Male</option>
-                            <option>Female</option>
-                        </select>
-                    </label>
-                    <label>
-                        Name culture
-                        <select id="culture">
-                            <option value="auto">Era-based random</option>
-                            <option value="global">Worldwide random</option>
-                        </select>
-                    </label>
-                    <label>
-                        Include Hindrances
-                        <select id="hindrance">
-                            <option value="0">None</option>
-                            <option value="1">One Level 1 Hindrance</option>
-                            <option value="2">Two Level 1 Hindrances</option>
-                            <option value="major">One Level 2 Hindrance</option>
-                            <option value="random">Random</option>
-                        </select>
-                    </label>
-                    <label>
-                        Edge Point allocation
-                        <select id="edgeAllocation">
-                            <option value="random">Random — new Edges or upgrades</option>
-                            <option value="new">Prefer additional Edges</option>
-                            <option value="upgrade">Prefer upgrading existing Edges</option>
-                        </select>
-                    </label>
-                    <label>
-                        Number of NPCs
-                        <input id="count" max="20" min="1" type="number" value="1"/>
-                    </label>
-                </div>
-                <div class="actions">
-                    <button id="generate">Generate NPCs</button>
-                    <button class="secondary" id="copy">Copy all</button>
-                    <button class="secondary" id="save">Export text</button>
-                    <button class="secondary" onclick="window.print()">Print / PDF</button>
-                </div>
-                <details>
-                    <summary>Rules assumptions and customization</summary>
-                    <p>Rules source: JTTA repository snapshot 2026-11-20, Character Creation, Backgrounds, Skills, Edges, Wounds and Opponents. Human wound slots: RES / 2 / 1 / 1, overriding suggested opponent profiles. Full characters are Experience Level 1 with 13 Attribute points, 3 Background Skill Points, 7 general Skill Points and one base Edge Point. Competence influences skill allocation preferences, not experience level. Optional Hindrances grant one Edge Point per level (maximum two). Fragile Physique Level 2 is excluded to preserve the required RES Minor Wound slots. Fixed-rating and narrative cards display traits for GM interpretation; ratings are not automatically modified. Edge and Hindrance details requiring a specific choice are left to the GM. Fixed ratings are suggested GM values; Conditions modify player dice pools, not ratings. Equipment is descriptive and starting Wealth is GM-determined. Names use selectable regional pools and era-based defaults; historical naming is approximate. Equipment includes 3–6 distinct personal items plus a weapon for combatants. All card text can be edited; editing RES manually does not rebuild wound slots.</p>
-                </details>
-            </section>
-            <div class="muted no-print" id="status" role="status"></div>
-            <div id="results"></div>
-        </main>
-
-    <!-- Application logic -->
-    <script>
-        // ERA DATA
+// ERA DATA
         const data = [
             ['Age of Piracy (1650–1730)', 'Dockworker|Tavern keeper|Merchant|Fisher', 'Ship surgeon|Navigator|Carpenter|Cartographer', 'Pirate|Privateer|Marine|Guard', 'Cutlass|Flintlock pistol|Musket', 'Lantern|Compass|Rope|Sea chart|Pocket knife|Tinderbox|Waxed canvas|Sewing kit|Tin cup|Pipe|Coins|Letter of passage|Spyglass|Fishing line|Whetstone|Sack|Quill and ink|Trade beads|Wooden comb'],
             ['American Revolution (1775–1783)', 'Farmer|Innkeeper|Printer|Merchant', 'Surveyor|Physician|Blacksmith|Courier', 'Militiaman|Regular soldier|Scout|Officer', 'Musket|Bayonet|Saber', 'Powder horn|Canteen|Map|Bedroll|Flint and steel|Tin cup|Blanket|Sewing kit|Pocket knife|Dispatch pouch|Quill and ink|Salt pork|Wool coat|Lantern|Coins|Tobacco pouch|Compass|Bread ration|Leather gloves'],
@@ -327,7 +22,6 @@
             ['Post-Apocalyptic', 'Settler|Scavenger|Trader|Farmer', 'Mechanic|Healer|Water technician|Engineer', 'Raider|Militia guard|Hunter|Scout', 'Improvised club|Hunting rifle|Knife', 'Water filter|Salvage bag|Rope|Multitool|Canteen|Dried food|Tarp|Duct tape|Scrap wire|Work gloves|Dust mask|Spare batteries|Hand-crank radio|Blanket|Fishing line|Needle and thread|Soap|Tin cup|Repair patches'],
             ['Near-Future Science Fiction', 'Spacer|Dockworker|Colonist|Corporate clerk', 'Systems engineer|Ship medic|Pilot|Robotics technician', 'Marine|Corporate security|Mercenary|Station guard', 'Service pistol|Carbine|Shock baton', 'Hand terminal|Suit patch kit|Comms unit|Diagnostic scanner|Personal ID chip|Portable battery|Water recycler bottle|Emergency oxygen mask|Magnetic tool pouch|Insulated gloves|Pressure gauge|Data storage module|Medical scanner|Emergency beacon|Thermal blanket|Cable ties|Spare seals|Filter cartridge|Ration pack']
         ];
-        const $ = id => document.getElementById(id), pick = a => a[Math.floor(Math.random() * a.length)], split = s => s.split('|'), roll = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
         // NAME TABLES
         // Regional name pools. East Asian names use family-name-first order.
         const namePools = {
@@ -427,22 +121,6 @@
             Object.keys(namePools).map((_, i) => i),
             Object.keys(namePools).map((_, i) => i)
         ];
-        function generateName(gender, eraIndex) {
-            const cultures = Object.keys(namePools);
-            const selected = $('culture').value;
-            const culture = selected === 'auto' ? cultures[pick(eraCultures[eraIndex])] :
-                selected === 'global' ? pick(cultures) : selected;
-            const pool = namePools[culture];
-            const given = pick(pool[gender]);
-            let family = pick(pool.family);
-            if (gender === 'Female' && culture === 'Russian') family += 'a';
-            if (gender === 'Female' && culture === 'Polish' && family.endsWith('ski')) family = family.slice(0,-1) + 'a';
-            return ['Chinese','Japanese','Korean','Vietnamese'].includes(culture) ? family + ' ' + given : given + ' ' + family;
-        }
-        Object.keys(namePools).forEach(c => $('culture').add(new Option(c, c)));
-        $('era').add(new Option('Random era', 'random'));
-        data.forEach((d, i) => $('era').add(new Option(d[0], i)));
-        $('era').value = '7';
         // BACKGROUND AND EDGE RULES
         const backgrounds = {
             "Athlete": ["Athletics", "Close Combat", "Finesse"],
@@ -808,584 +486,329 @@
             'Technology',
             'Vehicle'
         ];
-        // OCCUPATION MAPPING
-        function backgroundFor(role, type) {
-            const rules = [
-                [/medic|doctor|physician|surgeon|healer|paramedic/i, 'Physician'],
-                [/pilot|driver|teamster/i, 'Pilot/Driver'],
-                [/scientist|researcher/i, 'Scientist'],
-                [/professor|archaeologist|lawyer|analyst|cartographer|cryptographer/i, 'Scholar'],
-                [/mechanic|engineer|technician|operator|gunsmith/i, 'Technician'],
-                [/police|sheriff|deputy|detective|federal agent/i, 'Law Enforcement'],
-                [/pirate|outlaw|gangster|criminal|raider/i, 'Criminal'],
-                [/smuggler|bootlegger/i, 'Smuggler'],
-                [/bounty hunter/i, 'Bounty Hunter'],
-                [/merchant|shopkeeper|trader|businessperson/i, 'Merchant'],
-                [/journalist|reporter/i, 'Journalist'],
-                [/teacher/i, 'Teacher'],
-                [/singer/i, 'Entertainer'],
-                [/socialite/i, 'Socialite'],
-                [/diplomat|clerk|official/i, 'Official'],
-                [/navigator|fisher|spacer/i, 'Sailor'],
-                [/explorer|tracker|hunter|survivalist|scout/i, 'Explorer'],
-                [/carpenter|blacksmith|printer/i, 'Artisan'],
-                [/refugee|scavenger/i, 'Drifter']
-            ];
-            return rules.find(([r]) => r.test(role))?.[1] || (type === 'Combatant' ? 'Soldier/Mercenary' : type === 'Specialist' ? 'Technician' : 'Laborer');
-        }
-        // SKILL ALLOCATION
-        function buildSkills(bg, t) {
-            const ranks = Object.fromEntries(basic.map(k => [k, 1])), spent = {};
-            const pool = backgrounds[bg];
-            for (let i = 0; i < 3; i++) {
-                const k = pick(pool.filter(k => (spent[k] || 0) < 2));
-                spent[k] = (spent[k] || 0) + 1;
-                ranks[k]++;
-            }
-            for (let i = 0; i < 7; i++) {
-                const available = basic.filter(k => ranks[k] < 5);
-                const favored = pool.filter(k => ranks[k] < 5);
-                const k = pick(t >= 2 && favored.length && Math.random() < 0.75 ? favored : available);
-                ranks[k]++;
-            }
-            return Object.entries(ranks);
-        }
-        // Select distinct inventory items without replacement.
-        function sampleItems(items, count) {
-            const pool = [...new Set(items)];
-            const result = [];
-            while (pool.length && result.length < count) {
-                result.push(pool.splice(roll(0, pool.length - 1), 1)[0]);
-            }
-            return result;
-        }
-        // EDGE POINT ALLOCATION
-        function buildTraits(mode, allocation) {
-            if (mode === 'random') mode = pick(['0', '1', '2', 'major']);
-            const hindrances = [];
-            const levels = mode === 'major' ? [2] : mode === '2' ? [1, 1] : mode === '1' ? [1] : [];
-            for (const level of levels) {
-                const choices = Object.keys(hindranceRules).filter(name =>
-                    !hindrances.some(h => h.name === name) &&
-                    !(level === 2 && name === 'Fragile Physique'));
-                hindrances.push({ name: pick(choices), level });
-            }
-            const points = 1 + levels.reduce((a, b) => a + b, 0);
-            const edges = [];
-            for (let i = 0; i < points; i++) {
-                const upgrades = edges.filter(e => e.level === 1);
-                const upgrade = upgrades.length && (allocation === 'upgrade' ||
-                    (allocation === 'random' && Math.random() < 0.5));
-                if (upgrade) {
-                    pick(upgrades).level = 2;
-                } else {
-                    const choices = Object.keys(edgeRules).filter(name => !edges.some(e => e.name === name));
-                    edges.push({ name: pick(choices), level: 1 });
-                }
-            }
-            return { edges, hindrances, points };
-        }
-        // NPC GENERATION
-        function make() {
-            const d = $('era').value === 'random' ? pick(data) : data[+$('era').value];
-            const type = $('type').value === 'Any' ? pick(['Civilian', 'Specialist', 'Combatant']) : $('type').value;
-            const role = pick(split(d[1 + ['Civilian', 'Specialist', 'Combatant'].indexOf(type)]));
-            const tier = $('tier').value === 'Random' ? pick(['Novice', 'Regular', 'Regular', 'Veteran', 'Elite']) : $('tier').value;
-            const t = ['Novice', 'Regular', 'Veteran', 'Elite'].indexOf(tier);
-            const gender = $('gender').value === 'Random' ? pick(['Male', 'Female']) : $('gender').value;
-            let a = [
-                2,
-                2,
-                2,
-                2,
-                2,
-                2
-            ];
-            a[type === 'Combatant' ? 1 : type === 'Specialist' ? 3 : 5]++;
-            for (let i = 0; i < 3; i++) {
-                let x = roll(0, 5), y = roll(0, 5);
-                if (x !== y && a[x] > 1 && a[y] < 4) {
-                    a[x]--;
-                    a[y]++;
-                }
-            }
-            const background = backgroundFor(role, type);
-            const skills = buildSkills(background, t);
-            const traits = buildTraits($('hindrance').value, $('edgeAllocation').value);
-            const format = $('format').value;
-            const n = {
-                name: generateName(gender, data.indexOf(d)),
-                era: d[0],
-                role,
-                type,
-                tier,
-                gender,
-                age: roll(19, 65),
-                background,
-                ...traits,
-                a,
-                format,
-                skills,
-                ratings: [Math.min(5, 2 + t), Math.min(5, 2 + t), Math.min(5, 1 + t), Math.min(5, Math.max(1, t + a[4] - 1)), Math.min(5, Math.max(1, t + a[5] - 1))],
-                wounds: [a[2], 2, 1, 1],
-                appearance: pick([
-                    "Weathered face",
-                    "Immaculate clothing",
-                    "Noticeable limp",
-                    "Tired eyes",
-                    "Calloused hands",
-                    "Distinctive scar",
-                    "Untidy hair",
-                    "Carefully maintained clothing",
-                    "Broad shoulders",
-                    "Slender build",
-                    "Stocky build",
-                    "Tall and lanky",
-                    "Short and sturdy",
-                    "Freckled cheeks",
-                    "Deep-set eyes",
-                    "Prominent nose",
-                    "Crooked smile",
-                    "Silver-streaked hair",
-                    "Close-cropped hair",
-                    "Long braided hair",
-                    "Receding hairline",
-                    "Bushy eyebrows",
-                    "Clean-shaven face",
-                    "Neatly trimmed beard",
-                    "Unkempt beard",
-                    "Sunburned nose",
-                    "Wind-chapped skin",
-                    "Ink-stained fingers",
-                    "Grease-stained sleeves",
-                    "Dusty boots",
-                    "Patched clothing",
-                    "Brightly colored scarf",
-                    "Plain practical dress",
-                    "Elegant posture",
-                    "Rounded shoulders",
-                    "Restless hands",
-                    "Measured gait",
-                    "Quick purposeful stride",
-                    "Quiet voice",
-                    "Booming voice",
-                    "Distinctive laugh",
-                    "Carefully polished footwear",
-                    "Worn travel bag",
-                    "Unusual jewelry",
-                    "Family keepsake worn openly",
-                    "Mismatched clothing",
-                    "Piercing gaze",
-                    "Warm smile",
-                    "Nervous smile",
-                    "Rough hands",
-                    "Smooth complexion",
-                    "Angular face",
-                    "Round face",
-                    "High cheekbones",
-                    "Tightly curled hair",
-                    "Loose wavy hair",
-                    "Sleeves rolled up",
-                    "Always looks freshly groomed"
-                ]),
-                personality: pick([
-                    "Cautious",
-                    "Blunt",
-                    "Cheerful",
-                    "Suspicious",
-                    "Idealistic",
-                    "Pragmatic",
-                    "Proud",
-                    "Soft-spoken",
-                    "Impatient",
-                    "Compassionate",
-                    "Generous",
-                    "Stubborn",
-                    "Meticulous",
-                    "Impulsive",
-                    "Patient",
-                    "Dry-witted",
-                    "Sarcastic",
-                    "Sentimental",
-                    "Competitive",
-                    "Reserved",
-                    "Talkative",
-                    "Diplomatic",
-                    "Skeptical",
-                    "Trusting",
-                    "Inventive",
-                    "Resourceful",
-                    "Methodical",
-                    "Adventurous",
-                    "Cynical",
-                    "Optimistic",
-                    "Pessimistic",
-                    "Loyal",
-                    "Independent",
-                    "Protective",
-                    "Forgiving",
-                    "Vindictive",
-                    "Ambitious",
-                    "Humble",
-                    "Flamboyant",
-                    "Frugal",
-                    "Extravagant",
-                    "Curious",
-                    "Dutiful",
-                    "Playful",
-                    "Solemn",
-                    "Tactful",
-                    "Outspoken",
-                    "Adaptable",
-                    "Traditional",
-                    "Rebellious",
-                    "Easygoing",
-                    "Intense",
-                    "Absent-minded",
-                    "Observant",
-                    "Decisive",
-                    "Indecisive",
-                    "Secretive",
-                    "Honorable",
-                    "Opportunistic",
-                    "Inquisitive"
-                ]),
-                motivation: pick([
-                    "Protect family",
-                    "Pay off a debt",
-                    "Earn respect",
-                    "Find a missing friend",
-                    "Escape a dangerous obligation",
-                    "Secure a better future",
-                    "Expose corruption",
-                    "Keep a promise",
-                    "Restore family reputation",
-                    "Find a lost heirloom",
-                    "Win a rivalry",
-                    "Retire in comfort",
-                    "Learn a rare craft",
-                    "Make a discovery",
-                    "Reunite with a sibling",
-                    "Repay a kindness",
-                    "Protect a community",
-                    "Find a mentor",
-                    "Train a successor",
-                    "Gain independence",
-                    "Start a business",
-                    "Recover stolen property",
-                    "Clear an accusation",
-                    "Solve an old mystery",
-                    "Preserve a tradition",
-                    "Build a lasting legacy",
-                    "Prove a theory",
-                    "Seek adventure",
-                    "Find a safe home",
-                    "Win public recognition",
-                    "Earn a promotion",
-                    "Fulfill a family obligation",
-                    "Keep a business afloat",
-                    "Reconcile with an old friend",
-                    "Find a new purpose",
-                    "Protect a valuable resource",
-                    "Deliver an important message",
-                    "Escape an unhappy arrangement",
-                    "Secure passage elsewhere",
-                    "Find a trustworthy partner",
-                    "Learn the truth about a disappearance",
-                    "Prevent a feud",
-                    "Help a struggling apprentice",
-                    "Recover a lost fortune",
-                    "Make amends",
-                    "Protect a witness",
-                    "Win a competition",
-                    "Complete an unfinished project",
-                    "Find a missing relative",
-                    "Document a historic event",
-                    "Establish a new settlement",
-                    "Restore a damaged landmark",
-                    "Obtain a rare book",
-                    "Gain the trust of a rival"
-                ]),
-                attitude: pick([
-                    "Friendly",
-                    "Neutral",
-                    "Neutral",
-                    "Wary",
-                    "Hostile",
-                    "Welcoming",
-                    "Polite but distant",
-                    "Businesslike",
-                    "Guardedly helpful",
-                    "Openly distrustful",
-                    "Dismissive",
-                    "Curious about the party",
-                    "Impressed",
-                    "Unimpressed",
-                    "Reluctantly cooperative",
-                    "Eager to impress",
-                    "Protective",
-                    "Intimidated",
-                    "Amused",
-                    "Annoyed",
-                    "Resentful",
-                    "Respectful",
-                    "Patronizing",
-                    "Indifferent",
-                    "Sympathetic",
-                    "Apologetic",
-                    "Defensive",
-                    "Flirtatious",
-                    "Competitive",
-                    "Anxious to leave",
-                    "Suspicious of strangers",
-                    "Cautiously optimistic",
-                    "Openly argumentative",
-                    "Interested in bargaining",
-                    "Waiting for an introduction",
-                    "Quietly supportive",
-                    "Testing the party’s intentions",
-                    "Overly familiar",
-                    "Formally courteous",
-                    "Seeking reassurance"
-                ]),
-                secret: pick([
-                    "Owes a dangerous person a favor",
-                    "Conceals a past failure",
-                    "Knows a useful local rumor",
-                    "Protects someone wanted by authorities",
-                    "Has a hidden source of income",
-                    "Is considering leaving their occupation",
-                    "Has no significant secret",
-                    "Uses an assumed name",
-                    "Cannot read an important document",
-                    "Has inherited an unexpected debt",
-                    "Keeps a hidden diary",
-                    "Has a secret admirer",
-                    "Is estranged from family",
-                    "Has a concealed inheritance",
-                    "Was falsely accused years ago",
-                    "Knows a hidden route",
-                    "Has a second occupation",
-                    "Has promised help to a rival",
-                    "Is protecting a family reputation",
-                    "Has misplaced a valuable object",
-                    "Knows who forged a document",
-                    "Has a private agreement with a merchant",
-                    "Is planning to move away",
-                    "Has an unclaimed reward",
-                    "Recognizes a stolen heirloom",
-                    "Is hiding a failed business",
-                    "Has witnessed an official taking a bribe",
-                    "Knows a witness who disappeared",
-                    "Has a disputed claim to property",
-                    "Secretly supports a charitable cause",
-                    "Has been receiving anonymous letters",
-                    "Is searching for a missing sibling",
-                    "Has a concealed talent",
-                    "Has exaggerated past achievements",
-                    "Is keeping someone else’s confidence",
-                    "Has a hidden cache of supplies",
-                    "Has been offered a suspicious job",
-                    "Knows a local legend is false",
-                    "Is secretly writing a memoir",
-                    "Has a longstanding feud",
-                    "Has a forgotten obligation",
-                    "Has discovered an error in official records",
-                    "Is quietly saving for an escape",
-                    "Has a valuable map",
-                    "Is being impersonated",
-                    "Has an unexpected benefactor",
-                    "Has a private reason to avoid a particular place"
-                ]),
-                hook: pick([
-                    "Offers information in exchange for help",
-                    "Needs an escort to safety",
-                    "Recognizes someone in the party",
-                    "Has witnessed a suspicious event",
-                    "Can introduce a useful contact",
-                    "Has a dispute with a local rival",
-                    "Requests help locating a missing parcel",
-                    "Offers a reward for finding a lost heirloom",
-                    "Needs a neutral witness to a meeting",
-                    "Asks the party to deliver a sealed letter",
-                    "Offers shelter in exchange for a favor",
-                    "Needs help settling a disputed inheritance",
-                    "Has found an unfamiliar symbol",
-                    "Wants an independent opinion on a strange discovery",
-                    "Can arrange transportation for a price",
-                    "Requests help finding a missing apprentice",
-                    "Has received a puzzling invitation",
-                    "Needs assistance repairing essential equipment",
-                    "Offers a map with a missing section",
-                    "Knows of an abandoned building worth investigating",
-                    "Asks the party to identify a mysterious visitor",
-                    "Needs someone to verify an alibi",
-                    "Offers introductions to a professional guild",
-                    "Wants help returning borrowed property",
-                    "Has discovered a false entry in a ledger",
-                    "Needs help negotiating a truce",
-                    "Offers a job with unclear terms",
-                    "Requests help recovering a stolen document",
-                    "Has a message meant for someone else",
-                    "Wants protection during a public meeting",
-                    "Offers access to restricted records with permission",
-                    "Has found evidence of a family connection",
-                    "Needs a guide through unfamiliar territory",
-                    "Wants help locating an old friend",
-                    "Offers a rare item in trade",
-                    "Has overheard a troubling conversation",
-                    "Needs help finding a trustworthy courier",
-                    "Asks the party to investigate a missing shipment",
-                    "Has a deadline to fulfill a promise",
-                    "Needs a replacement for an absent colleague",
-                    "Offers a temporary place to work",
-                    "Wants help organizing a rescue",
-                    "Has a disputed account of a recent event",
-                    "Needs assistance identifying an unusual object",
-                    "Can provide a useful local introduction",
-                    "Requests help recovering a lost animal",
-                    "Has discovered a concealed room",
-                    "Wants someone to investigate a recurring disturbance",
-                    "Needs help protecting a community resource",
-                    "Offers a clue to an unresolved mystery",
-                    "Has been asked to meet an unknown benefactor"
-                ]),
-                gear: sampleItems(split(d[5]), roll(3, 6))
-            };
-            if (type === 'Combatant')
-                n.gear.unshift(pick(split(d[4])));
-            n.gear = [...new Set(n.gear)];
-            return n;
-        }
-        // DOM HELPERS
-        function el(tag, txt, parent) {
-            const e = document.createElement(tag);
-            if (txt !== undefined)
-                e.textContent = txt;
-            if (parent)
-                parent.append(e);
-            return e;
-        }
-        function line(p, k, v) {
-            const e = el('p', undefined, p);
-            el('strong', k + ': ', e);
-            el('span', v, e);
-        }
-        // NPC CARD RENDERING
-        function render(n) {
-            const p = el('article', undefined, $('results'));
-            p.contentEditable = 'true';
-            p.spellcheck = false;
-            el('div', n.era, p).className = 'tag';
-            el('h2', n.name, p);
-            el('p', `${n.role} • ${n.tier} • ${n.gender}, ${n.age}`, p).className = 'muted';
-            el('h3', 'Character profile', p);
-            for (const [k, v] of [['Appearance', n.appearance], ['Personality', n.personality], ['Motivation', n.motivation], ['Initial attitude', n.attitude], ['Secret', n.secret], ['Adventure hook', n.hook]])
-                line(p, k, v);
-            if (n.format === 'Full character') {
-                el('h3', 'Attributes & skills', p);
-                line(p, 'Background', n.background);
-                line(p, 'Experience Level', 1);
-                const s = el('div', undefined, p);
-                s.className = 'stats';
-                ['STR', 'DEX', 'RES', 'INT', 'ACT', 'PRS'].forEach((k, i) => {
-                    const x = el('div', k, s);
-                    el('b', n.a[i], x);
-                });
-                line(p, 'Basic Skills', n.skills.map(x => x.join(' ')).join(', '));
-                line(p, 'Starting Wealth', 'GM determines');
-            }
-            if (n.format === 'Fixed-rating opponent') {
-                el('h3', 'Fixed opponent ratings', p);
-                ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(p, k, (i === 1 && (n.type !== 'Combatant' || !n.gear.some(g => /rifle|musket|pistol|gun|carbine|revolver/i.test(g)))) ? '—' : n.ratings[i]));
-                line(p, 'RES (wound capacity)', n.a[2]);
-                line(p, 'Size', 'Normal');
-                line(p, 'Speed', 'Average (30 ft)');
-                line(p, 'Close Combat weapon', n.gear.find(g => /cutlass|saber|bayonet|club|knife|baton/i.test(g)) || 'Unarmed');
-                el('small', 'Conditions adjust player dice pools, not these ratings.', p);
-            }
-            el('h3', 'Edges & Hindrances', p);
-            line(p, 'Edge Points', n.points);
-            for (const e of n.edges) {
-                const rule = edgeRules[e.name];
-                line(p, e.name + ' — Level ' + e.level, rule[e.level] + (rule.note ? ' ' + rule.note : ''));
-            }
-            if (!n.hindrances.length) line(p, 'Hindrances', 'None');
-            for (const h of n.hindrances) {
-                line(p, h.name + ' — Level ' + h.level, hindranceRules[h.name][h.level]);
-            }
-            if (n.format !== 'Full character') {
-                el('small', 'GM interprets these traits in this format; fixed ratings remain unchanged.', p);
-            }
-            if (n.format !== 'Narrative only') {
-                el('h3', 'Wound slots', p);
-                const w = el('div', undefined, p);
-                w.className = 'wounds';
-                ['Minor', 'Serious', 'Critical', 'Lethal'].forEach((k, i) => {
-                    const x = el('div', undefined, w);
-                    el('div', k, x);
-                    for (let j = 0; j < n.wounds[i]; j++) {
-                        const c = el('input', undefined, x);
-                        c.type = 'checkbox';
-                        c.contentEditable = 'false';
-                        c.setAttribute('aria-label', k + ' wound ' + (j + 1));
-                        c.onchange = () => c.setAttribute('data-mark', c.checked ? 'X' : 'O');
-                    }
-                });
-            }
-            el('h3', 'Equipment', p);
-            el('p', n.gear.join(', '), p);
-        }
-        // BATCH GENERATION
-        function generate() {
-            $('results').replaceChildren();
-            const count = Math.max(1, Math.min(20, Math.floor(Number($('count').value) || 1)));
-            $('count').value = count;
-            for (let i = 0; i < count; i++)
-                render(make());
-            $('status').textContent = count + ' NPC' + (count === 1 ? '' : 's') + ' generated. Click any card text to edit.';
-        }
-        // TEXT EXPORT
-        function output() {
-            return [...$('results').children].map(a => {
-                const c = a.cloneNode(true);
-                c.querySelectorAll('input').forEach(x => x.replaceWith(x.getAttribute('data-mark') === 'X' ? '[X]' : '[ ]'));
-                c.style.position = "absolute";
-                c.style.left = "-10000px";
-                document.body.append(c);
-                const text = c.innerText;
-                c.remove();
-                return text;
-            }).join('\n\n--------------------\n\n');
-        }
-        // EVENT HANDLERS
-        $('generate').onclick = generate;
-        $('copy').onclick = async () => {
-            try {
-                await navigator.clipboard.writeText(output());
-                $('status').textContent = 'Copied NPCs.';
-            }
-            catch (e) {
-                const t = el('textarea', undefined, document.body);
-                t.value = output();
-                t.select();
-                const ok = document.execCommand('copy');
-                t.remove();
-                $('status').textContent = ok ? 'Copied NPCs.' : 'Copy unavailable; use Export text.';
-            }
-        };
-        $('save').onclick = () => {
-            const u = URL.createObjectURL(new Blob([output()], {
-                type: 'text/plain'
-            }));
-            const a = el('a', undefined, document.body);
-            a.href = u;
-            a.download = 'JTTA_NPCs.txt';
-            a.click();
-            a.remove();
-            setTimeout(() => URL.revokeObjectURL(u), 1000);
-        };
-        generate();
-    </script>
-</body>
-</html>
+        
+// NARRATIVE TABLES
+const narrativeTables = {
+    appearance: [
+        "Weathered face",
+        "Immaculate clothing",
+        "Noticeable limp",
+        "Tired eyes",
+        "Calloused hands",
+        "Distinctive scar",
+        "Untidy hair",
+        "Carefully maintained clothing",
+        "Broad shoulders",
+        "Slender build",
+        "Stocky build",
+        "Tall and lanky",
+        "Short and sturdy",
+        "Freckled cheeks",
+        "Deep-set eyes",
+        "Prominent nose",
+        "Crooked smile",
+        "Silver-streaked hair",
+        "Close-cropped hair",
+        "Long braided hair",
+        "Receding hairline",
+        "Bushy eyebrows",
+        "Clean-shaven face",
+        "Neatly trimmed beard",
+        "Unkempt beard",
+        "Sunburned nose",
+        "Wind-chapped skin",
+        "Ink-stained fingers",
+        "Grease-stained sleeves",
+        "Dusty boots",
+        "Patched clothing",
+        "Brightly colored scarf",
+        "Plain practical dress",
+        "Elegant posture",
+        "Rounded shoulders",
+        "Restless hands",
+        "Measured gait",
+        "Quick purposeful stride",
+        "Quiet voice",
+        "Booming voice",
+        "Distinctive laugh",
+        "Carefully polished footwear",
+        "Worn travel bag",
+        "Unusual jewelry",
+        "Family keepsake worn openly",
+        "Mismatched clothing",
+        "Piercing gaze",
+        "Warm smile",
+        "Nervous smile",
+        "Rough hands",
+        "Smooth complexion",
+        "Angular face",
+        "Round face",
+        "High cheekbones",
+        "Tightly curled hair",
+        "Loose wavy hair",
+        "Sleeves rolled up",
+        "Always looks freshly groomed"
+    ],
+    personality: [
+        "Cautious",
+        "Blunt",
+        "Cheerful",
+        "Suspicious",
+        "Idealistic",
+        "Pragmatic",
+        "Proud",
+        "Soft-spoken",
+        "Impatient",
+        "Compassionate",
+        "Generous",
+        "Stubborn",
+        "Meticulous",
+        "Impulsive",
+        "Patient",
+        "Dry-witted",
+        "Sarcastic",
+        "Sentimental",
+        "Competitive",
+        "Reserved",
+        "Talkative",
+        "Diplomatic",
+        "Skeptical",
+        "Trusting",
+        "Inventive",
+        "Resourceful",
+        "Methodical",
+        "Adventurous",
+        "Cynical",
+        "Optimistic",
+        "Pessimistic",
+        "Loyal",
+        "Independent",
+        "Protective",
+        "Forgiving",
+        "Vindictive",
+        "Ambitious",
+        "Humble",
+        "Flamboyant",
+        "Frugal",
+        "Extravagant",
+        "Curious",
+        "Dutiful",
+        "Playful",
+        "Solemn",
+        "Tactful",
+        "Outspoken",
+        "Adaptable",
+        "Traditional",
+        "Rebellious",
+        "Easygoing",
+        "Intense",
+        "Absent-minded",
+        "Observant",
+        "Decisive",
+        "Indecisive",
+        "Secretive",
+        "Honorable",
+        "Opportunistic",
+        "Inquisitive"
+    ],
+    motivation: [
+        "Protect family",
+        "Pay off a debt",
+        "Earn respect",
+        "Find a missing friend",
+        "Escape a dangerous obligation",
+        "Secure a better future",
+        "Expose corruption",
+        "Keep a promise",
+        "Restore family reputation",
+        "Find a lost heirloom",
+        "Win a rivalry",
+        "Retire in comfort",
+        "Learn a rare craft",
+        "Make a discovery",
+        "Reunite with a sibling",
+        "Repay a kindness",
+        "Protect a community",
+        "Find a mentor",
+        "Train a successor",
+        "Gain independence",
+        "Start a business",
+        "Recover stolen property",
+        "Clear an accusation",
+        "Solve an old mystery",
+        "Preserve a tradition",
+        "Build a lasting legacy",
+        "Prove a theory",
+        "Seek adventure",
+        "Find a safe home",
+        "Win public recognition",
+        "Earn a promotion",
+        "Fulfill a family obligation",
+        "Keep a business afloat",
+        "Reconcile with an old friend",
+        "Find a new purpose",
+        "Protect a valuable resource",
+        "Deliver an important message",
+        "Escape an unhappy arrangement",
+        "Secure passage elsewhere",
+        "Find a trustworthy partner",
+        "Learn the truth about a disappearance",
+        "Prevent a feud",
+        "Help a struggling apprentice",
+        "Recover a lost fortune",
+        "Make amends",
+        "Protect a witness",
+        "Win a competition",
+        "Complete an unfinished project",
+        "Find a missing relative",
+        "Document a historic event",
+        "Establish a new settlement",
+        "Restore a damaged landmark",
+        "Obtain a rare book",
+        "Gain the trust of a rival"
+    ],
+    attitude: [
+        "Friendly",
+        "Neutral",
+        "Neutral",
+        "Wary",
+        "Hostile",
+        "Welcoming",
+        "Polite but distant",
+        "Businesslike",
+        "Guardedly helpful",
+        "Openly distrustful",
+        "Dismissive",
+        "Curious about the party",
+        "Impressed",
+        "Unimpressed",
+        "Reluctantly cooperative",
+        "Eager to impress",
+        "Protective",
+        "Intimidated",
+        "Amused",
+        "Annoyed",
+        "Resentful",
+        "Respectful",
+        "Patronizing",
+        "Indifferent",
+        "Sympathetic",
+        "Apologetic",
+        "Defensive",
+        "Flirtatious",
+        "Competitive",
+        "Anxious to leave",
+        "Suspicious of strangers",
+        "Cautiously optimistic",
+        "Openly argumentative",
+        "Interested in bargaining",
+        "Waiting for an introduction",
+        "Quietly supportive",
+        "Testing the party’s intentions",
+        "Overly familiar",
+        "Formally courteous",
+        "Seeking reassurance"
+    ],
+    secret: [
+        "Owes a dangerous person a favor",
+        "Conceals a past failure",
+        "Knows a useful local rumor",
+        "Protects someone wanted by authorities",
+        "Has a hidden source of income",
+        "Is considering leaving their occupation",
+        "Has no significant secret",
+        "Uses an assumed name",
+        "Cannot read an important document",
+        "Has inherited an unexpected debt",
+        "Keeps a hidden diary",
+        "Has a secret admirer",
+        "Is estranged from family",
+        "Has a concealed inheritance",
+        "Was falsely accused years ago",
+        "Knows a hidden route",
+        "Has a second occupation",
+        "Has promised help to a rival",
+        "Is protecting a family reputation",
+        "Has misplaced a valuable object",
+        "Knows who forged a document",
+        "Has a private agreement with a merchant",
+        "Is planning to move away",
+        "Has an unclaimed reward",
+        "Recognizes a stolen heirloom",
+        "Is hiding a failed business",
+        "Has witnessed an official taking a bribe",
+        "Knows a witness who disappeared",
+        "Has a disputed claim to property",
+        "Secretly supports a charitable cause",
+        "Has been receiving anonymous letters",
+        "Is searching for a missing sibling",
+        "Has a concealed talent",
+        "Has exaggerated past achievements",
+        "Is keeping someone else’s confidence",
+        "Has a hidden cache of supplies",
+        "Has been offered a suspicious job",
+        "Knows a local legend is false",
+        "Is secretly writing a memoir",
+        "Has a longstanding feud",
+        "Has a forgotten obligation",
+        "Has discovered an error in official records",
+        "Is quietly saving for an escape",
+        "Has a valuable map",
+        "Is being impersonated",
+        "Has an unexpected benefactor",
+        "Has a private reason to avoid a particular place"
+    ],
+    hook: [
+        "Offers information in exchange for help",
+        "Needs an escort to safety",
+        "Recognizes someone in the party",
+        "Has witnessed a suspicious event",
+        "Can introduce a useful contact",
+        "Has a dispute with a local rival",
+        "Requests help locating a missing parcel",
+        "Offers a reward for finding a lost heirloom",
+        "Needs a neutral witness to a meeting",
+        "Asks the party to deliver a sealed letter",
+        "Offers shelter in exchange for a favor",
+        "Needs help settling a disputed inheritance",
+        "Has found an unfamiliar symbol",
+        "Wants an independent opinion on a strange discovery",
+        "Can arrange transportation for a price",
+        "Requests help finding a missing apprentice",
+        "Has received a puzzling invitation",
+        "Needs assistance repairing essential equipment",
+        "Offers a map with a missing section",
+        "Knows of an abandoned building worth investigating",
+        "Asks the party to identify a mysterious visitor",
+        "Needs someone to verify an alibi",
+        "Offers introductions to a professional guild",
+        "Wants help returning borrowed property",
+        "Has discovered a false entry in a ledger",
+        "Needs help negotiating a truce",
+        "Offers a job with unclear terms",
+        "Requests help recovering a stolen document",
+        "Has a message meant for someone else",
+        "Wants protection during a public meeting",
+        "Offers access to restricted records with permission",
+        "Has found evidence of a family connection",
+        "Needs a guide through unfamiliar territory",
+        "Wants help locating an old friend",
+        "Offers a rare item in trade",
+        "Has overheard a troubling conversation",
+        "Needs help finding a trustworthy courier",
+        "Asks the party to investigate a missing shipment",
+        "Has a deadline to fulfill a promise",
+        "Needs a replacement for an absent colleague",
+        "Offers a temporary place to work",
+        "Wants help organizing a rescue",
+        "Has a disputed account of a recent event",
+        "Needs assistance identifying an unusual object",
+        "Can provide a useful local introduction",
+        "Requests help recovering a lost animal",
+        "Has discovered a concealed room",
+        "Wants someone to investigate a recurring disturbance",
+        "Needs help protecting a community resource",
+        "Offers a clue to an unresolved mystery",
+        "Has been asked to meet an unknown benefactor"
+    ],
+};

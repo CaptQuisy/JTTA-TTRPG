@@ -1,1 +1,109 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JTTA Character Creator</title><link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/print.css"></head><body><header><div class="brand">JOURNEY THROUGH THE AGES</div><h1>Character Creator</h1><p>Offline character workshop · Experience Levels 1–9</p><div class="toolbar"><strong id="status" role="status">Draft</strong><button id="finalize">Finalize Character</button><button id="save">Save JSON</button><label class="button">Load JSON<input id="load" type="file" accept=".json,application/json" hidden></label><button id="print">Print character sheet</button><button id="reset">New character</button></div></header><main><nav id="steps" aria-label="Creation steps"></nav><div class="layout"><section id="panel" aria-live="polite"></section><aside id="summary"></aside></div><div class="navigation"><button id="prev">Previous</button><button id="next">Next</button></div><section id="sheet"></section></main><footer>Rules adapted from Journey Through the Ages by Christopher Hanson, © 2026, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Source revision 63f4aef (25 Nov 2026). Application adaptation; GM approval required.</footer><script src="data/rules.js"></script><script src="data/backgrounds.js"></script><script src="data/skills.js"></script><script src="data/edges.js"></script><script src="data/hindrances.js"></script><script src="data/equipment.js"></script><script src="js/validation.js"></script><script src="js/creator.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>JTTA NPC Generator v4.1</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Generator interface -->
+        <header>
+            <div class="tag" style="color:#e5c28b">GAME MASTER TOOLKIT</div>
+            <h1>Journeys Through the Ages</h1>
+            <p>Random Non-Player Character Generator</p>
+        </header>
+        <main>
+            <section>
+                <div class="controls">
+                    <label>
+                        Time period
+                        <select id="era"></select>
+                    </label>
+                    <label>
+                        NPC type
+                        <select id="type">
+                            <option>Any</option>
+                            <option>Civilian</option>
+                            <option>Specialist</option>
+                            <option>Combatant</option>
+                        </select>
+                    </label>
+                    <label>
+                        Rules format
+                        <select id="format">
+                            <option>Fixed-rating opponent</option>
+                            <option>Full character</option>
+                            <option>Narrative only</option>
+                        </select>
+                    </label>
+                    <label>
+                        Competence
+                        <select id="tier">
+                            <option>Random</option>
+                            <option>Novice</option>
+                            <option>Regular</option>
+                            <option>Veteran</option>
+                            <option>Elite</option>
+                        </select>
+                    </label>
+                    <label>
+                        Gender
+                        <select id="gender">
+                            <option>Random</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                        </select>
+                    </label>
+                    <label>
+                        Name culture
+                        <select id="culture">
+                            <option value="auto">Era-based random</option>
+                            <option value="global">Worldwide random</option>
+                        </select>
+                    </label>
+                    <label>
+                        Include Hindrances
+                        <select id="hindrance">
+                            <option value="0">None</option>
+                            <option value="1">One Level 1 Hindrance</option>
+                            <option value="2">Two Level 1 Hindrances</option>
+                            <option value="major">One Level 2 Hindrance</option>
+                            <option value="random">Random</option>
+                        </select>
+                    </label>
+                    <label>
+                        Edge Point allocation
+                        <select id="edgeAllocation">
+                            <option value="random">Random — new Edges or upgrades</option>
+                            <option value="new">Prefer additional Edges</option>
+                            <option value="upgrade">Prefer upgrading existing Edges</option>
+                        </select>
+                    </label>
+                    <label>
+                        Number of NPCs
+                        <input id="count" max="20" min="1" type="number" value="1"/>
+                    </label>
+                </div>
+                <div class="actions">
+                    <button id="generate">Generate NPCs</button>
+                    <button class="secondary" id="copy">Copy all</button>
+                    <button class="secondary" id="save">Export text</button>
+                    <button class="secondary" onclick="window.print()">Print / PDF</button>
+                </div>
+                <details>
+                    <summary>Rules assumptions and customization</summary>
+                    <p>Rules source: JTTA repository snapshot 2026-11-20, Character Creation, Backgrounds, Skills, Edges, Wounds and Opponents. Human wound slots: RES / 2 / 1 / 1, overriding suggested opponent profiles. Full characters are Experience Level 1 with 13 Attribute points, 3 Background Skill Points, 7 general Skill Points and one base Edge Point. Competence influences skill allocation preferences, not experience level. Optional Hindrances grant one Edge Point per level (maximum two). Fragile Physique Level 2 is excluded to preserve the required RES Minor Wound slots. Fixed-rating and narrative cards display traits for GM interpretation; ratings are not automatically modified. Edge and Hindrance details requiring a specific choice are left to the GM. Fixed ratings are suggested GM values; Conditions modify player dice pools, not ratings. Equipment is descriptive and starting Wealth is GM-determined. Names use selectable regional pools and era-based defaults; historical naming is approximate. Equipment includes 3–6 distinct personal items plus a weapon for combatants. All card text can be edited; editing RES manually does not rebuild wound slots.</p>
+                </details>
+            </section>
+            <div class="muted no-print" id="status" role="status"></div>
+            <div id="results"></div>
+        </main>
+
+    <!-- Application logic -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

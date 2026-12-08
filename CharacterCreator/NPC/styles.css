@@ -168,36 +168,73 @@ details {
     margin-top: 12px;
 }
 
-/* Print layout */
-@media print {
-    header {
+/* Print layout and off-screen measurement share identical card styles. */
+@page {
+    size: letter portrait;
+    margin: 0.4in;
+}
+
+/* Letter printable area: 7.7 x 10.2 inches. Reserve 0.15in vertically. */
+#print-measure {
+    position: absolute;
+    left: -100000px;
+    top: 0;
+    visibility: hidden;
+    width: 7.7in;
+    pointer-events: none;
+}
+
+    #print-measure article {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
         background: white;
         color: black;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        margin: 0;
         padding: 0;
+        font: var(--npc-print-font, 10pt)/1.18 system-ui, sans-serif;
+        overflow-wrap: anywhere;
     }
+    #print-measure article h2 { font-size: 1.8em; margin: 0 0 .2em; }
+    #print-measure article h3 { font-size: 1em; letter-spacing: .04em; margin: .5em 0 .2em; padding-bottom: .1em; }
+    #print-measure article p { margin: .15em 0; line-height: 1.18; }
+    #print-measure article .tag, #print-measure article small { font-size: .85em; letter-spacing: 0; }
+    #print-measure article .stats { gap: .3em; margin: .2em 0; }
+    #print-measure article .stats div { border: 1px solid #bbb; background: white; padding: .2em; font-size: .85em; }
+    #print-measure article .stats b { font-size: 1.5em; }
+    #print-measure article .wounds { gap: 1em; }
+    #print-measure article .wounds input { width: 1em; height: 1em; padding: 0; margin: .1em .2em 0 0; }
 
-    header p,.controls,.actions,details,.no-print {
-        display: none !important;
-    }
-
-    main {
-        padding: 0;
-    }
-
-    section {
-        display: none;
-    }
-
-    body {
-        background: white;
-    }
-
-    #results {
+@media print {
+    body { background: white; margin: 0; }
+    header, main > section, .no-print, #print-measure { display: none !important; }
+    main, #results { display: block; width: 100%; max-width: none; margin: 0; padding: 0; }
+    #results > article {
         display: block;
+        box-sizing: border-box;
+        width: 100%;
+        background: white;
+        color: black;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+        font: var(--npc-print-font, 10pt)/1.18 system-ui, sans-serif;
+        overflow-wrap: anywhere;
     }
-
-    article {
-        margin-bottom: 12px;
-    }
-
+    #results > article h2 { font-size: 1.8em; margin: 0 0 .2em; }
+    #results > article h3 { font-size: 1em; letter-spacing: .04em; margin: .5em 0 .2em; padding-bottom: .1em; }
+    #results > article p { margin: .15em 0; line-height: 1.18; }
+    #results > article .tag, #results > article small { font-size: .85em; letter-spacing: 0; }
+    #results > article .stats { gap: .3em; margin: .2em 0; }
+    #results > article .stats div { border: 1px solid #bbb; background: white; padding: .2em; font-size: .85em; }
+    #results > article .stats b { font-size: 1.5em; }
+    #results > article .wounds { gap: 1em; }
+    #results > article .wounds input { width: 1em; height: 1em; padding: 0; margin: .1em .2em 0 0; }
+    #results > article { break-inside: avoid; page-break-inside: avoid; }
+    #results > article + article { page-break-before: always; break-before: page; }
 }

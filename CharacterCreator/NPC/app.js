@@ -281,3 +281,44 @@ function generateName(gender, eraIndex) {
             setTimeout(() => URL.revokeObjectURL(u), 1000);
         };
         generate();
+
+// PRINT FITTING — measure each current card at the actual printable width.
+// The same relative typography is used in the measurement and print layouts.
+function fitNPCsForPrint() {
+    const cards = [...document.querySelectorAll('#results > article')];
+    const measure = document.createElement('div');
+    measure.id = 'print-measure';
+    measure.setAttribute('aria-hidden', 'true');
+    document.body.append(measure);
+    // beforeprint can run with print media active; keep the probe measurable.
+    measure.style.setProperty('display', 'block', 'important');
+    const maxHeight = 10.05 * 96;
+    try {
+        for (const card of cards) {
+            const clone = card.cloneNode(true);
+            measure.replaceChildren(clone);
+            let size = 10;
+            const fits = () => {
+                clone.style.setProperty('--npc-print-font', size + 'pt');
+                return clone.getBoundingClientRect().height <= maxHeight;
+            };
+            while (!fits() && size > 2) size = Math.max(2, size - 0.25);
+            card.style.setProperty('--npc-print-font', size + 'pt');
+        }
+    } finally {
+        measure.remove();
+    }
+}
+
+// Supports both the application button and the browser's Print command.
+window.addEventListener('beforeprint', fitNPCsForPrint);
+window.addEventListener('afterprint', () => {
+    document.querySelectorAll('#results > article').forEach(card => {
+        card.style.removeProperty('--npc-print-font');
+    });
+});
+async function printNPCs() {
+    if (document.fonts) await document.fonts.ready;
+    fitNPCsForPrint();
+    window.print();
+}

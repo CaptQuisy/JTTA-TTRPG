@@ -232,12 +232,6 @@ function generateName(gender, eraIndex) {
                 el('h3', 'Fixed opponent ratings', p);
                 ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(p, k, n.ratings[i] ?? '—'));
                 line(p, 'Occupational profile', n.profile);
-                const stats = el('div', undefined, p);
-                stats.className = 'stats';
-                ['STR', 'DEX', 'RES', 'INT', 'ACT', 'PRS'].forEach((k, i) => {
-                    const x = el('div', k, stats);
-                    el('b', n.a[i], x);
-                });
                 line(p, 'Size', 'Normal');
                 line(p, 'Speed', 'Average (30 ft)');
                 line(p, 'Close Combat weapon', n.gear.find(g => /cutlass|saber|bayonet|club|knife|baton/i.test(g)) || 'Unarmed');

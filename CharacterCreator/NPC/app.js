@@ -81,7 +81,7 @@ function generateName(gender, eraIndex) {
                     !(level === 2 && name === 'Fragile Physique'));
                 hindrances.push({ name: pick(choices), level });
             }
-            const points = 1 + levels.reduce((a, b) => a + b, 0);
+            const points = allocation === 'none' ? 0 : 1 + levels.reduce((a, b) => a + b, 0);
             const edges = [];
             for (let i = 0; i < points; i++) {
                 const upgrades = edges.filter(e => e.level === 1);
@@ -239,6 +239,7 @@ function generateName(gender, eraIndex) {
             }
             el('h3', 'Edges & Hindrances', p);
             line(p, 'Edge Points', n.points);
+            if (!n.edges.length) line(p, 'Edges', 'None');
             for (const e of n.edges) {
                 const rule = edgeRules[e.name];
                 line(p, e.name + ' — Level ' + e.level, rule[e.level] + (rule.note ? ' ' + rule.note : ''));

@@ -96,13 +96,48 @@ function generateName(gender, eraIndex) {
             }
             return { edges, hindrances, points };
         }
+        // OPPONENT RATINGS AND FULL CHARACTER ADVANCEMENT
+        function opponentRatings(role, type, rank, attributes, gear) {
+            const profile = opponentProfiles.find(([pattern]) => pattern.test(role));
+            const base = profile ? profile[2] : defaultOpponentProfiles[type];
+            const delta = rank - 1;
+            const clamp = (v, min) => Math.max(min, Math.min(5, v));
+            const armed = gear.some(g => /rifle|musket|pistol|gun|carbine|revolver|bow|crossbow|sling/i.test(g));
+            const combat = type === 'Combatant';
+            const ratings = base.map((v, i) => {
+                // Professional rank improves professional strengths, not unrelated combat skills.
+                const change = i < 3 && !combat ? 0 : delta;
+                // Rating order: close attack, ranged attack, physical, mental, social.
+                const attribute = attributes[[0, 1, 1, 4, 5][i]];
+                const attributeModifier = attribute - 2;
+                return clamp(v + change + attributeModifier, i < 2 ? 2 : 1);
+            });
+            if (!armed) ratings[1] = null;
+            return { ratings, profile: profile ? profile[1] : type };
+        }
+        function advanceSkills(skills, background, level) {
+            let xp = level - 1;
+            const earned = xp;
+            const favored = backgrounds[background];
+            while (xp > 0) {
+                const eligible = skills.filter(s => s[1] < 5 && skillUpgradeCosts[s[1] + 1] <= xp);
+                if (!eligible.length) break;
+                const preferred = eligible.filter(s => favored.includes(s[0]));
+                const chosen = pick(preferred.length ? preferred : eligible);
+                xp -= skillUpgradeCosts[chosen[1] + 1];
+                chosen[1]++;
+            }
+            return { earned, spent: earned - xp, remaining: xp };
+        }
         // NPC GENERATION
         function make() {
             const d = $('era').value === 'random' ? pick(data) : data[+$('era').value];
             const type = $('type').value === 'Any' ? pick(['Civilian', 'Specialist', 'Combatant']) : $('type').value;
             const role = pick(split(d[1 + ['Civilian', 'Specialist', 'Combatant'].indexOf(type)]));
-            const tier = $('tier').value === 'Random' ? pick(['Novice', 'Regular', 'Regular', 'Veteran', 'Elite']) : $('tier').value;
-            const t = ['Novice', 'Regular', 'Veteran', 'Elite'].indexOf(tier);
+            const format = $('format').value;
+            const t = $('tier').value === 'Random' ? pick([0,1,1,2,3]) : Number($('tier').value);
+            const tier = competenceRanks[t];
+            const level = format === 'Full character' ? competenceLevels[t] : 1;
             const gender = $('gender').value === 'Random' ? pick(['Male', 'Female']) : $('gender').value;
             let a = [
                 2,
@@ -123,7 +158,7 @@ function generateName(gender, eraIndex) {
             const background = backgroundFor(role, type);
             const skills = buildSkills(background, t);
             const traits = buildTraits($('hindrance').value, $('edgeAllocation').value);
-            const format = $('format').value;
+            const advancement = advanceSkills(skills, background, level);
             const n = {
                 name: generateName(gender, data.indexOf(d)),
                 era: d[0],
@@ -137,7 +172,8 @@ function generateName(gender, eraIndex) {
                 a,
                 format,
                 skills,
-                ratings: [Math.min(5, 2 + t), Math.min(5, 2 + t), Math.min(5, 1 + t), Math.min(5, Math.max(1, t + a[4] - 1)), Math.min(5, Math.max(1, t + a[5] - 1))],
+                level,
+                advancement,
                 wounds: [a[2], 2, 1, 1],
                 appearance: pick(narrativeTables.appearance),
                 personality: pick(narrativeTables.personality),
@@ -150,6 +186,7 @@ function generateName(gender, eraIndex) {
             if (type === 'Combatant')
                 n.gear.unshift(pick(split(d[4])));
             n.gear = [...new Set(n.gear)];
+            Object.assign(n, opponentRatings(role, type, t, a, n.gear));
             return n;
         }
         // DOM HELPERS
@@ -180,7 +217,8 @@ function generateName(gender, eraIndex) {
             if (n.format === 'Full character') {
                 el('h3', 'Attributes & skills', p);
                 line(p, 'Background', n.background);
-                line(p, 'Experience Level', 1);
+                line(p, 'Experience Level', n.level);
+                line(p, 'Advancement XP', `${n.advancement.spent} spent / ${n.advancement.earned} earned; ${n.advancement.remaining} saved`);
                 const s = el('div', undefined, p);
                 s.className = 'stats';
                 ['STR', 'DEX', 'RES', 'INT', 'ACT', 'PRS'].forEach((k, i) => {
@@ -192,8 +230,14 @@ function generateName(gender, eraIndex) {
             }
             if (n.format === 'Fixed-rating opponent') {
                 el('h3', 'Fixed opponent ratings', p);
-                ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(p, k, (i === 1 && (n.type !== 'Combatant' || !n.gear.some(g => /rifle|musket|pistol|gun|carbine|revolver/i.test(g)))) ? '—' : n.ratings[i]));
-                line(p, 'RES (wound capacity)', n.a[2]);
+                ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(p, k, n.ratings[i] ?? '—'));
+                line(p, 'Occupational profile', n.profile);
+                const stats = el('div', undefined, p);
+                stats.className = 'stats';
+                ['STR', 'DEX', 'RES', 'INT', 'ACT', 'PRS'].forEach((k, i) => {
+                    const x = el('div', k, stats);
+                    el('b', n.a[i], x);
+                });
                 line(p, 'Size', 'Normal');
                 line(p, 'Speed', 'Average (30 ft)');
                 line(p, 'Close Combat weapon', n.gear.find(g => /cutlass|saber|bayonet|club|knife|baton/i.test(g)) || 'Unarmed');
@@ -280,6 +324,15 @@ function generateName(gender, eraIndex) {
             a.remove();
             setTimeout(() => URL.revokeObjectURL(u), 1000);
         };
+        function updateRankOptions() {
+            const previous = $('tier').value;
+            $('tier').replaceChildren(new Option('Random', 'Random'));
+            competenceRanks.forEach((rank, i) => $('tier').add(new Option(rank, String(i))));
+            $('tier').value = previous || 'Random';
+            if (!$('tier').value) $('tier').value = 'Random';
+        }
+        $('format').addEventListener('change', updateRankOptions);
+        updateRankOptions();
         generate();
 
 // PRINT FITTING — measure each current card at the actual printable width.

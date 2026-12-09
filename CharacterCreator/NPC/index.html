@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>JTTA NPC Generator v4.1</title>
+    <title>JTTA NPC Generator v4.9</title>
 
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css">
@@ -40,7 +40,7 @@
                         </select>
                     </label>
                     <label>
-                        Competence
+                        Rank / competence
                         <select id="tier">
                             <option>Random</option>
                             <option>Novice</option>
@@ -95,7 +95,7 @@
                 </div>
                 <details>
                     <summary>Rules assumptions and customization</summary>
-                    <p>Rules source: JTTA repository snapshot 2026-11-20, Character Creation, Backgrounds, Skills, Edges, Wounds and Opponents. Human wound slots: RES / 2 / 1 / 1, overriding suggested opponent profiles. Full characters are Experience Level 1 with 13 Attribute points, 3 Background Skill Points, 7 general Skill Points and one base Edge Point. Competence influences skill allocation preferences, not experience level. Optional Hindrances grant one Edge Point per level (maximum two). Fragile Physique Level 2 is excluded to preserve the required RES Minor Wound slots. Fixed-rating and narrative cards display traits for GM interpretation; ratings are not automatically modified. Edge and Hindrance details requiring a specific choice are left to the GM. Fixed ratings are suggested GM values; Conditions modify player dice pools, not ratings. Equipment is descriptive and starting Wealth is GM-determined. Names use selectable regional pools and era-based defaults; historical naming is approximate. Equipment includes 3–6 distinct personal items plus a weapon for combatants. All card text can be edited; editing RES manually does not rebuild wound slots.</p>
+                    <p>Rules source: JTTA repository snapshot 2026-11-20, Character Creation, Backgrounds, Skills, Edges, Wounds and Opponents. Human wound slots: RES / 2 / 1 / 1, overriding suggested opponent profiles. Full characters start with 13 Attribute points, 3 Background Skill Points, 7 general Skill Points and one base Edge Point. Novice, Regular, Veteran and Elite map to Experience Levels 1, 3, 5 and 7; each Experience Level gained grants 1 XP, and each Skill Level increase costs 1 XP; advancement XP prioritizes occupational Skills. Fixed opponents use Novice, Regular, Veteran and Elite ranks and occupational rating profiles. Noncombatants do not gain combat ratings from rank. All five ratings use an Attribute modifier equal to the governing Attribute minus 2: STR for Close Combat Attack, DEX for Ranged Attack and Physical Defense, ACT for Mental Defense, and PRS for Social Defense. Attack ratings are limited to 2–5 and Defense ratings to 1–5. Ratings are provisional generator guidelines, not official formulas. Optional Hindrances grant one Edge Point per level (maximum two). Fragile Physique Level 2 is excluded to preserve the required RES Minor Wound slots. Fixed-rating and narrative cards display traits for GM interpretation; ratings are not automatically modified. Edge and Hindrance details requiring a specific choice are left to the GM. Fixed ratings are suggested GM values; Conditions modify player dice pools, not ratings. Equipment is descriptive and starting Wealth is GM-determined. Names use selectable regional pools and era-based defaults; historical naming is approximate. Equipment includes 3–6 distinct personal items plus a weapon for combatants. All card text can be edited; editing RES manually does not rebuild wound slots.</p>
                 </details>
             </section>
             <div class="muted no-print" id="status" role="status"></div>

@@ -812,3 +812,30 @@ const narrativeTables = {
         "Has been asked to meet an unknown benefactor"
     ],
 };
+
+// OCCUPATIONAL RATINGS — Regular baselines: close, ranged, physical, mental, social.
+// These are generator guidelines, not mandatory JTTA formulas.
+const opponentProfiles = [
+    [/sniper/i, 'Marksman', [2,4,3,3,2]],
+    [/martial artist/i, 'Martial artist', [4,2,4,3,2]],
+    [/special forces/i, 'Special forces', [4,4,4,3,3]],
+    [/intelligence agent|detective|federal agent/i, 'Investigator / agent', [3,3,3,4,4]],
+    [/physician|surgeon|doctor|medic|healer/i, 'Medical', [2,2,1,4,3]],
+    [/politician|diplomat|lawyer/i, 'Negotiator', [2,2,1,3,4]],
+    [/scientist|researcher|professor|scholar|cryptographer|analyst/i, 'Academic', [2,2,1,4,2]],
+    [/scout|hunter|tracker|survivalist/i, 'Scout / hunter', [2,4,3,3,2]],
+    [/pirate|privateer|raider|criminal|outlaw|gangster|bootlegger|smuggler/i, 'Criminal', [3,2,2,2,2]],
+    [/police|sheriff|deputy|guard|security|bodyguard/i, 'Security', [3,3,3,2,3]],
+    [/soldier|marine|mercenary|militiaman|trooper|officer|sentry|guerrilla|resistance fighter/i, 'Military', [3,3,3,2,2]],
+    [/merchant|trader|shopkeeper|socialite|singer|journalist|reporter|teacher/i, 'Social professional', [2,2,1,2,3]],
+    [/engineer|technician|mechanic|operator|pilot|driver|artisan|carpenter|blacksmith/i, 'Technical professional', [2,2,1,3,2]]
+];
+const defaultOpponentProfiles = {
+    Civilian: [2,2,1,2,2],
+    Specialist: [2,2,1,3,2],
+    Combatant: [3,3,2,2,2]
+};
+// Shared rank order for all NPC formats.
+const competenceRanks = ['Novice', 'Regular', 'Veteran', 'Elite'];
+const competenceLevels = [1, 3, 5, 7];
+const skillUpgradeCosts = [0, 0, 1, 1, 1, 1];

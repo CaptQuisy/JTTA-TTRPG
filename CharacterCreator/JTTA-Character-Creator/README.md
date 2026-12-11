@@ -39,3 +39,6 @@ Select starting Experience Level in Attributes. Advancement purchases are availa
 
 ## Version 1.8
 Refund individual Skill advancement purchases using the minus button; starting Skill levels are protected. All Experience Levels are selectable. When lowering a level below spent XP, confirm removal of the latest advancement history entries until the remaining history is valid. This can also undo intervening free Wealth decreases. Cancel preserves the character. JSON format remains version 6.
+
+## Version 1.9
+Updated starting Common item allowances: Survival 2, Standard 6, Prosperous 8, Military 6, Wealthy 10. All other allowances and exchange rules are unchanged.

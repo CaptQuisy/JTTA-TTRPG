@@ -24,25 +24,25 @@ window.JTTA = window.JTTA || {}; JTTA.rules = {
     ],
     "Standard": [
       null,
-      4,
+      6,
       1,
       0
     ],
     "Prosperous": [
       null,
-      6,
+      8,
       2,
       0
     ],
     "Military": [
       null,
-      4,
+      6,
       2,
       null
     ],
     "Wealthy": [
       null,
-      8,
+      10,
       3,
       1
     ]

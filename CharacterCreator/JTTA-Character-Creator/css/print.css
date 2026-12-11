@@ -1,5 +1,5 @@
 @media print {
-  @page { size: auto; margin: 12mm; }
+  @page { size: letter portrait; margin: 12mm; }
   body { background: white; color: black; font-size: 9pt; line-height: 1.2; }
   header, nav, .layout, .navigation, footer { display: none !important; }
   main { padding: 0; max-width: none; }
@@ -10,7 +10,7 @@
   #sheet table { break-inside: auto; }
   #sheet td, #sheet th { font-size: 9pt; padding: 2pt 5pt; }
   #sheet tr { break-inside: avoid; }
-  #sheet .sheet-core { break-inside: avoid; }
+  #sheet .sheet-core { break-inside: auto; }
   #sheet .portrait { float: right; max-width: 90px; max-height: 105px; margin: 0 0 4pt 8pt; }
   #sheet .wound-row { margin: 2pt 0; gap: 5pt; }
   #sheet .wound-note { min-height: 15pt; padding: 1pt 4pt; }

@@ -17,3 +17,13 @@ function validAdvancement(s){let a={...s,advancement:[]};for(const x of s.advanc
 
 const hindLevel=(s,k)=>(s.hind[k]||0)+(s.acquiredHind?.[k]||0);
 const effectiveHind=s=>Object.fromEntries(JTTA.hindrances.map(h=>[h.name,hindLevel(s,h.name)]).filter(x=>x[1]));
+
+// Preserve the longest valid prefix of advancement history at the new level.
+function planExperienceChange(s, experience){
+    const candidate={...s,experience,advancement:s.advancement.slice()};
+    const removed=[];
+    while(!validAdvancement(candidate)&&candidate.advancement.length){
+        removed.push(candidate.advancement.pop());
+    }
+    return {advancement:candidate.advancement,removed};
+}

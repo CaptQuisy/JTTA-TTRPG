@@ -36,3 +36,6 @@ Current Wealth Level is shown near the top of the character sheet. Finalized cha
 
 ## Version 1.7
 Select starting Experience Level in Attributes. Advancement purchases are available before finalization; unspent XP is allowed. Returning to Draft preserves level and purchases but clears acquired Hindrances. The free Background item is optional and the GM approval checkbox is removed; equipment limits still apply. JSON version 6 supports advanced drafts and imports versions 1–5. Earlier version notes describe historical behavior.
+
+## Version 1.8
+Refund individual Skill advancement purchases using the minus button; starting Skill levels are protected. All Experience Levels are selectable. When lowering a level below spent XP, confirm removal of the latest advancement history entries until the remaining history is valid. This can also undo intervening free Wealth decreases. Cancel preserves the character. JSON format remains version 6.

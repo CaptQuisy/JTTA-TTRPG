@@ -1,4 +1,4 @@
-# JTTA Character Creator 1.6 and JTTA NPC Generator 4.1
+# JTTA Character Creator 1.14 and JTTA NPC Generator 4.11
 
 Use the links to go to the online tools, or download the zip files and host yourself.
 

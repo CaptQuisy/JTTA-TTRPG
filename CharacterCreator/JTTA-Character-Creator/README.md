@@ -42,3 +42,15 @@ Refund individual Skill advancement purchases using the minus button; starting S
 
 ## Version 1.9
 Updated starting Common item allowances: Survival 2, Standard 6, Prosperous 8, Military 6, Wealthy 10. All other allowances and exchange rules are unchanged.
+
+## v1.11 — X-Factor
+Enable X-Factor in the header, then independently select Psion and/or Technomage. Choose an optional X-Factor Background on Background, then allocate Discipline ranks and power tiers on Skills or Advancement. Separate Power Point pools are calculated from ACT or INT plus the respective ranks. Existing advancement XP rate is unchanged. Dual characters receive one Background and share the seven general points. Discipline cap of five follows existing skill cap; extra starting tiers are granted per rank above one. Technical and Sleight of Hand map to Technology and Finesse. Force Launch is treated as Tier 2 (source labels it Tier 1). Base Tier 1 passive and active abilities are both granted. GM approval applies.
+
+## v1.12
+Gender (Male, Female, NA) is selected in Description; NA is omitted from review and print. Older saves default to NA. Starting Hindrances have no aggregate selection limit; only the first two levels grant Edge Points (maximum three starting Edge Points including the base point). X-Factor controls appear below the main toolbar. JSON version 8 accepts older saves.
+
+## v1.13
+X-Factor is appended after Equipment in the character sheet review and starts on a new printed page. Known power tiers include their full stored descriptions and activation details. No changes to character rules or JSON format.
+
+## v1.14
+Return to Draft retains all selections, including acquired Hindrances (which remain separate and grant no starting Edge credit). Acquired levels can be edited in Draft and saved/loaded. Review and print list Edges before Hindrances. X-Factor expansion states and viewport position are preserved during editing; individual advancement refunds are available subject to prerequisites. Earlier release notes describe historical behavior.

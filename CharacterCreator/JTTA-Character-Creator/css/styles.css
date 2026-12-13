@@ -7,3 +7,8 @@
   #sheet { width: 100%; max-width: 8.5in; margin: 20px auto 0; }
   #sheet td, #sheet p { overflow-wrap: anywhere; }
 }
+
+#sheet .xf-sheet { margin-top: 24px; padding-top: 18px; border-top: 2px solid #aab8b8; }
+#sheet .xf-sheet h4 { margin: 14px 0 6px; }
+#sheet .xf-power h5 { font-size: 1em; margin: 10px 0 4px; }
+#sheet .xf-description { white-space: pre-line; overflow-wrap: anywhere; margin: 0 0 12px; }

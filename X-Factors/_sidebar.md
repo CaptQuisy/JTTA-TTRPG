@@ -4,9 +4,9 @@
     
 - **Rules Reference**
   - [X-Factors](X-Factors/10.0-X-Factors.md)
-  - [Psions](X-Factors/10.0-X-Factor-Psions.md)
-  - [Technomages](X-Factors/10.0-X-Factor-Technomages.md)
-  - [Create New Powers](X-Factors/10.0-X-Factor-Creating-New-Powers.md)
+  - [Psions](X-Factors/10.1-X-Factor-Psions.md)
+  - [Technomages](X-Factors/10.2-X-Factor-Technomages.md)
+  - [Create New Powers](X-Factors/10.3-X-Factor-Creating-New-Powers.md)
 
   ---
 

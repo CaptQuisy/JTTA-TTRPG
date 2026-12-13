@@ -8,6 +8,7 @@
   - [Technomages](X-Factors/10.2-X-Factor-Technomages.md)
   - [Create New Powers](X-Factors/10.3-X-Factor-Creating-New-Powers.md)
 
+
   ---
 
   - [Character Creation](Character/02.0-Character-Creation.md)

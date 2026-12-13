@@ -17,6 +17,7 @@
   - [Chases](Chases/10.0-Chases.md)
   - [Equipment](Equipment/03.0-Equipment.md)
   - [Tables](Tables/Tables.md)
+  - [X-Factor](X-Factor/10.0-X-Factor.md)
 
 - **Character Creator**
   - [Start Here](CharacterCreator/README.md)

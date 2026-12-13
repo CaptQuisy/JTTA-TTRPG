@@ -15,7 +15,7 @@
   - [Chases](Chases/10.0-Chases.md)
   - [Equipment](Equipment/03.0-Equipment.md)
   - [Tables](Tables/Tables.md)
-  - [X-Factor](X-Factor/10.0-X-Factor.md)
+  - [X-Factors](X-Factors/10.0-X-Factors.md)
 
 - **Adventures**
   - [WW2 D-Day Broken Causeway](Adventures/WW2/BrokenCausewaySummary.md)

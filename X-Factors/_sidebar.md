@@ -3,10 +3,10 @@
   - [Welcome to Journey Through The Ages](01.0-Welcome-to-Journey-Through-The-Ages.md)
     
 - **Rules Reference**
-  - [X-Factor](X-Factor/10.0-X-Factor.md)
-  - [Psions](X-Factor/10.0-X-Factor-Psions.md)
-  - [Technomages](X-Factor/10.0-X-Factor-Technomages.md)
-  - [Create New Powers](X-Factor/10.0-X-Factor-Creating-New-Powers.md)
+  - [X-Factors](X-Factors/10.0-X-Factors.md)
+  - [Psions](X-Factors/10.0-X-Factor-Psions.md)
+  - [Technomages](X-Factors/10.0-X-Factor-Technomages.md)
+  - [Create New Powers](X-Factors/10.0-X-Factor-Creating-New-Powers.md)
 
   ---
 

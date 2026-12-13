@@ -25,7 +25,7 @@
   - [Equipment](Equipment/03.0-Equipment.md)
   - [Vehicles](Vehicles/03.4-Vehicles.md)
   - [Tables](Tables/Tables.md)
-  - [X-Factor](X-Factor/10.0-X-Factor.md)
+  - [X-Factors](X-Factors/10.0-X-Factors.md)
 
 - **Character Creator**
   - [Start Here](CharacterCreator/README.md)

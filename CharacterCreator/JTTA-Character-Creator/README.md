@@ -54,3 +54,12 @@ X-Factor is appended after Equipment in the character sheet review and starts on
 
 ## v1.14
 Return to Draft retains all selections, including acquired Hindrances (which remain separate and grant no starting Edge credit). Acquired levels can be edited in Draft and saved/loaded. Review and print list Edges before Hindrances. X-Factor expansion states and viewport position are preserved during editing; individual advancement refunds are available subject to prerequisites. Earlier release notes describe historical behavior.
+
+## v2.0 — JTTA Character Workshop
+Three-column responsive workshop, persistent navigation and summary, guided setup/review, separate X-Factor step, management navigation, attribute cards, search and selected filters, equipment category and inventory panels, six themes, and local autosave/restore. JSON version 8 and original rules/print sheet retained. Local storage depends on browser permissions; export JSON for durable backups. No Archetypes added because the source rules omit them. Future gameplay tracking (current PP, temporary conditions and session logs) is not included in this release.
+
+## v2.1
+Name and gender moved to Character Setup; X-Factor is step 5 when enabled. Load and Save JSON use matching buttons. Browser print title uses the character name (PDF filename depends on browser). Catalog Add buttons appear below item text.
+
+## v2.2
+Equipment rows use compact + and − controls beside item text, with Issued below selected items. Review and print place Attributes and Injury Tracker on the left and Skills on the right; narrow screens stack the columns. No rules or JSON changes.

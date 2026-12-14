@@ -23,3 +23,11 @@
   #sheet .xf-power { break-inside: avoid; page-break-inside: avoid; }
   #sheet .xf-description { margin: 0 0 5pt; }
 }
+
+@media print {
+  #sheet .sheet-core { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12pt; align-items: start; break-inside: auto; }
+  #sheet .sheet-core > div { min-width: 0; }
+  #sheet .sheet-left .wound-row > span:first-child { min-width: 48pt; }
+  #sheet .sheet-left .wound-note { min-width: 0; }
+  #sheet .sheet-core td, #sheet .sheet-core th { overflow-wrap: anywhere; }
+}

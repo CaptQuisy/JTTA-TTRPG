@@ -238,3 +238,8 @@ details {
     #results > article { break-inside: avoid; page-break-inside: avoid; }
     #results > article + article { page-break-before: always; break-before: page; }
 }
+
+.xf-options { margin: 14px 0; border: 1px solid #cfc9bc; border-radius: 5px; padding: 10px; }
+.xf-options label { display: inline-flex; align-items: center; gap: 6px; margin-right: 18px; }
+.xf-options input { width: auto; margin: 0; }
+.xf-options small { display: block; margin-top: 5px; }

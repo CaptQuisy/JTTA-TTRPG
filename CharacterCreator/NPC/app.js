@@ -129,10 +129,35 @@ function generateName(gender, eraIndex) {
             }
             return { earned, spent: earned - xp, remaining: xp };
         }
+        // Optional GM-assigned X-Factor abilities; occupational builds remain intact.
+        function buildXfactor(a, rank, enabled, required = false) {
+            const types = [
+                ['Psion', 'ACT', 4, ['Empathy', 'Telekinesis', 'Telepathy']],
+                ['Technomage', 'INT', 3, ['Forcecraft', 'Biocraft', 'Holocraft']]
+            ];
+            const eligible = types.filter(([name]) => enabled[name]);
+            const pool = required && !eligible.length ? types : eligible;
+            const selected = pool.filter(() => Math.random() < 0.5);
+            if (required && !selected.length) selected.push(pick(pool));
+            return selected.map(([name, attr, index, names]) => {
+                const disciplines = sampleItems(names, roll(1, Math.min(3, 1 + Math.floor((rank + 1) / 2)))).map(d => {
+                    const score = roll(1, Math.min(5, rank + 1));
+                    const catalog = npcXfactor[d];
+                    const powers = catalog.filter(p => p.base);
+                    for (let i = 1; i < score; i++) {
+                        const choices = catalog.filter(p => !powers.includes(p) && catalog.filter(q => q.group === p.group && q.tier < p.tier).every(q => powers.includes(q)));
+                        if (choices.length) powers.push(pick(choices));
+                    }
+                    return {name:d, score, dice:a[index]+score, powers};
+                });
+                return {name, attr, attribute:a[index], points:a[index]+disciplines.reduce((sum,d)=>sum+d.score,0), disciplines};
+            });
+        }
         // NPC GENERATION
         function make() {
             const d = $('era').value === 'random' ? pick(data) : data[+$('era').value];
-            const type = $('type').value === 'Any' ? pick(['Civilian', 'Specialist', 'Combatant']) : $('type').value;
+            const requiredXfactor = $('type').value === 'X-Factor';
+            const type = requiredXfactor || $('type').value === 'Any' ? pick(['Civilian', 'Specialist', 'Combatant']) : $('type').value;
             const role = pick(split(d[1 + ['Civilian', 'Specialist', 'Combatant'].indexOf(type)]));
             const format = $('format').value;
             const t = $('tier').value === 'Random' ? pick([0,1,1,2,3]) : Number($('tier').value);
@@ -187,6 +212,7 @@ function generateName(gender, eraIndex) {
                 n.gear.unshift(pick(split(d[4])));
             n.gear = [...new Set(n.gear)];
             Object.assign(n, opponentRatings(role, type, t, a, n.gear));
+            n.xfactor = buildXfactor(a, t, {Psion:$('psion').checked, Technomage:$('technomage').checked}, requiredXfactor);
             return n;
         }
         // DOM HELPERS
@@ -269,6 +295,21 @@ function generateName(gender, eraIndex) {
             }
             el('h3', 'Equipment', p);
             el('p', n.gear.join(', '), p);
+            if (n.xfactor.length) {
+                el('h3', 'X-Factor', p);
+                for (const x of n.xfactor) {
+                    el('h4', x.name, p);
+                    if (n.format !== 'Narrative only') line(p, 'Power Points', x.points + ' (' + x.attr + ' ' + x.attribute + ' + Discipline scores)');
+                    for (const d of x.disciplines) {
+                        line(p, 'Discipline', d.name + (n.format === 'Narrative only' ? '' : ' ' + d.score + ' — Dice pool ' + d.dice));
+                        for (const power of d.powers) {
+                            const label = power.group + ' — ' + power.name + ' (Tier ' + power.tier + (n.format === 'Narrative only' ? '' : ', ' + (power.cost ?? 'see rules') + ' PP') + ')';
+                            if (n.format === 'Narrative only') el('p', label, p);
+                            else { line(p, label, power.description.replace(/\s+/g, ' ')); }
+                        }
+                    }
+                }
+            }
         }
         // BATCH GENERATION
         function generate() {
@@ -327,6 +368,11 @@ function generateName(gender, eraIndex) {
             if (!$('tier').value) $('tier').value = 'Random';
         }
         $('format').addEventListener('change', updateRankOptions);
+        function updateXfactorHelp() {
+            $('xf-help').textContent = $('type').value === 'X-Factor' ? 'Every NPC has X-Factor abilities. Check a type to restrict selection; if neither is checked, either or both may appear.' : 'Each enabled type has a 50% chance per NPC, independently.';
+        }
+        $('type').addEventListener('change', updateXfactorHelp);
+        updateXfactorHelp();
         updateRankOptions();
         generate();
 

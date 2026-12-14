@@ -7,7 +7,7 @@
   - [Online Character Creator](CharacterCreator/JTTA-Character-Creator/index.html ':ignore :target= blank')
   - [Online NPC Generator](CharacterCreator/NPC/index.html ':ignore :target= blank')
   - [Download Offline Character Creator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-Character-Creator-v1.14.zip ':ignore')
-  - [Download Offline NPC Generator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-NPC-Generator-v4.11.zip ':ignore')
+  - [Download Offline NPC Generator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-NPC-Generator-v4.13.zip ':ignore')
         
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)

@@ -45,6 +45,63 @@ function generateName(gender, eraIndex) {
             return rules.find(([r]) => r.test(role))?.[1] || (type === 'Combatant' ? 'Soldier/Mercenary' : type === 'Specialist' ? 'Technician' : 'Laborer');
         }
         // SKILL ALLOCATION
+        const skillAttributes = {
+  "Academics": [
+    "INT"
+  ],
+  "Athletics": [
+    "STR",
+    "DEX"
+  ],
+  "Close Combat": [
+    "STR"
+  ],
+  "Crafting": [
+    "DEX",
+    "INT"
+  ],
+  "Finesse": [
+    "DEX"
+  ],
+  "Influence": [
+    "PRS",
+    "STR"
+  ],
+  "Investigation": [
+    "INT"
+  ],
+  "Medicine": [
+    "INT"
+  ],
+  "Perception": [
+    "ACT"
+  ],
+  "Performance": [
+    "PRS"
+  ],
+  "Ranged Combat": [
+    "DEX"
+  ],
+  "Stealth": [
+    "DEX"
+  ],
+  "Survival": [
+    "ACT",
+    "INT"
+  ],
+  "Technology": [
+    "INT"
+  ],
+  "Vehicle": [
+    "DEX",
+    "INT"
+  ]
+};
+const attributeOrder = ["STR", "DEX", "RES", "INT", "ACT", "PRS"];
+function baseSkillPool(name, level, attributes) {
+    return skillAttributes[name].map(attr => `${attr} ${level + attributes[attributeOrder.indexOf(attr)]}d6`).join(" / ");
+}
+
         function buildSkills(bg, t) {
             const ranks = Object.fromEntries(basic.map(k => [k, 1])), spent = {};
             const pool = backgrounds[bg];
@@ -240,28 +297,39 @@ function generateName(gender, eraIndex) {
             el('h3', 'Character profile', p);
             for (const [k, v] of [['Appearance', n.appearance], ['Personality', n.personality], ['Motivation', n.motivation], ['Initial attitude', n.attitude], ['Secret', n.secret], ['Adventure hook', n.hook]])
                 line(p, k, v);
+            let left = p, right = p;
+            if (n.format !== 'Narrative only') {
+                const core = el('div', undefined, p); core.className = 'sheet-core';
+                left = el('div', undefined, core); left.className = 'sheet-left';
+                right = el('div', undefined, core); right.className = 'sheet-right';
+            }
             if (n.format === 'Full character') {
-                el('h3', 'Attributes & skills', p);
-                line(p, 'Background', n.background);
-                line(p, 'Experience Level', n.level);
-                line(p, 'Advancement XP', `${n.advancement.spent} spent / ${n.advancement.earned} earned; ${n.advancement.remaining} saved`);
-                const s = el('div', undefined, p);
+                el('h3', 'Attributes', left);
+                line(right, 'Background', n.background);
+                line(right, 'Experience Level', n.level);
+                line(right, 'Advancement XP', `${n.advancement.spent} spent / ${n.advancement.earned} earned; ${n.advancement.remaining} saved`);
+                const s = el('div', undefined, left);
                 s.className = 'stats';
                 ['STR', 'DEX', 'RES', 'INT', 'ACT', 'PRS'].forEach((k, i) => {
                     const x = el('div', k, s);
                     el('b', n.a[i], x);
                 });
-                line(p, 'Basic Skills', n.skills.map(x => x.join(' ')).join(', '));
-                line(p, 'Starting Wealth', 'GM determines');
+                el('h3', 'Skills', right);
+                const table = el('table', undefined, right); table.className = 'skill-table';
+                const head = el('tr', undefined, el('thead', undefined, table));
+                el('th', 'Skill', head); el('th', 'Level', head); el('th', 'Base Dice Pool', head);
+                const body = el('tbody', undefined, table);
+                for (const skill of n.skills) { const row = el('tr', undefined, body); el('td', skill[0], row); el('td', skill[1], row); el('td', baseSkillPool(skill[0], skill[1], n.a), row); }
+                line(right, 'Starting Wealth', 'GM determines');
             }
             if (n.format === 'Fixed-rating opponent') {
-                el('h3', 'Fixed opponent ratings', p);
-                ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(p, k, n.ratings[i] ?? '—'));
-                line(p, 'Occupational profile', n.profile);
-                line(p, 'Size', 'Normal');
-                line(p, 'Speed', 'Average (30 ft)');
-                line(p, 'Close Combat weapon', n.gear.find(g => /cutlass|saber|bayonet|club|knife|baton/i.test(g)) || 'Unarmed');
-                el('small', 'Conditions adjust player dice pools, not these ratings.', p);
+                el('h3', 'Fixed opponent ratings', right);
+                ['Close Combat Attack', 'Ranged Attack', 'Physical Defense', 'Mental Defense', 'Social Defense'].forEach((k, i) => line(right, k, n.ratings[i] ?? '—'));
+                line(right, 'Occupational profile', n.profile);
+                line(right, 'Size', 'Normal');
+                line(right, 'Speed', 'Average (30 ft)');
+                line(right, 'Close Combat weapon', n.gear.find(g => /cutlass|saber|bayonet|club|knife|baton/i.test(g)) || 'Unarmed');
+                el('small', 'Conditions adjust player dice pools, not these ratings.', right);
             }
             el('h3', 'Edges & Hindrances', p);
             line(p, 'Edge Points', n.points);
@@ -278,8 +346,8 @@ function generateName(gender, eraIndex) {
                 el('small', 'GM interprets these traits in this format; fixed ratings remain unchanged.', p);
             }
             if (n.format !== 'Narrative only') {
-                el('h3', 'Wound slots', p);
-                const w = el('div', undefined, p);
+                el('h3', 'Injury Tracker', left);
+                const w = el('div', undefined, left);
                 w.className = 'wounds';
                 ['Minor', 'Serious', 'Critical', 'Lethal'].forEach((k, i) => {
                     const x = el('div', undefined, w);
@@ -314,7 +382,7 @@ function generateName(gender, eraIndex) {
         // BATCH GENERATION
         function generate() {
             $('results').replaceChildren();
-            const count = Math.max(1, Math.min(20, Math.floor(Number($('count').value) || 1)));
+            const count = Math.max(1, Math.min(10, Math.floor(Number($('count').value) || 1)));
             $('count').value = count;
             for (let i = 0; i < count; i++)
                 render(make());
@@ -414,5 +482,15 @@ window.addEventListener('afterprint', () => {
 async function printNPCs() {
     if (document.fonts) await document.fonts.ready;
     fitNPCsForPrint();
+    const previousTitle = document.title;
+    const cards = document.querySelectorAll('#results > article');
+    if (cards.length === 1) document.title = cards[0].querySelector('h2').textContent.trim() || previousTitle;
+    window.addEventListener('afterprint', () => { document.title = previousTitle; }, {once:true});
     window.print();
 }
+
+const theme = $('theme');
+try { theme.value = localStorage.getItem('jtta-workshop-theme') || 'Expedition'; } catch(e) {}
+if (!theme.value) theme.value = 'Expedition';
+function applyTheme(){ document.body.dataset.theme = theme.value; try { localStorage.setItem('jtta-workshop-theme', theme.value); } catch(e) {} }
+theme.addEventListener('change', applyTheme); applyTheme();

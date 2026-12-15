@@ -10,7 +10,7 @@ Select Experience Level 1–9 in Attributes, then use the eight tabs to create a
 - `js/creator.js`: state, UI, save/load and sheet rendering.
 - `css/`: screen and print styles.
 
-Rules source: supplied JTTA repository revision 63f4aefc07119ed3d180d7f837b132537f01f45c, 25 November 2026. Character chapters 02.0–02.7 and Equipment 03.5–03.6. Data includes 26 Backgrounds, 15 Skills, 37 Edges, 30 Hindrances and 114 equipment listings. Source descriptions are reproduced/adapted for display. See https://captquisy.github.io/JTTA-TTRPG/ for the full rules.
+Rules source: supplied JTTA repository revision 63f4aefc07119ed3d180d7f837b132537f01f45c, 25 November 2026. Character chapters 02.0–02.7 and Equipment 03.5–03.6. Data includes 26 Backgrounds, 15 Skills, 37 Edges, 30 Hindrances and 723 equipment listings (updated in v2.3). Source descriptions are reproduced/adapted for display. See https://captquisy.github.io/JTTA-TTRPG/ for the full rules.
 
 GM decisions: historical availability, signature item selection, issued equipment, reasonable quantities, Wealth/Poverty adjustments and campaign-specific restrictions remain subject to GM approval. The application tracks selections rather than currency. Equipment profiles and situational Edge modifiers are not automatically calculated. Custom equipment is supported; custom Backgrounds/Edges/Hindrances require editing the data files. Combat tracking and extraordinary powers are not implemented. Random generation allows swaps and rerolls; GM supervises generation. No Archetypes appear in this source's creation procedure.
 
@@ -63,3 +63,18 @@ Name and gender moved to Character Setup; X-Factor is step 5 when enabled. Load 
 
 ## v2.2
 Equipment rows use compact + and − controls beside item text, with Issued below selected items. Review and print place Attributes and Injury Tracker on the left and Skills on the right; narrow screens stack the columns. No rules or JSON changes.
+
+## v2.3
+Imported all 723 listings from 03.6-Equipment-List-Expanded.md across 16 categories. Category, availability, era, cost and text filters combine; results show a count and subcategory where applicable. Existing inventory and JSON format remain unchanged. Repeated entries in different source categories are retained.
+
+## v2.4
+
+Equipment catalog, selected equipment, and character sheet equipment are displayed alphabetically by item name. Filters and original item indices are preserved.
+
+## v2.5
+
+Equipment availability uses multi-select checkboxes, matching the cost filter. No selection shows all availability levels. Clear availability filters resets only this filter. Other filters continue to combine with it.
+
+## v2.6
+
+Moved the Equipment category dropdown below the Equipment availability checkboxes. Filter behavior is unchanged.

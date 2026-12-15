@@ -6,7 +6,7 @@
   - [Read Me](CharacterCreator/README.md)
   - [Online Character Workshop](CharacterCreator/JTTA-Character-Creator/index.html ':ignore :target= blank')
   - [Online NPC Generator](CharacterCreator/NPC/index.html ':ignore :target= blank')
-  - [Download Offline Character Workshop](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-Character-Workshop-v2.2.zip ':ignore')
+  - [Download Offline Character Workshop](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-Character-Workshop-v2.6.zip ':ignore')
   - [Download Offline NPC Generator](https://captquisy.github.io/JTTA-TTRPG/CharacterCreator/JTTA-NPC-Generator-v5.2.zip ':ignore')
         
 - **Rules Reference**

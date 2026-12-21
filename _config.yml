@@ -1,19 +1,14 @@
 title: Journey Through the Ages
 description: System Reference Document
+
 theme: jekyll-theme-midnight
 
-url: "https://CaptQuisy.github.io"
+url: "https://captquisy.github.io"
 baseurl: "/JTTA-TTRPG"
 
-remote_theme: just-the-docs/just-the-docs
+show_downloads: false
+
+markdown: kramdown
 
 plugins:
-  - jekyll-remote-theme
-
-search_enabled: true
-
-color_scheme: dark
-
-aux_links:
-  "Journey Through the Ages":
-    - "https://CaptQuisy.github.io"
+  - jekyll-seo-tag

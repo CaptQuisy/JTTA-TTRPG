@@ -19,6 +19,7 @@
 
 - **Adventures**
   - [WW2 D-Day Broken Causeway](Adventures/WW2/BrokenCausewaySummary.md)
+    - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
   - [QuickStart Rules](Adventures/JTTA_QuickStart.md)
     
 - **Additional Information**

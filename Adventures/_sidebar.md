@@ -3,6 +3,7 @@
    
 - **Adventures**
   - [Broken Causeway Summary](Adventures/WW2/BrokenCausewaySummary.md)
+  - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
   - [QuickStart](../JTTA_QuickStart.md)
 
 - **Rules Reference**

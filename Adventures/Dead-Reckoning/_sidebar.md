@@ -2,11 +2,14 @@
   - [Welcome to Journey Through The Ages](01.0-Welcome-to-Journey-Through-The-Ages.md)
    
 - **Adventures**
-  - [Broken Causeway Summary](Adventures/WW2/BrokenCausewaySummary.md)
-  - [WW2 D-Day Broken Causeway](Adventures/WW2/WW2-D-Day.md)
-  - [WW2 Soldiers](Adventures/WW2/WW2-Soldiers.md)
-  - [QuickStart](Adventures/JTTA_QuickStart.md)
 
+  - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
+  - [New Rules](Adventures/Dead-Reckoning/Other-Rules.md)
+  - [Act I](Adventures/Dead-Reckoning/Act-I.md)
+  - [Act II](Adventures/Dead-Reckoning/Act-II.md)
+  - [Act III](Adventures/Dead-Reckoning/Act-III.md)
+  - [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer.md)
+  
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)
   - [Core Rules](Core/04.0-Core-Rules.md)

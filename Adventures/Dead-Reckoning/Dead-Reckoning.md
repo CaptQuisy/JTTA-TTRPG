@@ -35,7 +35,7 @@ However, the pirates have their own problems, and not everyone aboard either ves
 
 The [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
 
-The pirates operate from a converted mining survey vessel called the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger). Their captain, [Mara-Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss), has arranged for a member of the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) crew to provide cargo manifests, security information, and assistance during the boarding.
+The pirates operate from a converted mining survey vessel called the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger). Their captain, [Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss), has arranged for a member of the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) crew to provide cargo manifests, security information, and assistance during the boarding.
 
 The conspirator is [Elias Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer), the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) cargo and logistics officer. [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
 
@@ -99,7 +99,7 @@ The portrait direction for all characters is consistent: photorealistic, cinemat
 | [Daniel Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke)    | Captain                | 58  | Captured              |
 | [Ingrid Solberg](Adventures/Dead-Reckoning/Wayfarer-Crew/Ingrid-Solberg)  | First Officer          | 42  | Hiding                |
 | [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta)        | Navigation Officer     | 31  | Captured              |
-| [SofianAlvarez](Adventures/Dead-Reckoning/Wayfarer-Crew/Sofia-Alvarez)    | Communications Officer | 35  | Detained              |
+| [Sofian Alvarez](Adventures/Dead-Reckoning/Wayfarer-Crew/Sofia-Alvarez)   | Communications Officer | 35  | Detained              |
 | [Naomi Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen)          | Chief Engineer         | 46  | Captured              |
 | [Viktorn Sokolov](Adventures/Dead-Reckoning/Wayfarer-Crew/Viktor-Sokolov) | Propulsion Technician  | 51  | Wounded, captured     |
 | [Malik Adeyemi](Adventures/Dead-Reckoning/Wayfarer-Crew/Malik-Adeyemi)    | Electrical Technician  | 29  | Captured              |
@@ -132,11 +132,11 @@ The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scaven
 
 ## **Pirate Leadership**
 
-[Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss)
+[Captain Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss)
 
-[Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler)
+[ Boarding Commander Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler)
 
-[JonahVickers](Adventures/Dead-Reckoning//Jonah-Vickers)
+[Engineer Jonah Vickers](Adventures/Dead-Reckoning//Jonah-Vickers)
 
 ### **The Scavenger — Pirate Crew**
 
@@ -149,23 +149,23 @@ The remaining ten pirates have distinct personalities, backgrounds, and motivati
 
 ## **Boarding Party — Six Remaining Pirates**
 
-| Name                                                                                | Age | Role                   | Personality                 |
-| ----------------------------------------------------------------------------------- | --- | ---------------------- | --------------------------- |
-| [Darius Holt](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Darius%20Holt)     | 45  | Veteran Mercenary      | Ruthless, disciplined       |
-| [Irina Volkov](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Irina%20Volkov)   | 34  | Security Specialist    | Suspicious, loyal to Voss   |
-| [Anton Briggs](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Anton%20Briggs)   | 31  | Pirate Enforcer        | Hotheaded, loyal to Kessler |
-| [Mina Sato](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Mina%20Sato)         | 26  | Electronics Technician | Clever, opportunistic       |
-| [Gabriel Costa](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Gabriel%20Costa) | 40  | Cargo Specialist       | Practical, self-serving     |
-| [Silas Boone](Adventures/Dead-Reckoning/Pirates/Boarding-Pirates#Silas%20Boone)     | 23  | Junior Pirate          | Inexperienced, nervous      |
+| Name                                                             | Age | Role                   | Personality                 |
+| ---------------------------------------------------------------- | --- | ---------------------- | --------------------------- |
+| [Darius Holt](Adventures/Dead-Reckoning/Pirates/Darius-Holt)     | 45  | Veteran Mercenary      | Ruthless, disciplined       |
+| [Irina Volkov](Adventures/Dead-Reckoning/Pirates/Irina-Volkov)   | 34  | Security Specialist    | Suspicious, loyal to Voss   |
+| [Anton Briggs](Adventures/Dead-Reckoning/Pirates/Anton-Briggs)   | 31  | Pirate Enforcer        | Hotheaded, loyal to Kessler |
+| [Mina Sato](Adventures/Dead-Reckoning/Pirates/Mina-Sato)         | 26  | Electronics Technician | Clever, opportunistic       |
+| [Gabriel Costa](Adventures/Dead-Reckoning/Pirates/Gabriel-Costa) | 40  | Cargo Specialist       | Practical, self-serving     |
+| [Silas Boone](Adventures/Dead-Reckoning/Pirates/Silas-Boone)     | 23  | Junior Pirate          | Inexperienced, nervous      |
 
 ## **Scavenger Ship Crew — Four Pirates**
 
-| Name                                                                             | Age | Role                       | Personality            |
-| -------------------------------------------------------------------------------- | --- | -------------------------- | ---------------------- |
-| [Petra Novak](Adventures/Dead-Reckoning/Pirates/Scavenger-Crew#Petra%20Novak)    | 47  | Pilot and Second Officer   | Cynical, dependable    |
-| [Tariq Nasser ](Adventures/Dead-Reckoning/Pirates/Scavenger-Crew#Tariq%20Nasser) | 36  | Communications Officer     | Observant, calculating |
-| [Harlan Webb](Adventures/Dead-Reckoning/Pirates/Scavenger-Crew#Harlan%20Webb)    | 56  | Propulsion Engineer        | Gruff, disillusioned   |
-| [Amara Diallo](Adventures/Dead-Reckoning/Pirates/Scavenger-Crew#Amara%20Diallo)  | 32  | Docking and Cargo Operator | Independent, pragmatic |
+| Name                                                            | Age | Role                       | Personality            |
+| --------------------------------------------------------------- | --- | -------------------------- | ---------------------- |
+| [Petra Novak](Adventures/Dead-Reckoning/Pirates/Petra-Novak)    | 47  | Pilot and Second Officer   | Cynical, dependable    |
+| [Tariq Nasser ](Adventures/Dead-Reckoning/Pirates/Tariq-Nasser) | 36  | Communications Officer     | Observant, calculating |
+| [Harlan Webb](Adventures/Dead-Reckoning/Pirates/Harlan-Webb)    | 56  | Propulsion Engineer        | Gruff, disillusioned   |
+| [Amara Diallo](Adventures/Dead-Reckoning/Pirates/Amara-Diallo)  | 32  | Docking and Cargo Operator | Independent, pragmatic |
 
 # **5. Revised Three-Act Adventure**
 

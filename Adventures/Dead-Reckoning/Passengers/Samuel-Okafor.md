@@ -4,7 +4,7 @@ aliases:
 ---
 # Dr. Samuel Okafor - Physician
 
-![[Dr-Okafor.png]]
+![Dr-Okafor](../Images/Dr-Okafor.png)
 
 **Age:** 52
 

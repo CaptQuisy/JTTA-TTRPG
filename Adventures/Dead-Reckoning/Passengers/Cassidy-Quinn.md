@@ -1,5 +1,5 @@
 # Cassidy Quinn - Pilot
-![[Cassidy-Quinn.png]]
+![Cassidy-Quinn](../Images/Cassidy-Quinn.png)
 
 
 **Age:** 36

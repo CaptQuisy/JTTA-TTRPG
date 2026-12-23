@@ -4,7 +4,7 @@ aliases:
 ---
 # Jonah Vickers
 
-![[Jonah-Vickers.png]]
+![Jonah-Vickers](../Images/Jonah-Vickers.png)
 
 
 **Age:** 27 | **Position:** Pirate Engineer

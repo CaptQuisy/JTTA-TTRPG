@@ -1,6 +1,6 @@
 # Marcus Hale - Soldier
 
-![[Marcus-Hale.png]]
+![Marcus-Hale](../Images/Marcus-Hale.png)
 
 **Age:** 44
 

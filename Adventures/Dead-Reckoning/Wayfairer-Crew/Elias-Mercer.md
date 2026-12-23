@@ -4,7 +4,7 @@ aliases:
 ---
 # Elias Mercer - Cargo and Logistics Officer
 
-![[Elias-Mercer.png]]
+![Elias-Mercer](../Images/Elias-Mercer.png)
 
 **Age:** 39 | **Position:** Cargo and Logistics Officer
 

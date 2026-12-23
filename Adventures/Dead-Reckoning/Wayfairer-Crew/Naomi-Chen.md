@@ -5,7 +5,7 @@ aliases:
 ---
 # Naomi Chen - Chief Engineer
 
-![[Naomi-Chen.png]]
+![Naomi-Chen](../Images/Naomi-Chen.png)
 
 **Age:** 46 | **Position:** Chief Engineer
 

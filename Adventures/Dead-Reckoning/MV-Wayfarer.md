@@ -4,7 +4,8 @@ aliases:
 ---
 # The MV Wayfarer
 
-![[MV-WayFarer-Near-Jupiter.png]]
+
+![MV-WayFarer-Near-Jupiter](Images/MV-WayFarer-Near-Jupiter.png)
 
 The _Wayfarer_ is a 34-year-old Meridian-class interplanetary transport designed to carry passengers and commercial cargo between established settlements throughout the Solar System.
 
@@ -90,13 +91,13 @@ Conceptual cross section. Room dimensions and deck spacing are not to scale.
 |3 – Inner Deck|22 m|0.28g|Crew accommodations and operations|
 |4 – Service Deck|17 m|0.21g|Maintenance and environmental systems|
 |Axial Transfer Assembly|0–3 m|Near zero|Access to stationary ship sections|
-![[WayfarerHubDiagram1.png]]
+![WayfarerHubDiagram1](Images/WayfarerHubDiagram1.png)
 
-![[WayfarerHubDiagram2.png]]
+![WayfarerHubDiagram2](Images/WayfarerHubDiagram2.png)
 
 # **Deck 1 – Passenger Habitation**
 
-![[WayfarerHubDeck1Diagram.png]]
+![WayfarerHubDeck1Diagram](Images/WayfarerHubDeck1Diagram.png)
 The outermost deck provides the highest artificial gravity and contains the majority of the passenger accommodations. A continuous circular corridor connects the various residential compartments.
 
 The WayFarer's accommodations were designed for practicality rather than luxury.
@@ -126,7 +127,7 @@ The WayFarer's accommodations were designed for practicality rather than luxury.
 
 # **Deck 2 – Common Facilities**
 
-![[WayfarerHubDeck2Diagram.png]]
+![WayfarerHubDeck2Diagram](Images/WayfarerHubDeck2Diagram.png)
 This deck serves as the social center of the WayFarer. Passengers spend much of their waking time here during the lengthy voyage to Callisto.
 
 | Room                      | Quantity | Description                                                                 |
@@ -139,25 +140,25 @@ This deck serves as the social center of the WayFarer. Passengers spend much of 
 | Exercise Room             | 1        | Resistance machines, stationary bicycles and rehabilitation equipment.      |
 | Quiet Room                | 1        | Small library, reading area and private relaxation space.                   |
 | Hydroponic Garden         | 1        | Small garden providing supplemental fresh produce and recreation.           |
-| Passenger Services Office | 1        | [[Elena-Reyes]]'s office and passenger assistance station.                  |
+| Passenger Services Office | 1        | [Elena-Reyes](Wayfairer-Crew/Elena-Reyes.md)'s office and passenger assistance station.                  |
 | Medical Bay               | 1        | Two examination beds, diagnostic equipment and basic medical supplies.      |
 | Medical Storage           | 1        | Pharmaceuticals and emergency medical equipment.                            |
 | Restrooms                 | 2        | Shared public facilities.                                                   |
 
-The WayFarer does not employ a physician. The medical bay is normally maintained by [[Elena-Reyes]], who has basic emergency medical training. [[Samuel-Okafor.md|Dr. Okafor]] has volunteered his services during the voyage.
+The WayFarer does not employ a physician. The medical bay is normally maintained by [Elena-Reyes](Wayfairer-Crew/Elena-Reyes.md), who has basic emergency medical training. [Dr. Okafor](Passengers/Samuel-Okafor.md) has volunteered his services during the voyage.
 
 ### **Adventure Opportunities**
 
 - The characters are gathered here when the pirate attack begins.
 - The pirates establish a passenger detention area in the main common room.
-- [[Samuel-Okafor.md|Dr. Okafor]] establishes an emergency treatment station.
-- [[Nadia-Farouk]] attempts to negotiate with the pirates.
-- [[Marcus-Hale]] helps maintain order among frightened passengers.
+- [Dr. Okafor](Passengers/Samuel-Okafor.md) establishes an emergency treatment station.
+- [Nadia-Farouk](Passengers/Nadia-Farouk.md) attempts to negotiate with the pirates.
+- [Marcus-Hale](Passengers/Marcus-Hale.md) helps maintain order among frightened passengers.
 - The galley and storage compartments provide opportunities for exploration and concealment.
 
 # **Deck 3 – Crew Habitation and Operations**
 
-![[WayfarerHubDeck3Diagram.png]]
+![WayfarerHubDeck3Diagram](Images/WayfarerHubDeck3Diagram.png)
 The inner habitation deck is restricted to authorized personnel. It contains crew accommodations, administrative facilities, and the systems responsible for operating the rotating hub.
 
 Although the WayFarer currently operates with eleven crew members, this deck was originally designed to support twenty-two.
@@ -182,16 +183,16 @@ Although the WayFarer currently operates with eleven crew members, this deck was
 
 ### **Adventure Opportunities**
 
-- [[Ingrid-Solberg.md|First Officer Solberg]] is hiding in the crew accommodations.
-- Evidence of [[Elias-Mercer.md|Mercer]]'s betrayal can be discovered in his office or cabin.
+- [First Officer Solberg](Wayfairer-Crew/Ingrid-Solberg.md) is hiding in the crew accommodations.
+- Evidence of [Mercer](Wayfairer-Crew/Elias-Mercer.md)'s betrayal can be discovered in his office or cabin.
 - The characters may gain access to the security equipment locker.
-- [[Sofia-Alvarez]] can assist with restoring internal communications.
+- [Sofia-Alvarez](Wayfairer-Crew/Sofia-Alvarez.md) can assist with restoring internal communications.
 - Corporate correspondence reveals the company's history of ignoring maintenance requests.
 - Characters can investigate problems with the habitation hub's rotation system.
 
 # **Deck 4 – Maintenance and Utilities**
 
-![[WayfarerHubDeck4Diagram.png]]
+![WayfarerHubDeck4Diagram](Images/WayfarerHubDeck4Diagram.png)
 The innermost deck is primarily dedicated to the equipment necessary to maintain a habitable environment within the rotating hub.
 
 It is considerably noisier, warmer, and more cramped than the other decks. Passengers are prohibited from entering this area without authorization.
@@ -215,7 +216,7 @@ It is considerably noisier, warmer, and more cramped than the other decks. Passe
 
 ### **Adventure Opportunities**
 
-- [[Tessa-Ward]] initially hides within the maintenance network.
+- [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md) initially hides within the maintenance network.
 - Characters investigate and repair damaged environmental systems.
 - Injured or missing crew members may be discovered.
 - Deteriorating machinery creates environmental hazards.
@@ -271,12 +272,12 @@ Designed more than three decades ago, the bridge is a mixture of original equipm
 
 | Station            | Primary Functions                                                                     | Assigned Officer                  |
 | ------------------ | ------------------------------------------------------------------------------------- | --------------------------------- |
-| Command            | Overall ship operations, authorization, emergency decisions and coordination.         | [[Daniel-Rourke\|Captain Rourke]] |
-| Operations         | Internal ship operations, crew coordination, security and emergency response.         | [[Ingrid-Solberg]]                |
-| Flight Control     | Propulsion commands, maneuvering, attitude control and docking operations.            | [[Arjun-Mehta]]                   |
-| Navigation         | Course plotting, orbital calculations, tracking and collision avoidance.              | [[Arjun-Mehta]]                   |
-| Communications     | External communications, distress signals and internal communications.                | [[Sofia-Alvarez]]                 |
-| Systems Monitoring | Monitoring power, life support, propulsion, hull integrity and habitation hub status. | [[Sofia-Alvarez]]                 |
+| Command            | Overall ship operations, authorization, emergency decisions and coordination.         | [Captain Rourke](Daniel-Rourke%5C) |
+| Operations         | Internal ship operations, crew coordination, security and emergency response.         | [Ingrid-Solberg](Wayfairer-Crew/Ingrid-Solberg.md)                |
+| Flight Control     | Propulsion commands, maneuvering, attitude control and docking operations.            | [Arjun-Mehta](Wayfairer-Crew/Arjun-Mehta.md)                   |
+| Navigation         | Course plotting, orbital calculations, tracking and collision avoidance.              | [Arjun-Mehta](Wayfairer-Crew/Arjun-Mehta.md)                   |
+| Communications     | External communications, distress signals and internal communications.                | [Sofia-Alvarez](Wayfairer-Crew/Sofia-Alvarez.md)                 |
+| Systems Monitoring | Monitoring power, life support, propulsion, hull integrity and habitation hub status. | [Sofia-Alvarez](Wayfairer-Crew/Sofia-Alvarez.md)                 |
 
 Due to the reduced crew complement, officers frequently operate multiple stations simultaneously.
 
@@ -369,7 +370,7 @@ In addition to the main bridge, the forward command section contains several sup
 | Main Access Chamber                  | Connects the forward section to the stationary central spine.                          |
 | Maintenance Compartment              | Provides access to internal utility systems and equipment.                             |
 
-![[WayfarerBridgeDiagram.png]]
+![WayfarerBridgeDiagram](Images/WayfarerBridgeDiagram.png)
 
 ## **Division of Ship Control**
 
@@ -394,13 +395,13 @@ Engineering retains independent safety controls over the reactor and propulsion 
 
 # **During the Pirate Takeover**
 
-[[Mara-Voss.md|Captain Voss]], [[Boarding-Pirates.md#Darius Holt|Darius Holt]], and [[Boarding-Pirates.md#Irina Volkov|Irina Volkov]] occupy the bridge. [[Daniel-Rourke.md|Captain Rourke]] and Navigation Officer [[Arjun-Mehta]] are held captive.
+[Captain Voss](Pirates/Mara-Voss.md), [](Pirates/Boarding-Pirates.md#Darius%20Holt|Darius%20Holt), and [](Pirates/Boarding-Pirates.md#Irina%20Volkov|Irina%20Volkov) occupy the bridge. [Captain Rourke](Wayfairer-Crew/Daniel-Rourke.md) and Navigation Officer [Arjun-Mehta](Wayfairer-Crew/Arjun-Mehta.md) are held captive.
 
 The pirates have acquired control over navigation, external communications, flight commands, and shipwide announcements. However, their authority over other systems depends upon the cooperation of the pirates occupying engineering and the functionality of the ship's deteriorating equipment.
 
 ## **Potential Adventure Objectives**
 
-- Rescue [[Daniel-Rourke.md|Captain Rourke]] and [[Arjun-Mehta]].
+- Rescue [Captain Rourke](Wayfairer-Crew/Daniel-Rourke.md) and [Arjun-Mehta](Wayfairer-Crew/Arjun-Mehta.md).
 - Restore external communications.
 - Transmit an emergency distress signal.
 - Recover evidence from the ship's computer records.
@@ -423,7 +424,7 @@ The aft section is strictly restricted to authorized crew members. It is the lea
 
 The aft section is divided into five principal zones, arranged along the ship's longitudinal axis.
 
-![[WayfarerAftDiagram.png]]
+![WayfarerAftDiagram](Images/WayfarerAftDiagram.png)
 
 |Zone|Primary Function|Gravity|
 |---|---|---|
@@ -439,7 +440,7 @@ The aft transfer section provides the primary connection between the rotating ha
 
 Crew members report here before proceeding to their assigned workstations.
 
-![[WayfarerAftTransferDiagram.png]]
+![WayfarerAftTransferDiagram](Images/WayfarerAftTransferDiagram.png)
 ## **Compartments**
 
 |Room|Quantity|Description|
@@ -467,7 +468,7 @@ The cargo section occupies the largest portion of the aft spacecraft. It consist
 
 The WayFarer has a rated cargo capacity of approximately 1,800 metric tons, subject to cargo density, volume, propulsion requirements, and structural loading limits.
 
-![[WayfarerAftCargoDiagram.png]]
+![WayfarerAftCargoDiagram](Images/WayfarerAftCargoDiagram.png)
 ## **Compartments**
 
 |Room|Quantity|Description|
@@ -523,13 +524,13 @@ The _Scavenger_ is attached to the port docking interface during the adventure
 
 Engineering is responsible for maintaining the WayFarer's propulsion equipment, electrical distribution, thermal regulation, mechanical systems, and the supporting equipment required for spacecraft operation.
 
-It is staffed by Chief Engineer [[Naomi-Chen]], [[Viktor-Sokolov]], [[Malik-Adeyemi]], and [[Tessa-Ward]].
+It is staffed by Chief Engineer [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md), [Viktor-Sokolov](Wayfairer-Crew/Viktor-Sokolov.md), [Malik-Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md), and [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md).
 
 Decades of modifications have transformed the engineering section into a complicated collection of original equipment, refurbished components, obsolete machinery, and newer replacement systems.
 
 Many systems require frequent manual intervention to remain operational.
 
-![[WayfarerAftEngineeringDiagram.png]]
+![WayfarerAftEngineeringDiagram](Images/WayfarerAftEngineeringDiagram.png)
 ## **Compartments**
 
 |Room|Quantity|Description|
@@ -554,12 +555,12 @@ Many systems require frequent manual intervention to remain operational.
 
 | Station                              | Primary Functions                                                  | Assigned Crew Member |
 | ------------------------------------ | ------------------------------------------------------------------ | -------------------- |
-| Engineering Command                  | Overall engineering operations and emergency coordination.         | [[Naomi-Chen]]       |
-| Propulsion Systems                   | Drive performance, propulsion readiness and propellant monitoring. | [[Viktor-Sokolov]]   |
-| Electrical Systems                   | Power generation, distribution and backup power.                   | [[Malik-Adeyemi]]    |
-| Environmental and Mechanical Systems | Thermal management, mechanical equipment and support machinery.    | [[Tessa-Ward]]       |
+| Engineering Command                  | Overall engineering operations and emergency coordination.         | [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md)       |
+| Propulsion Systems                   | Drive performance, propulsion readiness and propellant monitoring. | [Viktor-Sokolov](Wayfairer-Crew/Viktor-Sokolov.md)   |
+| Electrical Systems                   | Power generation, distribution and backup power.                   | [Malik-Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md)    |
+| Environmental and Mechanical Systems | Thermal management, mechanical equipment and support machinery.    | [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md)       |
 | Diagnostics                          | Fault isolation, maintenance scheduling and technical records.     | Shared               |
-| Reactor Monitoring                   | Reactor output, operating temperatures and safety status.          | [[Malik-Adeyemi]]    |
+| Reactor Monitoring                   | Reactor output, operating temperatures and safety status.          | [Malik-Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md)    |
 |                                      |                                                                    |                      |
 
 ## **Common Engineering Problems**
@@ -577,8 +578,8 @@ These problems existed before the pirate attack and help explain why the situati
 
 ### **Adventure Opportunities**
 
-- Rescuing [[Naomi-Chen.md|Chen]], [[Viktor-Sokolov.md|Sokolov]], and [[Malik-Adeyemi.md|Adeyemi]].
-- Negotiating with [[Jonah-Vickers]].
+- Rescuing [Chen](Wayfairer-Crew/Naomi-Chen.md), [Sokolov](Wayfairer-Crew/Viktor-Sokolov.md), and [Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md).
+- Negotiating with [Jonah-Vickers](Pirates/Jonah-Vickers.md).
 - Restoring engineering control.
 - Diagnosing the ship's developing emergency.
 - Stabilizing electrical and thermal management systems.
@@ -592,7 +593,7 @@ The reactor is located aft of the engineering section to maximize its separation
 
 Most reactor equipment is remotely monitored. Personnel access is restricted during power generation, with maintenance undertaken according to established safety procedures.
 
-![[WayfarerAftReactorDiagram.png]]
+![WayfarerAftReactorDiagram](Images/WayfarerAftReactorDiagram.png)
 ## **Compartments and Equipment**
 
 |Room or System|Quantity|Description|
@@ -640,7 +641,7 @@ The propulsion section occupies the rearmost portion of the spacecraft. It consi
 
 Only a small number of compartments are pressurized for personnel access.
 
-![[WayfarerAftPropulsionDiagram.png]]
+![WayfarerAftPropulsionDiagram](Images/WayfarerAftPropulsionDiagram.png)
 ## **Compartments and Equipment**
 
 | Room or System                  | Quantity | Description                                                       |
@@ -681,12 +682,12 @@ The WayFarer's nuclear-electric propulsion system is designed for sustained, eff
 
 | Crew Member        | Primary Work Location                          |
 | ------------------ | ---------------------------------------------- |
-| [[Naomi-Chen]]     | Engineering Control Room                       |
-| [[Viktor-Sokolov]] | Engineering and Propulsion                     |
-| [[Malik-Adeyemi]]  | Electrical Distribution and Reactor Monitoring |
-| [[Tessa-Ward]]     | Maintenance Workshops and Utility Compartments |
-| [[Elias-Mercer]]   | Cargo Control and Logistics                    |
-| [[Koa-Tanielu]]    | Cargo Holds and Docking Chambers               |
+| [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md)     | Engineering Control Room                       |
+| [Viktor-Sokolov](Wayfairer-Crew/Viktor-Sokolov.md) | Engineering and Propulsion                     |
+| [Malik-Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md)  | Electrical Distribution and Reactor Monitoring |
+| [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md)     | Maintenance Workshops and Utility Compartments |
+| [Elias-Mercer](Wayfairer-Crew/Elias-Mercer.md)   | Cargo Control and Logistics                    |
+| [Koa-Tanielu](Wayfairer-Crew/Koa-Tanielu.md)    | Cargo Holds and Docking Chambers               |
 
 # **Major Ship Systems**
 

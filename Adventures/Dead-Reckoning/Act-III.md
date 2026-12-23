@@ -8,13 +8,13 @@ aliases:
 
 **Estimated Duration:** 1–2 hours.
 
-The pirates are running out of time. Their cargo transfer has been delayed, their boarding party may have suffered casualties, and the [[MV-Wayfarer.md|Wayfarer's]] condition is worsening.
+The pirates are running out of time. Their cargo transfer has been delayed, their boarding party may have suffered casualties, and the [Wayfarer's](MV-Wayfarer.md) condition is worsening.
 
 The characters now have leverage.
 
 ### **Scene 1 – Negotiating with Voss**
 
-[[Mara-Voss.md|Captain Voss]] opens negotiations with the characters through the ship's communications system.
+[Captain Voss](Pirates/Mara-Voss.md) opens negotiations with the characters through the ship's communications system.
 
 Her initial proposal is simple: allow the pirates to complete the cargo transfer and depart, and she will release the hostages.
 
@@ -25,7 +25,7 @@ The characters may demand better terms.
 | Characters' Demands                         | Voss's Position                             |
 | ------------------------------------------- | ------------------------------------------- |
 | Release injured passengers and crew         | Willing                                     |
-| Release [[Daniel-Rourke\|Captain Rourke]]   | Reluctant                                   |
+| Release [Captain Rourke](Daniel-Rourke%5C)   | Reluctant                                   |
 | Return control of the bridge                | Strongly opposed until departure is secured |
 | Abandon the valuable cargo                  | Strongly opposed                            |
 | Provide emergency repair assistance         | Willing if her crew is endangered           |
@@ -40,11 +40,11 @@ The characters may demand better terms.
 | Characters control engineering                                   | +1 die                       |
 | Characters have prevented cargo transfer                         | +1 die                       |
 | Characters have treated wounded pirates                          | +1 die                       |
-| [[Jonah-Vickers]] supports the characters' position              | +1 die                       |
+| [Jonah-Vickers](Pirates/Jonah-Vickers.md) supports the characters' position              | +1 die                       |
 | The environmental emergency threatens both crews                 | +1 die                       |
 | Characters have broken a previous agreement                      | −2 dice                      |
 | Characters have made unreasonable demands                        | −1 die                       |
-| [[Mara-Voss\|Captain Voss]] believes the characters are bluffing | −1 die                       |
+| [Captain Voss](Mara-Voss%5C) believes the characters are bluffing | −1 die                       |
 
 These are suggested situational modifiers to the characters' Influence rolls. Voss's Opponent Skill Rating remains unchanged.
 
@@ -54,14 +54,14 @@ Several NPCs have strong opinions.
 
 | NPC                | Recommended Course of Action                                      |
 | ------------------ | ----------------------------------------------------------------- |
-| [[Ingrid-Solberg]] | Retake the bridge and arrest the pirates.                         |
-| [[Naomi-Chen]]     | Prioritize repairs before any further confrontation.              |
-| [[Marcus-Hale]]    | Negotiate from a position of strength.                            |
-| [[Samuel-Okafor]]  | Accept any reasonable agreement that preserves lives.             |
-| [[Nadia-Farouk]]   | Offer a commercial settlement or reduced portion of the cargo.    |
-| [[Leila-Park]]     | Ensure the pirates and Mercer are held accountable.               |
-| [[Cassidy-Quinn]]  | Secure the lifeboats in case negotiations fail.                   |
-| [[Owen-Beckett]]   | Cooperate with whichever plan offers the best chance of survival. |
+| [Ingrid-Solberg](Wayfairer-Crew/Ingrid-Solberg.md) | Retake the bridge and arrest the pirates.                         |
+| [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md)     | Prioritize repairs before any further confrontation.              |
+| [Marcus-Hale](Passengers/Marcus-Hale.md)    | Negotiate from a position of strength.                            |
+| [Samuel-Okafor](Passengers/Samuel-Okafor.md)  | Accept any reasonable agreement that preserves lives.             |
+| [Nadia-Farouk](Passengers/Nadia-Farouk.md)   | Offer a commercial settlement or reduced portion of the cargo.    |
+| [Leila-Park](Passengers/Leila-Park.md)     | Ensure the pirates and Mercer are held accountable.               |
+| [Cassidy-Quinn](Passengers/Cassidy-Quinn.md)  | Secure the lifeboats in case negotiations fail.                   |
+| [Owen-Beckett](Passengers/Owen-Beckett.md)   | Cooperate with whichever plan offers the best chance of survival. |
 
 These conflicting opinions should encourage discussion without taking decision-making away from the player characters.
 
@@ -95,7 +95,7 @@ The bridge contains Voss, two armed pirates, Captain Rourke, and the navigation 
 
 The characters should have several objectives beyond simply defeating the pirates.
 
-- Rescue [[Daniel-Rourke.md|Captain Rourke]] and the navigation officer.
+- Rescue [Captain Rourke](Wayfairer-Crew/Daniel-Rourke.md) and the navigation officer.
 - Secure the command and communications stations.
 - Prevent further damage to the ship.
 - Regain control of navigation.
@@ -140,11 +140,11 @@ The surviving crew should assist in areas where the characters lack specialized 
 
 ### **An Unexpected Request**
 
-If the [[Scavenger]] has suffered damage or is unable to depart safely, Voss requests assistance.
+If the [Scavenger](Pirates/Scavenger.md) has suffered damage or is unable to depart safely, Voss requests assistance.
 
 The characters must decide whether to help the pirates who attacked them.
 
-[[Daniel-Rourke.md|Captain Rourke]] favors saving lives. Some passengers demand that the pirates be abandoned. [[Naomi-Chen.md|Chief Engineer Chen]] argues that the Wayfarer's survival must come first.
+[Captain Rourke](Wayfairer-Crew/Daniel-Rourke.md) favors saving lives. Some passengers demand that the pirates be abandoned. [Chief Engineer Chen](Wayfairer-Crew/Naomi-Chen.md) argues that the Wayfarer's survival must come first.
 
 This final decision establishes what kind of heroes the characters are.
 

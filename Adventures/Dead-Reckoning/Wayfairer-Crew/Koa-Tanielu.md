@@ -1,6 +1,6 @@
 # Koa Tanielu - Cargo and Docking Technician
 
-![[Koa-Tanielu.png]]
+![Koa-Tanielu](../Images/Koa-Tanielu.png)
 
 **Age:** 38 | **Position:** Cargo and Docking Technician
 

@@ -4,7 +4,7 @@ aliases:
 ---
 # Ingrid Solberg - First Officer
 
-![[Ingrid-Solberg.png]]
+![Ingrid-Solberg](../Images/Ingrid-Solberg.png)
 
 **Age:** 42 | **Position:** First Officer
 

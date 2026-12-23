@@ -1,6 +1,6 @@
 # Tessa Ward - Junior Maintenance Technician
 
-![[Tessa-Ward.png]]
+![Tessa-Ward](../Images/Tessa-Ward.png)
 
 **Age:** 24 | **Position:** Junior Maintenance Technician
 

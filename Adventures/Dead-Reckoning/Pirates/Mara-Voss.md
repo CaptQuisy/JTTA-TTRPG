@@ -5,7 +5,7 @@ aliases:
 # Captain Mara Voss
 
 
-![[Captain-Mara-Voss.png]]
+![Captain-Mara-Voss](../Images/Captain-Mara-Voss.png)
 
 
 **Age:** 43 | **Position:** Pirate Captain

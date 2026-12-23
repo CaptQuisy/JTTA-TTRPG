@@ -4,7 +4,7 @@ aliases:
 ---
 # Malik Adeyemi - Electrical and Reactor Technician
 
-![[Malik-Adeyemi.png]]
+![Malik-Adeyemi](../Images/Malik-Adeyemi.png)
 
 **Age:** 29 | **Position:** Electrical and Reactor Technician
 

@@ -1,6 +1,6 @@
 # Rafe Kessler
 
-![[Rafe-Kessler.png]]
+![Rafe-Kessler](../Images/Rafe-Kessler.png)
 
 **Age:** 38 | **Position:** Boarding Commander
 

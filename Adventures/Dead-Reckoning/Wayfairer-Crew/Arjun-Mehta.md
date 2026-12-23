@@ -1,5 +1,5 @@
 # Arjun Mehta - Navigation and Flight Officer
-![[Arjun-Mehta.png]]
+![Arjun-Mehta](../Images/Arjun-Mehta.png)
 
 **Age:** 31 | **Position:** Navigation and Flight Officer
 

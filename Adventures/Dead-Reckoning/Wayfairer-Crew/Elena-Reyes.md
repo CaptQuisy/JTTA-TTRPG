@@ -1,6 +1,6 @@
 # Elena Reyes - Passenger Services Officer
 
-![[Elena-Reyes.png]]
+![Elena-Reyes](../Images/Elena-Reyes.png)
 
 **Age:** 54 | **Position:** Passenger Services Officer
 

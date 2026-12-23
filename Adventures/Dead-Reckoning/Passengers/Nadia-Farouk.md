@@ -1,6 +1,6 @@
 # Nadia Farouk - Merchant
 
-![[Nadia-Farouk.png]]
+![Nadia-Farouk](../Images/Nadia-Farouk.png)
 
 **Age:** 49
 

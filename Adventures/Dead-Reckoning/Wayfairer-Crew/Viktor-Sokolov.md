@@ -4,7 +4,7 @@ aliases:
 ---
 # Viktor Sokolov - Senior Propulsion Technician
 
-![[Viktor-Sokolov.png]]
+![Viktor-Sokolov](../Images/Viktor-Sokolov.png)
 
 **Age:** 51 | **Position:** Senior Propulsion Technician
 

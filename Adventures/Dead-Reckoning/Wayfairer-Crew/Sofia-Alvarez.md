@@ -4,7 +4,7 @@ aliases:
 ---
 # Sofia Alvarez - Communications and Systems Officer
 
-![[Sofia-Alvarez.png]]
+![Sofia-Alvarez](../Images/Sofia-Alvarez.png)
 
 **Age:** 35 | **Position:** Communications and Systems Officer
 

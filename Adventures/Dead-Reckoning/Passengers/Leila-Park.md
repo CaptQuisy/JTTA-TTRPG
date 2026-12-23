@@ -1,6 +1,6 @@
 # Leila Park
 
-![[Leila-Park.png]]
+![Leila-Park](../Images/Leila-Park.png)
 
 **Age:** 33
 

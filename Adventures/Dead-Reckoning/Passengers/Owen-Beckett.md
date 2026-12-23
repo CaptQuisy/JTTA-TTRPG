@@ -1,6 +1,6 @@
 # Owen Beckett - Technician
 
-![[Owen-Beckett.png]]
+![Owen-Beckett](../Images/Owen-Beckett.png)
 
 **Age:** 27
 

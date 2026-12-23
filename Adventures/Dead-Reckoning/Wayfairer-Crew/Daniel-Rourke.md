@@ -4,7 +4,7 @@ aliases:
 ---
 # Captain Daniel Rourke
 
-![[Captain-Rourke.png]]
+![Captain-Rourke](../Images/Captain-Rourke.png)
 
 **Age:** 58 | **Position:** Captain
 

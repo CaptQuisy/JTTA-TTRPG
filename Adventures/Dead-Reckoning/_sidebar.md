@@ -3,7 +3,7 @@
    
 - **Adventures**
 
-  - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
+  - [Dead Reckoning](Adventures/Dead-Reckoning/Adventure-Dead-Reckoning.md)
   - [New Rules](Adventures/Dead-Reckoning/Other-Rules.md)
   - [Act I](Adventures/Dead-Reckoning/Act-I.md)
   - [Act II](Adventures/Dead-Reckoning/Act-II.md)

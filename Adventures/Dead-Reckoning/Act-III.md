@@ -1,7 +1,3 @@
----
-aliases:
-  - Act III – The Fight for the Bridge
----
 ## Act III – The Fight for the Bridge
 
 **Primary Focus:** Negotiation, moral decisions, combat and emergency resolution.
@@ -67,9 +63,9 @@ These conflicting opinions should encourage discussion without taking decision-m
 
 ### **Scene 2 – The Pirate Mutiny**
 
-Rafe Kessler overhears the negotiations and becomes furious.
+[Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler) overhears the negotiations and becomes furious.
 
-He believes Voss is surrendering their advantage and argues that the pirates should take the hostages aboard the Scavenger and abandon the transport.
+He believes [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) is surrendering their advantage and argues that the pirates should take the hostages aboard the Scavenger and abandon the transport.
 
 If Voss agrees to a peaceful resolution, Kessler may attempt to seize control of the boarding party.
 
@@ -87,7 +83,7 @@ The bridge remains a microgravity environment throughout the adventure.
 
 Characters must contend with restricted movement, unsecured objects, frightened hostages, and delicate equipment.
 
-Their objectives are to rescue Captain Rourke and Arjun Mehta, regain control of the ship, and resolve the threat posed by the Scavenger.
+Their objectives are to rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta), regain control of the ship, and resolve the threat posed by the Scavenger.
 
 The bridge contains Voss, two armed pirates, Captain Rourke, and the navigation officer. Kessler may also be present depending on previous events.
 
@@ -106,7 +102,7 @@ The bridge's equipment provides obstacles and limited cover. Microgravity, wound
 
 If the pirates realize that they have lost control of engineering, cargo and the bridge, most will surrender rather than fight to the death.
 
-Kessler is the most likely exception.
+[Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler) is the most likely exception.
 ### **Scene 4 – Thirty-Three Days from Callisto**
 
 Even after defeating the pirates, the characters remain far from their destination.

@@ -161,7 +161,7 @@ The GM should emphasize the consequences of violence without making every missed
 }
 ```
 
-The Pirate Alert Level represents the pirates' awareness of resistance aboard the _MV WayFarer_. As the characters explore the spacecraft, gather information, and attempt to regain control, their actions may cause the pirates to become increasingly suspicious or aggressive.
+The Pirate Alert Level represents the pirates' awareness of resistance aboard the [_MV WayFarer_](Adventures/Dead-Reckoning/MV-Wayfarer). As the characters explore the spacecraft, gather information, and attempt to regain control, their actions may cause the pirates to become increasingly suspicious or aggressive.
 
 The Pirate Alert Level begins at its lowest stage following the initial capture of the spacecraft.
 

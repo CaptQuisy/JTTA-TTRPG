@@ -19,11 +19,11 @@ A Near-Future Space Adventure (Change)
 
 ## **Adventure Overview**
 
-The characters are passengers aboard the [MV-Wayfarer](MV-Wayfarer), an aging commercial transport carrying passengers and industrial supplies from Earth's Moon to Callisto, the second-largest moon of Jupiter.
+The characters are passengers aboard the [Merchant Vessel (MV) Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer), an aging commercial transport carrying passengers and industrial supplies from Earth's Moon to Callisto, the second-largest moon of Jupiter.
 
-The [Wayfarer](MV-Wayfarer) has seen better days. Its equipment is outdated, maintenance is constantly deferred, and its undermanned crew is exhausted from months of extended shifts. The shipping company is more concerned with meeting delivery schedules than maintaining the safety of its ships.
+The [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer) has seen better days. Its equipment is outdated, maintenance is constantly deferred, and its undermanned crew is exhausted from months of extended shifts. The shipping company is more concerned with meeting delivery schedules than maintaining the safety of its ships.
 
-Several days into the voyage, the [Wayfarer](MV-Wayfarer) suffers an apparent mechanical failure. Shortly afterward, an unidentified vessel approaches and attaches itself to one of the transport's docking ports. Armed pirates board the ship, quickly securing the bridge and engineering.
+Several days into the voyage, the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer) suffers an apparent mechanical failure. Shortly afterward, an unidentified vessel approaches and attaches itself to one of the transport's docking ports. Armed pirates board the ship, quickly securing the bridge and engineering.
 
 The attack is no coincidence. Someone aboard the Wayfarer has been working with the pirates.
 
@@ -33,21 +33,21 @@ However, the pirates have their own problems, and not everyone aboard either ves
 
 # **Game Master's Background**
 
-The [Wayfarer](MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
+The [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
 
-The pirates operate from a converted mining survey vessel called the [Scavenger](Pirates/Scavenger). Their captain, [Mara-Voss](Pirates/Mara-Voss), has arranged for a member of the [Wayfarer](MV-Wayfarer)'s crew to provide cargo manifests, security information, and assistance during the boarding.
+The pirates operate from a converted mining survey vessel called the [Scavenger](Pirates/Scavenger). Their captain, [Mara-Voss](Pirates/Mara-Voss), has arranged for a member of the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)'s crew to provide cargo manifests, security information, and assistance during the boarding.
 
-The conspirator is [Elias Mercer](Wayfarer-Crew/Elias-Mercer), the [Wayfarer](MV-Wayfarer)'s cargo and logistics officer. [Mercer](Wayfarer-Crew/Elias-Mercer) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
+The conspirator is [Elias Mercer](Wayfarer-Crew/Elias-Mercer), the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)'s cargo and logistics officer. [Mercer](Wayfarer-Crew/Elias-Mercer) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
 
 Unfortunately, [Captain Voss](Pirates/Mara-Voss) has no intention of honoring that agreement if the situation deteriorates.
 
-The pirates intend to transfer the valuable cargo to the [Scavenger](Pirates/Scavenger.md), disable the [Wayfarer](MV-Wayfarer.md)'s communications and propulsion, and depart before authorities can respond.
+The pirates intend to transfer the valuable cargo to the [Scavenger](Pirates/Scavenger.md), disable the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)'s communications and propulsion, and depart before authorities can respond.
 
-What neither [Mercer](Wayfarer-Crew/Elias-Mercer) nor the pirates realize is that the [Wayfarer](MV-Wayfarer)'s aging environmental and power systems are already operating near their limits. Damage sustained during the boarding creates a developing emergency that threatens everyone aboard.
+What neither [Mercer](Wayfarer-Crew/Elias-Mercer) nor the pirates realize is that the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)'s aging environmental and power systems are already operating near their limits. Damage sustained during the boarding creates a developing emergency that threatens everyone aboard.
 
 ## **Adventure Structure**
 
-**I** - **The Taking of the [Wayfarer](MV-Wayfarer)**
+**I** - **The Taking of the [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)**
 
 Introductions, mechanical failure, pirate boarding
 
@@ -61,7 +61,7 @@ Negotiation, final confrontation, survival
 
 # **1. The MV Wayfarer**
 
-[MV-Wayfarer](MV-Wayfarer)
+[MV Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)
 
 ## **Voyage Information**
 
@@ -86,7 +86,7 @@ Shackleton Gateway and Valhalla Station are fictional settlements created for th
 
 # **2. The Wayfarer Crew**
 
-The [Wayfarer](MV-Wayfarer)'s eleven crew members have been aboard for nearly seven months, with only short periods of shore leave. Several are performing duties normally assigned to two or three people.
+The [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer)'s eleven crew members have been aboard for nearly seven months, with only short periods of shore leave. Several are performing duties normally assigned to two or three people.
 
 Their exhaustion, deteriorating morale, and resentment toward the shipping company should be apparent from the beginning of the adventure.
 

@@ -8,13 +8,13 @@ aliases:
 
 **Estimated Duration:** 1–2 hours.
 
-The pirates are running out of time. Their cargo transfer has been delayed, their boarding party may have suffered casualties, and the [Wayfarer's](MV-Wayfarer) condition is worsening.
+The pirates are running out of time. Their cargo transfer has been delayed, their boarding party may have suffered casualties, and the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) condition is worsening.
 
 The characters now have leverage.
 
 ### **Scene 1 – Negotiating with Voss**
 
-[Captain Voss](Pirates/Mara-Voss) opens negotiations with the characters through the ship's communications system.
+[Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) opens negotiations with the characters through the ship's communications system.
 
 Her initial proposal is simple: allow the pirates to complete the cargo transfer and depart, and she will release the hostages.
 
@@ -22,29 +22,29 @@ The characters may demand better terms.
 
 ### **Negotiating Positions**
 
-| Characters' Demands                                   | Voss's Position                             |
-| ----------------------------------------------------- | ------------------------------------------- |
-| Release injured passengers and crew                   | Willing                                     |
-| Release [Captain Rourke](Wayfarer-Crew/Daniel-Rourke) | Reluctant                                   |
-| Return control of the bridge                          | Strongly opposed until departure is secured |
-| Abandon the valuable cargo                            | Strongly opposed                            |
-| Provide emergency repair assistance                   | Willing if her crew is endangered           |
-| Return stolen personal possessions                    | Negotiable                                  |
-| Surrender to authorities                              | Unacceptable without overwhelming leverage  |
-| Leave peacefully without disabling the ship           | Willing if allowed to escape                |
+| Characters' Demands                                                             | Voss's Position                             |
+| ------------------------------------------------------------------------------- | ------------------------------------------- |
+| Release injured passengers and crew                                             | Willing                                     |
+| Release [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) | Reluctant                                   |
+| Return control of the bridge                                                    | Strongly opposed until departure is secured |
+| Abandon the valuable cargo                                                      | Strongly opposed                            |
+| Provide emergency repair assistance                                             | Willing if her crew is endangered           |
+| Return stolen personal possessions                                              | Negotiable                                  |
+| Surrender to authorities                                                        | Unacceptable without overwhelming leverage  |
+| Leave peacefully without disabling the ship                                     | Willing if allowed to escape                |
 
 ### **Sources of Leverage**
 
-| Circumstance                                                             | Suggested Influence Modifier |
-| ------------------------------------------------------------------------ | ---------------------------- |
-| Characters control engineering                                           | +1 die                       |
-| Characters have prevented cargo transfer                                 | +1 die                       |
-| Characters have treated wounded pirates                                  | +1 die                       |
-| [Jonah Vickers](Pirates/Jonah-Vickers) supports the characters' position | +1 die                       |
-| The environmental emergency threatens both crews                         | +1 die                       |
-| Characters have broken a previous agreement                              | −2 dice                      |
-| Characters have made unreasonable demands                                | −1 die                       |
-| [Captain Voss](Pirates/Mara-Voss) believes the characters are bluffing   | −1 die                       |
+| Circumstance                                                                                       | Suggested Influence Modifier |
+| -------------------------------------------------------------------------------------------------- | ---------------------------- |
+| Characters control engineering                                                                     | +1 die                       |
+| Characters have prevented cargo transfer                                                           | +1 die                       |
+| Characters have treated wounded pirates                                                            | +1 die                       |
+| [Jonah Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) supports the characters' position | +1 die                       |
+| The environmental emergency threatens both crews                                                   | +1 die                       |
+| Characters have broken a previous agreement                                                        | −2 dice                      |
+| Characters have made unreasonable demands                                                          | −1 die                       |
+| [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) believes the characters are bluffing   | −1 die                       |
 
 These are suggested situational modifiers to the characters' Influence rolls. Voss's Opponent Skill Rating remains unchanged.
 
@@ -52,16 +52,16 @@ The GM should consider the actual terms offered and avoid allowing a successful 
 
 Several NPCs have strong opinions.
 
-| NPC                                            | Recommended Course of Action                                      |
-| ---------------------------------------------- | ----------------------------------------------------------------- |
-| [Ingrid Solberg](Wayfarer-Crew/Ingrid-Solberg) | Retake the bridge and arrest the pirates.                         |
-| [Naomi Chen](Wayfarer-Crew/Naomi-Chen)         | Prioritize repairs before any further confrontation.              |
-| [Marcusn Hale](Passengers/Marcus-Hale)         | Negotiate from a position of strength.                            |
-| [Samuel Okafor](Passengers/Samuel-Okafor)      | Accept any reasonable agreement that preserves lives.             |
-| [Nadia Farouk](Passengers/Nadia-Farouk)        | Offer a commercial settlement or reduced portion of the cargo.    |
-| [Leila Park](Passengers/Leila-Park)            | Ensure the pirates and Mercer are held accountable.               |
-| [Cassidy Quinn](Passengers/Cassidy-Quinn)      | Secure the lifeboats in case negotiations fail.                   |
-| [Owen Beckett](Passengers/Owen-Beckett)        | Cooperate with whichever plan offers the best chance of survival. |
+| NPC                                                                      | Recommended Course of Action                                      |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [Ingrid Solberg](Adventures/Dead-Reckoning/Wayfarer-Crew/Ingrid-Solberg) | Retake the bridge and arrest the pirates.                         |
+| [Naomi Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen)         | Prioritize repairs before any further confrontation.              |
+| [Marcusn Hale](Adventures/Dead-Reckoning/Passengers/Marcus-Hale)         | Negotiate from a position of strength.                            |
+| [Samuel Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor)      | Accept any reasonable agreement that preserves lives.             |
+| [Nadia Farouk](Adventures/Dead-Reckoning/Passengers/Nadia-Farouk)        | Offer a commercial settlement or reduced portion of the cargo.    |
+| [Leila Park](Adventures/Dead-Reckoning/Passengers/Leila-Park)            | Ensure the pirates and Mercer are held accountable.               |
+| [Cassidy Quinn](Adventures/Dead-Reckoning/Passengers/Cassidy-Quinn)      | Secure the lifeboats in case negotiations fail.                   |
+| [Owen Beckett](Adventures/Dead-Reckoning/Passengers/Owen-Beckett)        | Cooperate with whichever plan offers the best chance of survival. |
 
 These conflicting opinions should encourage discussion without taking decision-making away from the player characters.
 
@@ -95,7 +95,7 @@ The bridge contains Voss, two armed pirates, Captain Rourke, and the navigation 
 
 The characters should have several objectives beyond simply defeating the pirates.
 
-- Rescue [Captain Rourke](Wayfarer-Crew/Daniel-Rourke) and the navigation officer.
+- Rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and the navigation officer.
 - Secure the command and communications stations.
 - Prevent further damage to the ship.
 - Regain control of navigation.
@@ -140,11 +140,11 @@ The surviving crew should assist in areas where the characters lack specialized 
 
 ### **An Unexpected Request**
 
-If the [Scavenger](Pirates/Scavenger) has suffered damage or is unable to depart safely, Voss requests assistance.
+If the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) has suffered damage or is unable to depart safely, Voss requests assistance.
 
 The characters must decide whether to help the pirates who attacked them.
 
-[Captain Rourke](Wayfarer-Crew/Daniel-Rourke) favors saving lives. Some passengers demand that the pirates be abandoned. [Chief Engineer Chen](Wayfarer-Crew/Naomi-Chen) argues that the Wayfarer's survival must come first.
+[Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) favors saving lives. Some passengers demand that the pirates be abandoned. [Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen) argues that the Wayfarer's survival must come first.
 
 This final decision establishes what kind of heroes the characters are.
 

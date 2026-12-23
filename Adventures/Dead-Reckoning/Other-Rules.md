@@ -234,7 +234,7 @@ This creates a balance between caution and urgency.
 
 - [ ] Protect the passengers
 
-- [ ] Establish contact with Tessa Ward
+- [ ] Establish contact with [Tessa Ward](Adventures/Dead-Reckoning/Wayfarer-Crew/Tessa-Ward)
 
 - [ ] Acquire equipment and medical supplies
 
@@ -246,7 +246,7 @@ This creates a balance between caution and urgency.
 
 - [ ] Stabilize environmental systems
 
-- [ ] Rescue Captain Rourke
+- [ ] Rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke)
 
 - [ ] Retake the bridge
 

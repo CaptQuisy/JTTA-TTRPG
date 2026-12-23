@@ -17,11 +17,11 @@ They may encounter frightened passengers, isolated pirates, wounded crew members
 
 Potential objectives include:
 
-- Locate [First Officer Solberg](Wayfarer-Crew/Ingrid-Solberg) and establish organized resistance.
-- Rescue [Communications Officer Alvarez](Wayfarer-Crew/Sofia-Alvarez).
+- Locate [First Officer Solberg]( Adventures/Dead-Reckoning/Wayfarer-Crew/Ingrid-Solberg) and establish organized resistance.
+- Rescue [Communications Officer Alvarez](Adventures/Dead-Reckoning/Wayfarer-Crew/Sofia-Alvarez).
 - Obtain equipment from the security locker.
-- Help [Dr. Okafor](Passengers/Samuel-Okafor) establish a medical station.
-- Investigate [Elias-Mercer](Wayfarer-Crew/Elias-Mercer)'s involvement in the takeover.
+- Help [Dr. Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor) establish a medical station.
+- Investigate [Elias-Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) involvement in the takeover.
 - Reach the stationary central spine.
 
 ### **Exploration Challenges**
@@ -81,7 +81,7 @@ The locker is electronically secured. Tessa knows its location but does not have
 
 ==<Deck 2>==
 
-[Dr. Okafor](Passengers/Samuel-Okafor) is treating wounded passengers and crew. He can provide medical equipment and treat the characters' injuries.
+[Dr. Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor) is treating wounded passengers and crew. He can provide medical equipment and treat the characters' injuries.
 
 An injured pirate is also receiving treatment. How the characters treat this prisoner may influence later negotiations.
 
@@ -108,36 +108,36 @@ Characters can discover the true purpose of the attack, delay cargo operations, 
 
 Several NPCs possess information that can help identify Mercer.
 
-| NPC                                            | Information                                                                          |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------ |
-| [Ingrid Solberg](Wayfarer-Crew/Ingrid-Solberg) | Mercer requested unusual changes to cargo documentation.                             |
-| [Sofia Alvarez](Wayfarer-Crew/Sofia-Alvarez)   | Unauthorized communications originated from Mercer's terminal.                       |
-| [Leila Park](Passengers/Leila-Park)            | Mercer has been unusually interested in the valuable reactor components.             |
-| [Koa Tanielu](Wayfarer-Crew/Koa-Tanielu)       | Mercer authorized an unexpected docking-system inspection before the attack.         |
-| [Tessa Ward](Wayfarer-Crew/Tessa-Ward)         | The propulsion shutdown was initiated using authorized credentials.                  |
-| [Nadia Farouk](Passengers/Nadia-Farouk)        | The stolen cargo is considerably more valuable than the official manifest indicates. |
-The characters can also uncover [Mercer](Wayfarer-Crew/Elias-Mercer)'s betrayal through several independent clues.
+| NPC                                                                      | Information                                                                          |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| [Ingrid Solberg](Adventures/Dead-Reckoning/Wayfarer-Crew/Ingrid-Solberg) | Mercer requested unusual changes to cargo documentation.                             |
+| [Sofia Alvarez](Adventures/Dead-Reckoning/Wayfarer-Crew/Sofia-Alvarez)   | Unauthorized communications originated from Mercer's terminal.                       |
+| [Leila Park](Adventures/Dead-Reckoning/Passengers/Leila-Park)            | Mercer has been unusually interested in the valuable reactor components.             |
+| [Koa Tanielu](Adventures/Dead-Reckoning/Wayfarer-Crew/Koa-Tanielu)       | Mercer authorized an unexpected docking-system inspection before the attack.         |
+| [Tessa Ward](Adventures/Dead-Reckoning/Wayfarer-Crew/Tessa-Ward)         | The propulsion shutdown was initiated using authorized credentials.                  |
+| [Nadia Farouk](Adventures/Dead-Reckoning/Passengers/Nadia-Farouk)        | The stolen cargo is considerably more valuable than the official manifest indicates. |
+The characters can also uncover [Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) betrayal through several independent clues.
 
-| Clue                           | Location                                        | Revelation                                                                            |
-| ------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Propulsion shutdown records    | Maintenance terminal                            | The shutdown used [Mercer](Wayfarer-Crew/Elias-Mercer)'s credentials.                 |
-| Unauthorized docking clearance | Service deck terminal                           | [Mercer](Wayfarer-Crew/Elias-Mercer) approved the pirate vessel's docking.            |
-| Altered cargo manifests        | Cargo office                                    | [Mercer](Wayfarer-Crew/Elias-Mercer) concealed the valuable shipment's true identity. |
-| Recorded conversation          | Cargo deck                                      | [Mercer](Wayfarer-Crew/Elias-Mercer) demands payment from Kessler.                    |
-| Private correspondence         | [Mercer](Wayfarer-Crew/Elias-Mercer)'s quarters | Evidence of debts and communications with the pirates.                                |
+| Clue                           | Location                                                                    | Revelation                                                                                                      |
+| ------------------------------ | --------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Propulsion shutdown records    | Maintenance terminal                                                        | The shutdown used [Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) credentials.                 |
+| Unauthorized docking clearance | Service deck terminal                                                       | [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) approved the pirate vessel's docking.            |
+| Altered cargo manifests        | Cargo office                                                                | [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) concealed the valuable shipment's true identity. |
+| Recorded conversation          | Cargo deck                                                                  | [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) demands payment from Kessler.                    |
+| Private correspondence         | [Mercer's](Adventures/Dead-Reckoning/ \Wayfarer-Crew/Elias-Mercer) quarters | Evidence of debts and communications with the pirates.                                                          |
 
 
 The GM should ensure that at least three clues are reasonably accessible.
 
-Confronting [Mercer](Elias-Mercer.md) remains an important social encounter. His cooperation may allow the characters to resolve several problems without combat.
+Confronting [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) remains an important social encounter. His cooperation may allow the characters to resolve several problems without combat.
 
-When confronted, [Mercer](Wayfarer-Crew/Elias-Mercer) initially denies involvement. If presented with sufficient evidence, he breaks down and admits his role.
+When confronted, [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) initially denies involvement. If presented with sufficient evidence, he breaks down and admits his role.
 
 > "Do you know what this company pays us? Sixteen-hour shifts, broken equipment, months away from home. They don't care if we live or die."
 > 
 > "It was supposed to be a robbery. That's all. Voss promised me nobody would get hurt."
 
-[Mercer](Wayfarer-Crew/Elias-Mercer) can provide valuable assistance:
+[Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) can provide valuable assistance:
 
 - Reveal the pirates' original plan and their intended departure.
 - Provide authorized access to restricted compartments.
@@ -147,37 +147,38 @@ When confronted, [Mercer](Wayfarer-Crew/Elias-Mercer) initially denies involveme
 
 The characters must decide whether to trust him, arrest him, abandon him, or offer him a chance at redemption.
 
-[Mercer](Wayfarer-Crew/Elias-Mercer) is a coward rather than a hardened criminal. He is unlikely to fight unless cornered.
+[Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) is a coward rather than a hardened criminal. He is unlikely to fight unless cornered.
 
 ### **Scene 4 – Retaking Engineering**
 
 Engineering is the first major stronghold the characters must overcome.
 
-[Chief Engineer Chen](Wayfarer-Crew/Naomi-Chen) and two technicians ([Viktor Sokolov](Wayfarer-Crew/Viktor-Sokolov), and [Malik Adeyemi](ayfarer-Crew/Malik-Adeyemi)) are being held under guard. [Jonah Vickers](Pirates/Jonah-Vickers) is attempting to maintain the ship's power systems while preparing to disable its propulsion.
+[Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen) and two technicians ([Viktor Sokolov](Adventures/Dead-Reckoning/Wayfarer-Crew/Viktor-Sokolov), and [Malik Adeyemi](Adventures/Dead-Reckoning/Wayfarer-Crew/Malik-Adeyemi)) are being held under guard. [Jonah Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) is attempting to maintain the ship's power systems while preparing to disable its propulsion.
 
 The characters may negotiate with Vickers, convince him that the ship is in danger, deceive the guards, or engage them in combat.
 
-[Vickers](Pirates/Jonah-Vickers) is particularly receptive to characters who understand the engineering problems and can demonstrate the danger to both ships.
+[Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) is particularly receptive to characters who understand the engineering problems and can demonstrate the danger to both ships.
 
 ### **Opposing Forces**
 
-| Opponent                                                 | Number |
-| -------------------------------------------------------- | ------ |
-| Pirate Engineer – [Jonah Vickers](Pirates/Jonah-Vickers) | 1      |
-| Armed Pirates                                            | 2      |
-| Captive Engineers                                        | 3      |
+| Opponent                                                                           | Number |
+| ---------------------------------------------------------------------------------- | ------ |
+| Pirate Engineer – [Jonah Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) | 1      |
+| Armed Pirates                                                                      | 2      |
+| Captive Engineers                                                                  | 3      |
+|                                                                                    |        |
 
 ### **Approaches**
 
-| Approach    | Description                                                                             |
-| ----------- | --------------------------------------------------------------------------------------- |
-| Stealth     | Enter through the maintenance access and surprise the guards.                           |
-| Deception   | Use [Mercer](Wayfarer-Crew/Elias-Mercer)'s credentials or cooperation to gain entry.    |
-| Negotiation | Convince [Vickers](Pirates/Jonah-Vickers) that the ship's condition threatens everyone. |
-| Combat      | Defeat the pirates and release the engineering crew.                                    |
-| Technical   | Restore local control and prevent the pirates from operating critical systems.          |
+| Approach    | Description                                                                                                       |
+| ----------- | ----------------------------------------------------------------------------------------------------------------- |
+| Stealth     | Enter through the maintenance access and surprise the guards.                                                     |
+| Deception   | Use [Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer)'s credentials or cooperation to gain entry.  |
+| Negotiation | Convince [Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) that the ship's condition threatens everyone. |
+| Combat      | Defeat the pirates and release the engineering crew.                                                              |
+| Technical   | Restore local control and prevent the pirates from operating critical systems.                                    |
 
-[Vickers](Pirates/Jonah-Vickers) is increasingly frightened by the ship's deteriorating condition. Characters who demonstrate technical knowledge or offer him protection may convince him to surrender or assist them.
+[Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers) is increasingly frightened by the ship's deteriorating condition. Characters who demonstrate technical knowledge or offer him protection may convince him to surrender or assist them.
 
 If combat occurs, the engineering crew attempts to find cover rather than participate.
 
@@ -196,15 +197,15 @@ Engineering contains delicate machinery, electrical equipment, pressurized syste
 
 ### **Benefits of Retaking Engineering**
 
-Once freed, [Chief Engineer Chen](Wayfarer-Crew/Naomi-Chen) can assist the characters in restoring partial ship functionality.
+Once freed, [Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen) can assist the characters in restoring partial ship functionality.
 
 They gain control over propulsion readiness, local power distribution, engineering communications and several maintenance systems.
 
-However, the bridge still controls navigation and overall ship operations. Restarting the main drive while the [Scavenger](Pirates/Scavenger.md) remains docked is unsafe.
+However, the bridge still controls navigation and overall ship operations. Restarting the main drive while the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) remains docked is unsafe.
 
 ### **Scene 5 – The Failing Habitation Hub**
 
-After engineering is retaken, [Chief Engineer Chen](Wayfarer-Crew/Naomi-Chen) discovers that the ship's damaged power distribution system is affecting the habitation hub.
+After engineering is retaken, [Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen) discovers that the ship's damaged power distribution system is affecting the habitation hub.
 
 The hub is experiencing increasing vibration, unreliable environmental controls, and overheating within its rotation-control equipment.
 
@@ -280,7 +281,7 @@ This is a narrative pacing mechanic rather than a precise simulation of spacecra
 
 ### **Ending Act II**
 
-Once the characters have regained engineering or otherwise established meaningful resistance, [Captain Voss](Pirates/Mara-Voss) contacts them.
+Once the characters have regained engineering or otherwise established meaningful resistance, [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) contacts them.
 
 > "You've made your point. You're clearly not ordinary passengers."
 > 

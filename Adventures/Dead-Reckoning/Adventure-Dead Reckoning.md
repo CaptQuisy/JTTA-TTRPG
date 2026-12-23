@@ -3,7 +3,7 @@
 
 ### **Journeys Through the Ages – Near-Future Space Adventure**
 
-A Near-Future Space Adventure 
+A Near-Future Space Adventure (Change)
 
 | Adventure Information | Details                                         |
 | --------------------- | ----------------------------------------------- |

@@ -19,11 +19,11 @@ A Near-Future Space Adventure
 
 ## **Adventure Overview**
 
-The characters are passengers aboard the [MV-Wayfarer](MV-Wayfarer.md), an aging commercial transport carrying passengers and industrial supplies from Earth's Moon to Callisto, the second-largest moon of Jupiter.
+The characters are passengers aboard the [MV-Wayfarer](MV-Wayfarer), an aging commercial transport carrying passengers and industrial supplies from Earth's Moon to Callisto, the second-largest moon of Jupiter.
 
-The [Wayfarer](MV-Wayfarer.md) has seen better days. Its equipment is outdated, maintenance is constantly deferred, and its undermanned crew is exhausted from months of extended shifts. The shipping company is more concerned with meeting delivery schedules than maintaining the safety of its ships.
+The [Wayfarer](MV-Wayfarer) has seen better days. Its equipment is outdated, maintenance is constantly deferred, and its undermanned crew is exhausted from months of extended shifts. The shipping company is more concerned with meeting delivery schedules than maintaining the safety of its ships.
 
-Several days into the voyage, the [Wayfarer](MV-Wayfarer.md) suffers an apparent mechanical failure. Shortly afterward, an unidentified vessel approaches and attaches itself to one of the transport's docking ports. Armed pirates board the ship, quickly securing the bridge and engineering.
+Several days into the voyage, the [Wayfarer](MV-Wayfarer) suffers an apparent mechanical failure. Shortly afterward, an unidentified vessel approaches and attaches itself to one of the transport's docking ports. Armed pirates board the ship, quickly securing the bridge and engineering.
 
 The attack is no coincidence. Someone aboard the Wayfarer has been working with the pirates.
 
@@ -33,21 +33,21 @@ However, the pirates have their own problems, and not everyone aboard either ves
 
 # **Game Master's Background**
 
-The [Wayfarer](MV-Wayfarer.md) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
+The [Wayfarer](MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
 
-The pirates operate from a converted mining survey vessel called the [Scavenger](Pirates/Scavenger.md). Their captain, [Mara-Voss](Pirates/Mara-Voss.md), has arranged for a member of the [Wayfarer](MV-Wayfarer.md)'s crew to provide cargo manifests, security information, and assistance during the boarding.
+The pirates operate from a converted mining survey vessel called the [Scavenger](Pirates/Scavenger). Their captain, [Mara-Voss](Pirates/Mara-Voss), has arranged for a member of the [Wayfarer](MV-Wayfarer)'s crew to provide cargo manifests, security information, and assistance during the boarding.
 
-The conspirator is [Elias-Mercer](Wayfairer-Crew/Elias-Mercer.md), the [Wayfarer](MV-Wayfarer.md)'s cargo and logistics officer. [Mercer](Wayfairer-Crew/Elias-Mercer.md) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
+The conspirator is [Elias Mercer](Wayfarer-Crew/Elias-Mercer), the [Wayfarer](MV-Wayfarer)'s cargo and logistics officer. [Mercer](Wayfarer-Crew/Elias-Mercer) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
 
-Unfortunately, [Captain Voss](Pirates/Mara-Voss.md) has no intention of honoring that agreement if the situation deteriorates.
+Unfortunately, [Captain Voss](Pirates/Mara-Voss) has no intention of honoring that agreement if the situation deteriorates.
 
 The pirates intend to transfer the valuable cargo to the [Scavenger](Pirates/Scavenger.md), disable the [Wayfarer](MV-Wayfarer.md)'s communications and propulsion, and depart before authorities can respond.
 
-What neither [Mercer](Wayfairer-Crew/Elias-Mercer.md) nor the pirates realize is that the [Wayfarer](MV-Wayfarer.md)'s aging environmental and power systems are already operating near their limits. Damage sustained during the boarding creates a developing emergency that threatens everyone aboard.
+What neither [Mercer](Wayfarer-Crew/Elias-Mercer) nor the pirates realize is that the [Wayfarer](MV-Wayfarer)'s aging environmental and power systems are already operating near their limits. Damage sustained during the boarding creates a developing emergency that threatens everyone aboard.
 
 ## **Adventure Structure**
 
-**I** - **The Taking of the [Wayfarer](MV-Wayfarer.md)**
+**I** - **The Taking of the [Wayfarer](MV-Wayfarer)**
 
 Introductions, mechanical failure, pirate boarding
 
@@ -61,7 +61,7 @@ Negotiation, final confrontation, survival
 
 # **1. The MV Wayfarer**
 
-[MV-Wayfarer](MV-Wayfarer.md)
+[MV-Wayfarer](MV-Wayfarer)
 
 ## **Voyage Information**
 
@@ -86,7 +86,7 @@ Shackleton Gateway and Valhalla Station are fictional settlements created for th
 
 # **2. The Wayfarer Crew**
 
-The [Wayfarer](MV-Wayfarer.md)'s eleven crew members have been aboard for nearly seven months, with only short periods of shore leave. Several are performing duties normally assigned to two or three people.
+The [Wayfarer](MV-Wayfarer)'s eleven crew members have been aboard for nearly seven months, with only short periods of shore leave. Several are performing duties normally assigned to two or three people.
 
 Their exhaustion, deteriorating morale, and resentment toward the shipping company should be apparent from the beginning of the adventure.
 
@@ -94,19 +94,20 @@ The portrait direction for all characters is consistent: photorealistic, cinemat
 
 ## **Crew Roster – GM Reference**
 
-| Name               | Position               | Age | Status After Boarding |
-| ------------------ | ---------------------- | --- | --------------------- |
-| [Daniel-Rourke](Wayfairer-Crew/Daniel-Rourke.md)  | Captain                | 58  | Captured              |
-| [Ingrid-Solberg](Wayfairer-Crew/Ingrid-Solberg.md) | First Officer          | 42  | Hiding                |
-| [Arjun-Mehta](Wayfairer-Crew/Arjun-Mehta.md)    | Navigation Officer     | 31  | Captured              |
-| [Sofia-Alvarez](Wayfairer-Crew/Sofia-Alvarez.md)  | Communications Officer | 35  | Detained              |
-| [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md)     | Chief Engineer         | 46  | Captured              |
-| [Viktor-Sokolov](Wayfairer-Crew/Viktor-Sokolov.md) | Propulsion Technician  | 51  | Wounded, captured     |
-| [Malik-Adeyemi](Wayfairer-Crew/Malik-Adeyemi.md)  | Electrical Technician  | 29  | Captured              |
-| [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md)     | Maintenance Technician | 24  | Escaped               |
-| [Elias-Mercer](Wayfairer-Crew/Elias-Mercer.md)   | Logistics Officer      | 39  | Collaborator          |
-| [Koa-Tanielu](Wayfairer-Crew/Koa-Tanielu.md)    | Cargo Technician       | 38  | Wounded, hiding       |
-| [Elena-Reyes](Wayfairer-Crew/Elena-Reyes.md)    | Passenger Services     | 54  | Detained              |
+| Name                                            | Position               | Age | Status After Boarding |
+| ----------------------------------------------- | ---------------------- | --- | --------------------- |
+| [Daniel Rourke](Wayfarer-Crew/Daniel-Rourke.md) | Captain                | 58  | Captured              |
+| [Ingrid Solberg](Wayfarer-Crew/Ingrid-Solberg)  | First Officer          | 42  | Hiding                |
+| [Arjun Mehta](Wayfarer-Crew/Arjun-Mehta)        | Navigation Officer     | 31  | Captured              |
+| [SofianAlvarez](Wayfarer-Crew/Sofia-Alvarez)    | Communications Officer | 35  | Detained              |
+| [NaominChen](Wayfarer-Crew/Naomi-Chen)          | Chief Engineer         | 46  | Captured              |
+| [ViktornSokolov](Wayfarer-Crew/Viktor-Sokolov)  | Propulsion Technician  | 51  | Wounded, captured     |
+| [Malik Adeyemi](Wayfarer-Crew/Malik-Adeyemi)    | Electrical Technician  | 29  | Captured              |
+| [TessanWard](Wayfarer-Crew/Tessa-Ward)          | Maintenance Technician | 24  | Escaped               |
+| [Elias Mercer](Wayfarer-Crew/Elias-Mercer)      | Logistics Officer      | 39  | Collaborator          |
+| [Koa Tanielu](Wayfarer-Crew/Koa-Tanielu)        | Cargo Technician       | 38  | Wounded, hiding       |
+| [Elena Reyes](Wayfarer-Crew/Elena-Reyes)        | Passenger Services     | 54  | Detained              |
+|                                                 |                        |     |                       |
 
 # **3. Passenger NPCs**
 
@@ -116,14 +117,14 @@ Each has a different background, motivation, and attitude toward the pirate take
 
 ## **Passenger NPC Reference**
 
-| Name              | Background   | Archetype  | Primary Contribution    |
-| ----------------- | ------------ | ---------- | ----------------------- |
-| [Samuel-Okafor](Passengers/Samuel-Okafor.md) | Physician    | Specialist | Medical assistance      |
-| [Marcus-Hale](Passengers/Marcus-Hale.md)   | Soldier      | Warrior    | Combat and leadership   |
-| [Leila-Park](Passengers/Leila-Park.md)    | Investigator | Adventurer | Discovering the traitor |
-| [Owen-Beckett](Passengers/Owen-Beckett.md)  | Technician   | Specialist | Emergency repairs       |
-| [Nadia-Farouk](Passengers/Nadia-Farouk.md)  | Merchant     | Specialist | Negotiation             |
-| [Cassidy-Quinn](Passengers/Cassidy-Quinn.md) | Pilot        | Adventurer | Spacecraft operations   |
+| Name                                      | Background   | Archetype  | Primary Contribution    |
+| ----------------------------------------- | ------------ | ---------- | ----------------------- |
+| [Samuel Okafor](Passengers/Samuel-Okafor) | Physician    | Specialist | Medical assistance      |
+| [Marcus Hale](Passengers/Marcus-Hale)     | Soldier      | Warrior    | Combat and leadership   |
+| [Leila Park](Passengers/Leila-Park)       | Investigator | Adventurer | Discovering the traitor |
+| [Owen Beckett](Passengers/Owen-Beckett)   | Technician   | Specialist | Emergency repairs       |
+| [Nadia Farouk](Passengers/Nadia-Farouk)   | Merchant     | Specialist | Negotiation             |
+| [Cassidy Quinn](Passengers/Cassidy-Quinn) | Pilot        | Adventurer | Spacecraft operations   |
 
 # **4. The Pirates**
 
@@ -131,11 +132,11 @@ The pirates' vessel, the _Scavenger_, is a converted asteroid survey and prospe
 
 ## **Pirate Leadership**
 
-[Mara-Voss](Pirates/Mara-Voss.md)
+[Mara Voss](Pirates/Mara-Voss)
 
-[Rafe-Kessler](Pirates/Rafe-Kessler.md)
+[Rafe Kessler](Pirates/Rafe-Kessler)
 
-[Jonah-Vickers](Pirates/Jonah-Vickers.md)
+[JonahVickers](Pirates/Jonah-Vickers)
 
 ### **The Scavenger — Pirate Crew**
 
@@ -148,34 +149,34 @@ The remaining ten pirates have distinct personalities, backgrounds, and motivati
 
 ## **Boarding Party — Six Remaining Pirates**
 
-| Name                                              | Age | Role                   | Personality                 |
-| ------------------------------------------------- | --- | ---------------------- | --------------------------- |
-| [](Pirates/Boarding-Pirates.md#Darius%20Holt%5C|Darius%20Holt)     | 45  | Veteran Mercenary      | Ruthless, disciplined       |
-| [](Pirates/Boarding-Pirates.md#Irina%20Volkov%5C|Irina%20Volkov)   | 34  | Security Specialist    | Suspicious, loyal to Voss   |
-| [](Pirates/Boarding-Pirates.md#Anton%20Briggs%5C|Anton%20Briggs)   | 31  | Pirate Enforcer        | Hotheaded, loyal to Kessler |
-| [](Pirates/Boarding-Pirates.md#Mina%20Sato%5C|Mina%20Sato)         | 26  | Electronics Technician | Clever, opportunistic       |
-| [](Pirates/Boarding-Pirates.md#Gabriel%20Costa%5C|Gabriel%20Costa) | 40  | Cargo Specialist       | Practical, self-serving     |
-| [](Pirates/Boarding-Pirates.md#Silas%20Boone%5C|Silas%20Boone)     | 23  | Junior Pirate          | Inexperienced, nervous      |
+| Name                                                      | Age | Role                   | Personality                 |
+| --------------------------------------------------------- | --- | ---------------------- | --------------------------- |
+| [Darius Holt](Pirates/Boarding-Pirates#Darius%20Holt)     | 45  | Veteran Mercenary      | Ruthless, disciplined       |
+| [Irina Volkov](Pirates/Boarding-Pirates#Irina%20Volkov)   | 34  | Security Specialist    | Suspicious, loyal to Voss   |
+| [Anton Briggs](Pirates/Boarding-Pirates#Anton%20Briggs)   | 31  | Pirate Enforcer        | Hotheaded, loyal to Kessler |
+| [Mina Sato](Pirates/Boarding-Pirates#Mina%20Sato)         | 26  | Electronics Technician | Clever, opportunistic       |
+| [Gabriel Costa](Pirates/Boarding-Pirates#Gabriel%20Costa) | 40  | Cargo Specialist       | Practical, self-serving     |
+| [Silas Boone](Pirates/Boarding-Pirates#Silas%20Boone)     | 23  | Junior Pirate          | Inexperienced, nervous      |
 
 ## **Scavenger Ship Crew — Four Pirates**
 
-| Name                                          | Age | Role                       | Personality            |
-| --------------------------------------------- | --- | -------------------------- | ---------------------- |
-| [](Pirates/Scavenger-Crew.md#Petra%20Novak%5C|Petra%20Novak)   | 47  | Pilot and Second Officer   | Cynical, dependable    |
-| [](Pirates/Scavenger-Crew.md#Tariq%20Nasser%5C|Tariq%20Nasser) | 36  | Communications Officer     | Observant, calculating |
-| [](Pirates/Scavenger-Crew.md#Harlan%20Webb%5C|Harlan%20Webb)   | 56  | Propulsion Engineer        | Gruff, disillusioned   |
-| [](Pirates/Scavenger-Crew.md#Amara%20Diallo%5C|Amara%20Diallo) | 32  | Docking and Cargo Operator | Independent, pragmatic |
+| Name                                                   | Age | Role                       | Personality            |
+| ------------------------------------------------------ | --- | -------------------------- | ---------------------- |
+| [Petra Novak](Pirates/Scavenger-Crew#Petra%20Novak)    | 47  | Pilot and Second Officer   | Cynical, dependable    |
+| [Tariq Nasser ](Pirates/Scavenger-Crew#Tariq%20Nasser) | 36  | Communications Officer     | Observant, calculating |
+| [Harlan Webb](Pirates/Scavenger-Crew#Harlan%20Webb)    | 56  | Propulsion Engineer        | Gruff, disillusioned   |
+| [Amara Diallo](Pirates/Scavenger-Crew#Amara%20Diallo)  | 32  | Docking and Cargo Operator | Independent, pragmatic |
 
 # **5. Revised Three-Act Adventure**
 
 The following changes incorporate the rotating habitation hub, extended voyage, and expanded cast into the original adventure.
 
 
-[Act-I](Act-I.md)
+[Act-I](Act-I)
 
-[Act-II](Act-II.md)
+[Act-II](Act-II)
 
-[Act-III](Act-III.md)
+[Act-III](Act-III)
 
 
 # **6. Replacement Player Characters**
@@ -184,14 +185,14 @@ As this is a realistic JTTA adventure, characters may be killed or suffer wounds
 
 The six prominent passenger NPCs can serve as replacement characters.
 
-| Character         | Archetype  | Role              |
-| ----------------- | ---------- | ----------------- |
-| [Marcus-Hale](Passengers/Marcus-Hale.md)   | Warrior    | Combat specialist |
-| [Samuel-Okafor](Passengers/Samuel-Okafor.md) | Specialist | Physician         |
-| [Owen-Beckett](Passengers/Owen-Beckett.md)  | Specialist | Engineer          |
-| [Nadia-Farouk](Passengers/Nadia-Farouk.md)  | Specialist | Negotiator        |
-| [Leila-Park](Passengers/Leila-Park.md)    | Adventurer | Investigator      |
-| [Cassidy-Quinn](Passengers/Cassidy-Quinn.md) | Adventurer | Pilot             |
+| Character                                     | Archetype  | Role              |
+| --------------------------------------------- | ---------- | ----------------- |
+| [Marcus Hale](Passengers/Marcus-Hale)         | Warrior    | Combat specialist |
+| [Dr. Samuel Okafor](Passengers/Samuel-Okafor) | Specialist | Physician         |
+| [Owen Beckett](Passengers/Owen-Beckett)       | Specialist | Engineer          |
+| [Nadia Farouk](Passengers/Nadia-Farouk)       | Specialist | Negotiator        |
+| [Leila Park](Passengers/Leila-Park)           | Adventurer | Investigator      |
+| [Cassidy Quinn](Passengers/Cassidy-Quinn)     | Adventurer | Pilot             |
 
 Because these NPCs are introduced early in the adventure, a player assuming control of one of them can rejoin the action without requiring an artificial introduction.
 

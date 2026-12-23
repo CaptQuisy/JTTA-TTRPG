@@ -21,3 +21,12 @@ She has been documenting the Wayfarer's maintenance problems since departure.
 **Motivation:** Expose the truth and survive to publish it.
 
 _"People only call it a conspiracy theory until somebody finds the paperwork."_
+
+| Opponent   | Close Attack | Ranged Attack | Physical Defense | Skill Rating |
+| ---------- | ------------ | ------------- | ---------------- | ------------ |
+| Leila Park | 1            | 1             | 2                | 3            |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 1     | 1       | 1        | 1      |

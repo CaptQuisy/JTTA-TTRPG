@@ -1,7 +1,3 @@
----
-aliases:
-  - Captain Voss
----
 # Captain Mara Voss
 
 
@@ -19,3 +15,12 @@ She prefers negotiation and intimidation to unnecessary bloodshed.
 **Motivation:** Secure the cargo and escape with her crew.
 
 _"This is a commercial transaction. An involuntary one, admittedly."_
+
+| Opponent          | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| ----------------- | ------------ | ------------- | ---------------- | ------------- |
+| Captain Mara Voss | 3            | 4             | 3                | 4             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 3     | 2       | 1        | 1      |

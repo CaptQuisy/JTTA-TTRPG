@@ -21,3 +21,12 @@ Hale has extensive combat experience but left military service following an inci
 **Motivation:** Prevent unnecessary casualties.
 
 _"Being brave and being stupid aren't the same thing."_
+
+| Opponent    | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| ----------- | ------------ | ------------- | ---------------- | ------------- |
+| Marcus Hale | 3            | 3             | 3                | 1             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 4     | 2       | 1        | 1      |

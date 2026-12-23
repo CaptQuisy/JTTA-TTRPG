@@ -276,33 +276,27 @@ Award advancement based on overcoming meaningful challenges rather than the numb
 
 The following are suggested starting Opponent Ratings for a low-level _Journeys Through the Ages_ adventure.
 
-| Opponent             | Close Attack | Ranged Attack | Physical Defense | Skill Rating |
-| -------------------- | ------------ | ------------- | ---------------- | ------------ |
-| Frightened Passenger | 1            | 1             | 1                | 1            |
-| Ordinary Crew Member | 2            | 1             | 2                | 2            |
-| Junior Pirate        | 2            | 2             | 2                | 2            |
-| Experienced Pirate   | 3            | 3             | 2                | 2            |
-| Veteran Pirate       | 3            | 3             | 3                | 3            |
-| Elias Mercer         | 1            | 1             | 2                | 3            |
-| Jonah Vickers        | 2            | 2             | 2                | 3            |
-| Rafe Kessler         | 4            | 4             | 3                | 3            |
-| Captain Mara Voss    | 3            | 4             | 3                | 4            |
+| Opponent             | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| -------------------- | ------------ | ------------- | ---------------- | ------------- |
+| Frightened Passenger | 1            | 1             | 1                | 1             |
+| Ordinary Crew Member | 2            | 1             | 2                | variable      |
+| Junior Pirate        | 2            | 2             | 2                | variable      |
+| Experienced Pirate   | 3            | 3             | 2                | variable      |
+| Veteran Pirate       | 3            | 3             | 3                | variable      |
+
 
 Skill Ratings represent an opponent's relevant area of competence rather than every possible skill.
 
 ## **Suggested Opponent Wounds**
 
-|Opponent Type|Minor|Serious|Critical|Lethal|
-|---|---|---|---|---|
-|Civilian|2|1|1|1|
-|Junior Pirate|2|1|1|1|
-|Experienced Pirate|3|2|1|1|
-|Veteran Pirate|4|2|2|1|
-|Pirate Leader|4|2|2|1|
+| Opponent Type      | Minor | Serious | Critical | Lethal |
+| ------------------ | ----- | ------- | -------- | ------ |
+| Civilian           | 1     | 1       | 1        | 1      |
+| Junior Pirate      | 2     | 1       | 1        | 1      |
+| Experienced Pirate | 3     | 2       | 1        | 1      |
+| Veteran Pirate     | 4     | 2       | 1        | 1      |
 
 **Opponent Morale:** Most pirates are motivated by profit rather than ideology. A pirate suffering a Serious Wound, becoming isolated, or witnessing the defeat of their leader may surrender.
-
-As with other JTTA Opponents, positive and negative Conditions do not change these fixed Ratings. Apply the appropriate modifiers to the characters' Attack, Defense or Skill rolls instead. 
 
 # **Continuing the Adventure**
 

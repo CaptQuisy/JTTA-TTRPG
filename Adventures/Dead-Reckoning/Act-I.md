@@ -1,7 +1,3 @@
----
-aliases:
-  - Act I – The Taking of the Wayfarer
----
 ## Act I – The Taking of the Wayfarer
 
 **Primary Focus:** Social interaction, investigation, suspense and initial combat.
@@ -48,31 +44,31 @@ Allow the characters to introduce themselves, explain why they are traveling, an
 
 Introduce several seemingly minor incidents that establish the ship's condition and provide clues about the upcoming betrayal.
 
-| Event                                                  | Possible Skill          | Information Gained                                            |
-| ------------------------------------------------------ | ----------------------- | ------------------------------------------------------------- |
-| A malfunctioning beverage dispenser                    | Technology – Mechanical | The ship is overdue for routine maintenance.                  |
-| Two crew members arguing                               | Influence, Perception   | Crew members are working double shifts.                       |
-| [Mercer](Elias-Mercer%5C) arguing over a cargo manifest | Investigation           | Certain cargo has been deliberately misclassified.            |
-| A flickering communications terminal                   | Technology – Computers  | Someone recently accessed restricted communication records.   |
-| A passenger suffering dizziness                        | Medicine                | Environmental systems are performing poorly.                  |
-| [Mercer](Elias-Mercer%5C) receiving a private message   | Perception              | [Mercer](Elias-Mercer%5C) appears unusually nervous afterward. |
+| Event                                                                    | Possible Skill          | Information Gained                                                       |
+| ------------------------------------------------------------------------ | ----------------------- | ------------------------------------------------------------------------ |
+| A malfunctioning beverage dispenser                                      | Technology – Mechanical | The ship is overdue for routine maintenance.                             |
+| Two crew members arguing                                                 | Influence, Perception   | Crew members are working double shifts.                                  |
+| [Elias Mercer](Wayfarer-Crew/Elias-Mercer) arguing over a cargo manifest | Investigation           | Certain cargo has been deliberately misclassified.                       |
+| A flickering communications terminal                                     | Technology – Computers  | Someone recently accessed restricted communication records.              |
+| A passenger suffering dizziness                                          | Medicine                | Environmental systems are performing poorly.                             |
+| [Elias Mercer](Wayfarer-Crew/Elias-Mercer) receiving a private message   | Perception              | [Elias Mercer](Wayfarer-Crew/Elias-Mercer)  unusually nervous afterward. |
 
 These encounters also allow characters without combat skills to establish useful relationships before the crisis.
 
 ### **Passenger and Crew Encounters**
 
-| NPC                | Encounter                                            | Potential Benefit                            |
-| ------------------ | ---------------------------------------------------- | -------------------------------------------- |
-| [Daniel-Rourke](Wayfairer-Crew/Daniel-Rourke.md)  | Apologizes for another service interruption.         | Establish trust with the captain.            |
-| [Ingrid-Solberg](Wayfairer-Crew/Ingrid-Solberg.md) | Argues with Mercer over incomplete cargo records.    | First clue to the betrayal.                  |
-| [Naomi-Chen](Wayfairer-Crew/Naomi-Chen.md)     | Complains about unavailable replacement parts.       | Learn about the ship's mechanical condition. |
-| [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md)     | Attempts to repair equipment in the common room.     | Establish a relationship with a future ally. |
-| [Samuel-Okafor](Passengers/Samuel-Okafor.md)  | Treats a passenger suffering from motion sickness.   | Establish medical assistance.                |
-| [Marcus-Hale](Passengers/Marcus-Hale.md)    | Organizes an informal exercise group.                | Establish a potential combat ally.           |
-| [Leila-Park](Passengers/Leila-Park.md)     | Interviews passengers about the ship's condition.    | Discover corporate negligence.               |
-| [Owen-Beckett](Passengers/Owen-Beckett.md)   | Offers to repair the beverage dispenser.             | Establish a technical ally.                  |
-| [Nadia-Farouk](Passengers/Nadia-Farouk.md)   | Complains about delays to her business arrangements. | Learn about the commercial cargo.            |
-| [Cassidy-Quinn](Passengers/Cassidy-Quinn.md)  | Discusses the Wayfarer's questionable maintenance.   | Learn about spacecraft operations.           |
+| NPC                                                  | Encounter                                            | Potential Benefit                            |
+| ---------------------------------------------------- | ---------------------------------------------------- | -------------------------------------------- |
+| [Captain Daniel Rourke](Wayfarer-Crew/Daniel-Rourke) | Apologizes for another service interruption.         | Establish trust with the captain.            |
+| [Ingrid Solberg](Wayfarer-Crew/Ingrid-Solberg)       | Argues with Mercer over incomplete cargo records.    | First clue to the betrayal.                  |
+| [Naomi Chen](Wayfarer-Crew/Naomi-Chen)               | Complains about unavailable replacement parts.       | Learn about the ship's mechanical condition. |
+| [Tessa Ward](Wayfarer-Crew/Tessa-Ward)               | Attempts to repair equipment in the common room.     | Establish a relationship with a future ally. |
+| [Samuel Okafor](Passengers/Samuel-Okafor)            | Treats a passenger suffering from motion sickness.   | Establish medical assistance.                |
+| [Marcus Hale](Passengers/Marcus-Hale)                | Organizes an informal exercise group.                | Establish a potential combat ally.           |
+| [Leila Park](Passengers/Leila-Park)                  | Interviews passengers about the ship's condition.    | Discover corporate negligence.               |
+| [Owen Beckett](Passengers/Owen-Beckett)              | Offers to repair the beverage dispenser.             | Establish a technical ally.                  |
+| [Nadia Farouk](Passengers/Nadia-Farouk)              | Complains about delays to her business arrangements. | Learn about the commercial cargo.            |
+| [Cassidy Quinn](Passengers/Cassidy-Quinn)            | Discusses the Wayfarer's questionable maintenance.   | Learn about spacecraft operations.           |
 
 ### **Scene 2 – Unexpected Shutdown**
 
@@ -87,7 +83,7 @@ Emergency lighting flickers on.
 
 Somewhere beyond the common room, you hear a crew member shouting.
 
-[Captain Rourke](Wayfairer-Crew/Daniel-Rourke.md) believes the propulsion shutdown is the result of a mechanical fault. [Chief Engineer Chen](Wayfairer-Crew/Naomi-Chen.md) suspects unauthorized interference with the ship's systems.
+[Captain Rourke](Wayfarer-Crew/Daniel-Rourke) believes the propulsion shutdown is the result of a mechanical fault. [Chief Engineer Chen](Wayfarer-Crew/Naomi-Chen) suspects unauthorized interference with the ship's systems.
 
 Characters who investigate discover that the ship's propulsion has been deliberately placed into a maintenance shutdown.
 
@@ -97,7 +93,7 @@ The [Scavenger](Pirates/Scavenger.md) approaches shortly afterward.
 
 An unidentified vessel approaches, claiming to be responding to the transport's mechanical difficulties.
 
-Before the captain can resolve the situation, the vessel docks without permission. [Mercer](Wayfairer-Crew/Elias-Mercer.md) has already compromised the docking authorization system.
+Before the captain can resolve the situation, the vessel docks without permission. [Mercer](Wayfarer-Crew/Elias-Mercer) has already compromised the docking authorization system.
 
 The pirates board and quickly overwhelm the transport's limited security personnel.
 
@@ -119,14 +115,14 @@ The pirates board and quickly overwhelm the transport's limited security personn
 
 The pirates rapidly establish control of the ship's critical areas.
 
-| Location       | Situation                                                                               |
-| -------------- | --------------------------------------------------------------------------------------- |
-| Bridge         | [Captain Voss](Mara-Voss%5C) and two pirates capture the captain and navigation officer. |
-| Engineering    | Pike and two pirates detain the engineering crew.                                       |
-| Cargo Deck     | [Rafe-Kessler](Pirates/Rafe-Kessler.md) and two pirates begin locating the valuable shipment.                  |
-| Passenger Deck | Pirates order passengers into the common room.                                          |
-| Service Deck   | [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md) hides in a maintenance compartment.                                      |
-| Medical Bay    | [Dr. Okafor](Samuel-Okafor%5C) begins treating injured crew members.                     |
+| Location       | Situation                                                                                     |
+| -------------- | --------------------------------------------------------------------------------------------- |
+| Bridge         | [Captain Voss](Pirates/Mara-Voss) and two pirates capture the captain and navigation officer. |
+| Engineering    | Pike and two pirates detain the engineering crew.                                             |
+| Cargo Deck     | [Rafe Kessler](Pirates/Rafe-Kessler) and two pirates begin locating the valuable shipment.    |
+| Passenger Deck | Pirates order passengers into the common room.                                                |
+| Service Deck   | [Tessa Ward](Wayfarer-Crew/Tessa-Ward) hides in a maintenance compartment.                    |
+| Medical Bay    | [Dr. Okafor](Passengers/Samuel-Okafor) begins treating injured crew members.                  |
 
 Pirates move between these locations as needed.
 
@@ -144,7 +140,7 @@ Open resistance may result in the characters defeating one or two pirates, but i
 
 ### **Ending Act I**
 
-Act I concludes when the characters establish contact with [Tessa-Ward](Wayfairer-Crew/Tessa-Ward.md).
+Act I concludes when the characters establish contact with [Tessa Ward](Wayfarer-Crew/Tessa-Ward).
 
 She contacts them through a maintenance terminal, approaches them secretly, or passes a message through another passenger.
 

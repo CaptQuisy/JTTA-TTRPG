@@ -21,3 +21,12 @@ Cassidy has experience with small spacecraft, orbital docking, and emergency fli
 **Motivation:** Regain her independence and eventually purchase her own ship.
 
 _"I've flown worse ships than this. Granted, most of them were on their way to the scrapyard."_
+
+| Opponent      | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| ------------- | ------------ | ------------- | ---------------- | ------------- |
+| Cassidy Quinn | 2            | 2             | 2                | 2             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 2     | 1       | 1        | 1      |

@@ -1,7 +1,3 @@
----
-aliases:
-  - Dr. Okafor
----
 # Dr. Samuel Okafor - Physician
 
 ![Dr-Okafor](../Images/Dr-Okafor.png)
@@ -25,3 +21,12 @@ He is concerned by the Wayfarer's limited medical facilities and has already vol
 **Motivation:** Save as many lives as possible.
 
 _"I didn't spend twenty-five years learning how to save people just to stand here and watch them die."_
+
+| Opponent      | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| ------------- | ------------ | ------------- | ---------------- | ------------- |
+| Samuel Okafor | 1            | 1             | 1                | 2             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 2     | 1       | 1        | 1      |

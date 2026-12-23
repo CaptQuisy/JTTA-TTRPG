@@ -21,3 +21,12 @@ Nadia understands the value of the stolen cargo and recognizes that the pirates 
 **Motivation:** Survive while minimizing financial losses.
 
 _"Everyone has a price. The difficult part is determining what currency they accept."_
+
+| Opponent     | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| ------------ | ------------ | ------------- | ---------------- | ------------- |
+| Nadia Farouk | 1            | 1             | 1                | 3             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 1     | 1       | 1        | 1      |

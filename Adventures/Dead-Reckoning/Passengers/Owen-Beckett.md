@@ -21,3 +21,12 @@ Owen is technically capable but has little experience with dangerous situations 
 **Motivation:** Survive and return to his family.
 
 _"I signed up to repair mining equipment. Nobody mentioned pirates."_
+
+| Opponent             | Close Attack | Ranged Attack | Physical Defense | Social Rating |
+| -------------------- | ------------ | ------------- | ---------------- | ------------- |
+| Frightened Passenger | 1            | 1             | 2                | 1             |
+**Wounds**
+
+| Minor | Serious | Critical | Lethal |
+| ----- | ------- | -------- | ------ |
+| 1     | 1       | 1        | 1      |

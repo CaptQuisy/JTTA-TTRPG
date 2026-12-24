@@ -4,12 +4,12 @@
 - **Adventures**
 
   - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
-  - [New Rules](Adventures/Dead-Reckoning/Other-Rules.md)
   - [Act I](Adventures/Dead-Reckoning/Act-I.md)
   - [Act II](Adventures/Dead-Reckoning/Act-II.md)
   - [Act III](Adventures/Dead-Reckoning/Act-III.md)
   - [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer.md)
   - [Scavenger](Adventures/Dead-Reckoning/Scavenger.md)
+  - [New Rules](Adventures/Dead-Reckoning/Other-Rules.md)
   
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)

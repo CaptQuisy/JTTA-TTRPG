@@ -230,40 +230,6 @@ This creates a problem that cannot be solved simply by defeating the pirates.
 
 GM emergency tracker
 
-
-```ttrpg-clock
-{
-  "id": "clock-9bb74783-340f-4c88-9aad-3d838f0e1d6b",
-  "title": "Ship Emergency Level",
-  "stages": [
-    {
-      "title": "Operational",
-      "description": "The ship is functioning on backup systems."
-    },
-    {
-      "title": "System Warnings",
-      "description": "Lighting flickers and nonessential equipment shuts down."
-    },
-    {
-      "title": "Power Shortages",
-      "description": "Some doors, terminals and ventilation systems become unreliable."
-    },
-    {
-      "title": "Environmental Failure",
-      "description": "Temperatures rise and localized air quality deteriorates."
-    },
-    {
-      "title": "Critical Conditions",
-      "description": "Several compartments become unsafe. Emergency evacuation is considered."
-    },
-    {
-      "title": "System Collapse",
-      "description": "The ship loses essential services. Immediate rescue or evacuation is required."
-    }
-  ]
-}
-```
-
 ##### **Stage** **1** **of 6**
 
 - Stage 1: Operational - The ship is functioning on backup systems.

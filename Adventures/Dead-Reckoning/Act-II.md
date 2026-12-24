@@ -226,7 +226,7 @@ The loss of artificial gravity should occur gradually, giving characters time to
 
 This creates a problem that cannot be solved simply by defeating the pirates.
 
-### **The Ship Emergency Clock**
+### **The Ship Emergency Level**
 
 GM emergency tracker
 
@@ -234,7 +234,7 @@ GM emergency tracker
 ```ttrpg-clock
 {
   "id": "clock-9bb74783-340f-4c88-9aad-3d838f0e1d6b",
-  "title": "Ship Emergency Clock",
+  "title": "Ship Emergency Level",
   "stages": [
     {
       "title": "Operational",

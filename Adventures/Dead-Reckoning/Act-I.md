@@ -9,7 +9,7 @@ The characters have been aboard the [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wa
 
 The long voyage has resulted in boredom, interpersonal conflicts, exhaustion, and growing dissatisfaction with the ship's accommodations.
 
-### **Read Aloud**
+#### **Read Aloud**
 
 > Sixty-one days aboard the Wayfarer.
 > 
@@ -97,7 +97,7 @@ Before the captain can resolve the situation, the vessel docks without permissio
 
 The pirates board and quickly overwhelm the transport's limited security personnel.
 
-### **Read Aloud**
+#### **Read Aloud**
 
 > A heavy metallic impact reverberates through the ship.
 > 

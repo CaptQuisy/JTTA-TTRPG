@@ -143,6 +143,7 @@ The Pirate Alert Level begins at its lowest stage following the initial capture 
 - Stage 3: Alerted - Pirates increase patrols and guard important access points.
 - Stage 4: Hostile - Pirates actively search for the characters and restrict passenger movement.
 - Stage 5: Desperate - Pirates threaten hostages, negotiate surrender or attempt to escape.
+
 ### **Increasing the Alert Level**
 
 The GM should advance the Pirate Alert Clock when an event occurs that gives the pirates reason to suspect or confirm organized resistance.

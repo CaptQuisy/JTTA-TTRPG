@@ -21,7 +21,7 @@ Potential objectives include:
 - Rescue [Communications Officer Alvarez](Adventures/Dead-Reckoning/Wayfarer-Crew/Sofia-Alvarez).
 - Obtain equipment from the security locker.
 - Help [Dr. Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor) establish a medical station.
-- Investigate [Elias-Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) involvement in the takeover.
+- Investigate [Elias Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) involvement in the takeover.
 - Reach the stationary central spine.
 
 ### **Exploration Challenges**
@@ -201,7 +201,7 @@ Once freed, [Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-
 
 They gain control over propulsion readiness, local power distribution, engineering communications and several maintenance systems.
 
-However, the bridge still controls navigation and overall ship operations. Restarting the main drive while the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) remains docked is unsafe.
+However, the bridge still controls navigation and overall ship operations. Restarting the main drive while the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) remains docked is unsafe.
 
 ### **Scene 5 – The Failing Habitation Hub**
 

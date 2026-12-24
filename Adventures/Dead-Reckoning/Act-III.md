@@ -65,7 +65,7 @@ These conflicting opinions should encourage discussion without taking decision-m
 
 [Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler) overhears the negotiations and becomes furious.
 
-He believes [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) is surrendering their advantage and argues that the pirates should take the hostages aboard the Scavenger and abandon the transport.
+He believes [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) is surrendering their advantage and argues that the pirates should take the hostages aboard the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) and abandon the transport.
 
 If Voss agrees to a peaceful resolution, Kessler may attempt to seize control of the boarding party.
 
@@ -83,7 +83,7 @@ The bridge remains a microgravity environment throughout the adventure.
 
 Characters must contend with restricted movement, unsecured objects, frightened hostages, and delicate equipment.
 
-Their objectives are to rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta), regain control of the ship, and resolve the threat posed by the Scavenger.
+Their objectives are to rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta), regain control of the ship, and resolve the threat posed by the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger).
 
 The bridge contains Voss, two armed pirates, Captain Rourke, and the navigation officer. Kessler may also be present depending on previous events.
 
@@ -107,7 +107,7 @@ If the pirates realize that they have lost control of engineering, cargo and the
 
 Even after defeating the pirates, the characters remain far from their destination.
 
-The Wayfarer must restore essential systems, separate safely from the Scavenger, establish emergency communications, and determine whether it can continue to Callisto.
+The Wayfarer must restore essential systems, separate safely from the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger), establish emergency communications, and determine whether it can continue to Callisto.
 
 The surviving passengers and crew can assist the characters with these tasks.
 
@@ -136,7 +136,7 @@ The surviving crew should assist in areas where the characters lack specialized 
 
 ### **An Unexpected Request**
 
-If the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) has suffered damage or is unable to depart safely, Voss requests assistance.
+If the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) has suffered damage or is unable to depart safely, Voss requests assistance.
 
 The characters must decide whether to help the pirates who attacked them.
 
@@ -146,13 +146,13 @@ This final decision establishes what kind of heroes the characters are.
 
 ## **Adventure Outcomes**
 
-|Outcome|Resolution|
-|---|---|
-|Complete Victory|The characters retake the ship, capture the pirates, recover the cargo and restore essential systems.|
-|Negotiated Victory|The pirates depart under an agreement, leaving the passengers and crew alive. Some cargo may be lost.|
-|Uneasy Alliance|Both crews cooperate to survive. The characters must later decide whether to turn the pirates over to authorities.|
-|Costly Victory|The ship is retaken, but serious damage or casualties require emergency assistance.|
-|Evacuation|The Wayfarer cannot be saved. Survivors escape aboard lifeboats or the Scavenger.|
-|Pirate Victory|The pirates escape with the cargo, leaving the characters responsible for saving the damaged transport.|
+| Outcome            | Resolution                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Complete Victory   | The characters retake the ship, capture the pirates, recover the cargo and restore essential systems.                    |
+| Negotiated Victory | The pirates depart under an agreement, leaving the passengers and crew alive. Some cargo may be lost.                    |
+| Uneasy Alliance    | Both crews cooperate to survive. The characters must later decide whether to turn the pirates over to authorities.       |
+| Costly Victory     | The ship is retaken, but serious damage or casualties require emergency assistance.                                      |
+| Evacuation         | The Wayfarer cannot be saved. Survivors escape aboard lifeboats or the [Scavenger](Adventures/Dead-Reckoning/Scavenger). |
+| Pirate Victory     | The pirates escape with the cargo, leaving the characters responsible for saving the damaged transport.                  |
 
 Defeating every pirate should not be necessary for a successful adventure. Saving the passengers and crew is the primary measure of success.

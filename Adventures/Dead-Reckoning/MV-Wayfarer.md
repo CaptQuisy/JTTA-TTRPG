@@ -404,7 +404,7 @@ The pirates have acquired control over navigation, external communications, flig
 - Regain navigation and flight control.
 - Negotiate the release of the hostages.
 - Coordinate emergency repairs with engineering.
-- Safely separate the WayFarer from the Scavenger.
+- Safely separate the WayFarer from the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger).
 
 The bridge should represent the final major objective of the adventure, where combat, negotiation, technical expertise, and leadership can all contribute to the characters' success.
 
@@ -503,7 +503,7 @@ The port and starboard docking chambers are designed to accommodate visiting shu
 
 Each chamber contains pressure monitoring equipment, communications terminals, emergency breathing equipment, and isolation hatches.
 
-The _Scavenger_ is attached to the port docking interface during the adventure.
+The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) is attached to the port docking interface during the adventure.
 
 ### **Adventure Opportunities**
 

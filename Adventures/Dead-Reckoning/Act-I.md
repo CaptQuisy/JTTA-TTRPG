@@ -87,7 +87,7 @@ Somewhere beyond the common room, you hear a crew member shouting.
 
 Characters who investigate discover that the ship's propulsion has been deliberately placed into a maintenance shutdown.
 
-The [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) approaches shortly afterward.
+The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) approaches shortly afterward.
 
 ### **Scene 3 – The Boarding**
 

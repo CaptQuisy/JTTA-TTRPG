@@ -35,13 +35,13 @@ However, the pirates have their own problems, and not everyone aboard either ves
 
 The [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
 
-The pirates operate from a converted mining survey vessel called the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger). Their captain, [Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss), has arranged for a member of the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) crew to provide cargo manifests, security information, and assistance during the boarding.
+The pirates operate from a converted mining survey vessel called the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger). Their captain, [Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss), has arranged for a member of the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) crew to provide cargo manifests, security information, and assistance during the boarding.
 
 The conspirator is [Elias Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer), the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) cargo and logistics officer. [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) is heavily in debt and has grown resentful of the shipping company. He agreed to assist the pirates in exchange for a portion of the proceeds and assurances that nobody would be killed.
 
 Unfortunately, [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) has no intention of honoring that agreement if the situation deteriorates.
 
-The pirates intend to transfer the valuable cargo to the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger), disable the [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer)'s communications and propulsion, and depart before authorities can respond.
+The pirates intend to transfer the valuable cargo to the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger), disable the [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer)'s communications and propulsion, and depart before authorities can respond.
 
 What neither [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) nor the pirates realize is that the [_Wayfarer's_](Adventures/Dead-Reckoning/MV-Wayfarer) aging environmental and power systems are already operating near their limits. Damage sustained during the boarding creates a developing emergency that threatens everyone aboard.
 
@@ -128,7 +128,7 @@ Each has a different background, motivation, and attitude toward the pirate take
 
 # **4. The Pirates**
 
-The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger), is a converted asteroid survey and prospecting vessel. It has a crew of thirteen, nine of whom participate in the boarding operation.
+The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger), is a converted asteroid survey and prospecting vessel. It has a crew of thirteen, nine of whom participate in the boarding operation.
 
 ## **Pirate Leadership**
 
@@ -140,7 +140,7 @@ The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scaven
 
 ### **The Scavenger — Pirate Crew**
 
-The [_Scavenger_](Adventures/Dead-Reckoning/Pirates/Scavenger) has a total crew of **13 pirates**, including Captain Mara Voss, Rafe Kessler, and Jonah Vickers.
+The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) has a total crew of **13 pirates**, including Captain Mara Voss, Rafe Kessler, and Jonah Vickers.
 
 The remaining ten pirates have distinct personalities, backgrounds, and motivations. Some are hardened criminals, while others are former miners, spacers, and security personnel driven into piracy by economic hardship.
 

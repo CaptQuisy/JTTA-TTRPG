@@ -1,9 +1,9 @@
-## Act I – The Taking of the Wayfarer
+# Act I – The Taking of the Wayfarer
 
 **Primary Focus:** Social interaction, investigation, suspense and initial combat.
 
 **Estimated Duration:** 60–90 minutes.
-### **Scene 1 – Sixty-One Days from Home**
+## **Scene 1 – Sixty-One Days from Home**
 
 The characters have been aboard the [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer) for two months. By now, they are familiar with most of the crew and their fellow passengers.
 
@@ -70,7 +70,7 @@ These encounters also allow characters without combat skills to establish useful
 | [Nadia Farouk](Adventures/Dead-Reckoning/Passengers/Nadia-Farouk)              | Complains about delays to her business arrangements. | Learn about the commercial cargo.            |
 | [Cassidy Quinn](Adventures/Dead-Reckoning/Passengers/Cassidy-Quinn)            | Discusses the Wayfarer's questionable maintenance.   | Learn about spacecraft operations.           |
 
-### **Scene 2 – Unexpected Shutdown**
+## **Scene 2 – Unexpected Shutdown**
 
 The main propulsion system unexpectedly shuts down.
 
@@ -89,7 +89,7 @@ Characters who investigate discover that the ship's propulsion has been delibera
 
 The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) approaches shortly afterward.
 
-### **Scene 3 – The Boarding**
+## **Scene 3 – The Boarding**
 
 An unidentified vessel approaches, claiming to be responding to the transport's mechanical difficulties.
 
@@ -126,7 +126,7 @@ The pirates rapidly establish control of the ship's critical areas.
 
 Pirates move between these locations as needed.
 
-### **Scene 4 – Resistance Begins**
+## **Scene 4 – Resistance Begins**
 
 The characters must decide how to respond to the takeover.
 
@@ -138,7 +138,7 @@ The characters can resolve this encounter through Influence, intimidation, medic
 
 Open resistance may result in the characters defeating one or two pirates, but it will alert the remaining boarding party.
 
-### **Ending Act I**
+## **Ending Act I**
 
 Act I concludes when the characters establish contact with [Tessa Ward](Adventures/Dead-Reckoning/Wayfarer-Crew/Tessa-Ward).
 

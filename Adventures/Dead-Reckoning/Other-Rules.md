@@ -212,7 +212,7 @@ Once the pirates have confirmed organized resistance, the Alert Level should not
 | 4           | Hostile    | Organized resistance is confirmed. Pirates restrict negotiations and reinforce their positions.                               |
 | 5           | Desperate  | The pirates consider their control of the spacecraft seriously threatened.                                                    |
 
-### **GM Guidance**
+#### **GM Guidance**
 
 - Advance the level based on what the pirates know, not simply what the characters accomplish.
 - Allow clever planning, successful deception, stealth, and negotiation to prevent escalation.

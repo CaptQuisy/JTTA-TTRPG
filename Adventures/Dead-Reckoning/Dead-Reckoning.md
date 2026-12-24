@@ -1,7 +1,7 @@
 
 # **Dead Reckoning**
 
-### **Journeys Through the Ages – Near-Future Space Adventure**
+## **Journeys Through the Ages – Near-Future Space Adventure**
 
 A Near-Future Space Adventure (Change)
 
@@ -31,7 +31,7 @@ With the surviving crew scattered, the passengers held hostage, and no immediate
 
 However, the pirates have their own problems, and not everyone aboard either vessel is willing to die for their captain.
 
-# **Game Master's Background**
+## **Game Master's Background**
 
 The [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer) is transporting a valuable shipment of advanced industrial reactor components destined for a remote mining colony. The components are worth several million credits on the black market.
 
@@ -59,11 +59,11 @@ Exploration, stealth, investigation, retaking engineering
 
 Negotiation, final confrontation, survival
 
-# **1. The MV Wayfarer**
+## **1. The MV Wayfarer**
 
 [_MV Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer)
 
-## **Voyage Information**
+### **Voyage Information**
 
 | Departure           | Shackleton Gateway, Earth's Moon                                                    |
 | ------------------- | ----------------------------------------------------------------------------------- |
@@ -84,7 +84,7 @@ Many of the Wayfarer's passengers are traveling to Callisto to begin employment 
 
 Shackleton Gateway and Valhalla Station are fictional settlements created for this adventure.
 
-# **2. The _Wayfarer_ Crew**
+## **2. The _Wayfarer_ Crew**
 
 The [_Wayfarer_](Adventures/Dead-Reckoning/MV-Wayfarer)'s eleven crew members have been aboard for nearly seven months, with only short periods of shore leave. Several are performing duties normally assigned to two or three people.
 
@@ -92,7 +92,7 @@ Their exhaustion, deteriorating morale, and resentment toward the shipping compa
 
 The portrait direction for all characters is consistent: photorealistic, cinematic head-and-shoulders portraits, natural facial features, muted colors, practical clothing, subdued industrial lighting, and an out-of-focus spacecraft interior.
 
-## **Crew Roster – GM Reference**
+### **Crew Roster – GM Reference**
 
 | Name                                                                      | Position               | Age | Status After Boarding |
 | ------------------------------------------------------------------------- | ---------------------- | --- | --------------------- |
@@ -109,13 +109,13 @@ The portrait direction for all characters is consistent: photorealistic, cinemat
 | [Elena Reyes](Adventures/Dead-Reckoning/Wayfarer-Crew/Elena-Reyes)        | Passenger Services     | 54  | Detained              |
 |                                                                           |                        |     |                       |
 
-# **3. Passenger NPCs**
+## **3. Passenger NPCs**
 
 The following six passengers are intended to be prominent NPCs whom the characters can interact with throughout the voyage.
 
 Each has a different background, motivation, and attitude toward the pirate takeover. They can become allies, liabilities, sources of information, or replacement player characters if a character is killed or incapacitated.
 
-## **Passenger NPC Reference**
+### **Passenger NPC Reference**
 
 | Name                                                                | Background   | Archetype  | Primary Contribution    |
 | ------------------------------------------------------------------- | ------------ | ---------- | ----------------------- |
@@ -126,11 +126,11 @@ Each has a different background, motivation, and attitude toward the pirate take
 | [Nadia Farouk](Adventures/Dead-Reckoning/Passengers/Nadia-Farouk)   | Merchant     | Specialist | Negotiation             |
 | [Cassidy Quinn](Adventures/Dead-Reckoning/Passengers/Cassidy-Quinn) | Pilot        | Adventurer | Spacecraft operations   |
 
-# **4. The Pirates**
+## **4. The Pirates**
 
 The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger), is a converted asteroid survey and prospecting vessel. It has a crew of thirteen, nine of whom participate in the boarding operation.
 
-## **Pirate Leadership**
+### **Pirate Leadership**
 
 [Captain Mara Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss)
 
@@ -147,7 +147,7 @@ The remaining ten pirates have distinct personalities, backgrounds, and motivati
 - **Boarding party:** Nine pirates, including the three established leaders.
 - **_Scavenger_ crew:** Four pirates remain aboard their own vessel.
 
-## **Boarding Party — Six Remaining Pirates**
+### **Boarding Party — Six Remaining Pirates**
 
 | Name                                                             | Age | Role                   | Personality                 |
 | ---------------------------------------------------------------- | --- | ---------------------- | --------------------------- |
@@ -158,7 +158,7 @@ The remaining ten pirates have distinct personalities, backgrounds, and motivati
 | [Gabriel Costa](Adventures/Dead-Reckoning/Pirates/Gabriel-Costa) | 40  | Cargo Specialist       | Practical, self-serving     |
 | [Silas Boone](Adventures/Dead-Reckoning/Pirates/Silas-Boone)     | 23  | Junior Pirate          | Inexperienced, nervous      |
 
-## **Scavenger Ship Crew — Four Pirates**
+### **Scavenger Ship Crew — Four Pirates**
 
 | Name                                                            | Age | Role                       | Personality            |
 | --------------------------------------------------------------- | --- | -------------------------- | ---------------------- |
@@ -167,7 +167,7 @@ The remaining ten pirates have distinct personalities, backgrounds, and motivati
 | [Harlan Webb](Adventures/Dead-Reckoning/Pirates/Harlan-Webb)    | 56  | Propulsion Engineer        | Gruff, disillusioned   |
 | [Amara Diallo](Adventures/Dead-Reckoning/Pirates/Amara-Diallo)  | 32  | Docking and Cargo Operator | Independent, pragmatic |
 
-# **5. Revised Three-Act Adventure**
+## **5. Revised Three-Act Adventure**
 
 The following changes incorporate the rotating habitation hub, extended voyage, and expanded cast into the original adventure.
 
@@ -179,7 +179,7 @@ The following changes incorporate the rotating habitation hub, extended voyage, 
 [Act-III](Adventures/Dead-Reckoning/Act-III)
 
 
-# **6. Replacement Player Characters**
+## **6. Replacement Player Characters**
 
 As this is a realistic JTTA adventure, characters may be killed or suffer wounds that prevent them from continuing.
 

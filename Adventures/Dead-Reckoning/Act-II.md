@@ -1,4 +1,4 @@
-## Act II – Resistance in the Dark
+# Act II – Resistance in the Dark
 
 **Primary Focus:** Exploration, stealth, investigation, technical challenges and combat.
 
@@ -9,7 +9,7 @@ The characters must move through the occupied ship, gather equipment, identify t
 This act is deliberately nonlinear. The characters may choose which objectives to pursue and in what order.
 
 
-### **Scene 1 – The Rotating Hub**
+## **Scene 1 – The Rotating Hub**
 
 The characters explore the habitation hub, moving between passenger cabins, crew quarters, service compartments, and the medical station.
 
@@ -49,7 +49,7 @@ Failure should not automatically end the characters' progress. Instead, introduc
 | 4   | A pirate patrol approaches a nearby access hatch.              |
 | 5   | The characters discover an abandoned equipment locker.         |
 | 6   | A maintenance terminal contains suspicious access records.     |
-### **Scene 2 – Crossing the Transfer Assembly**
+## **Scene 2 – Crossing the Transfer Assembly**
 
 The transition between the rotating habitation hub and the stationary spine introduces a new environmental challenge.
 
@@ -63,7 +63,7 @@ Gravity decreases as the characters move toward the rotational axis. Upon enteri
 |Assisting an injured person through the transfer|Athletics|Difficult|
 |Avoiding detection by pirates|Stealth|Moderate|
 |Diagnosing a fault in the hub's rotation system|Technology – Electrical|Difficult|
-#### **Gathering Resources**
+### **Gathering Resources**
 
 The characters have several potential objectives that can improve their chances of retaking the ship.
 
@@ -104,7 +104,7 @@ The pirates are preparing the valuable reactor components for transfer.
 Characters can discover the true purpose of the attack, delay cargo operations, or acquire evidence of Mercer's involvement.
 
 
-### **Scene 3 – Discovering the Betrayal**
+## **Scene 3 – Discovering the Betrayal**
 
 Several NPCs possess information that can help identify Mercer.
 
@@ -149,7 +149,7 @@ The characters must decide whether to trust him, arrest him, abandon him, or off
 
 [Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) is a coward rather than a hardened criminal. He is unlikely to fight unless cornered.
 
-### **Scene 4 – Retaking Engineering**
+## **Scene 4 – Retaking Engineering**
 
 Engineering is the first major stronghold the characters must overcome.
 
@@ -203,7 +203,7 @@ They gain control over propulsion readiness, local power distribution, engineeri
 
 However, the bridge still controls navigation and overall ship operations. Restarting the main drive while the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) remains docked is unsafe.
 
-### **Scene 5 – The Failing Habitation Hub**
+## **Scene 5 – The Failing Habitation Hub**
 
 After engineering is retaken, [Chief Engineer Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen) discovers that the ship's damaged power distribution system is affecting the habitation hub.
 
@@ -226,7 +226,7 @@ The loss of artificial gravity should occur gradually, giving characters time to
 
 This creates a problem that cannot be solved simply by defeating the pirates.
 
-#### **The Ship Emergency Clock**
+### **The Ship Emergency Clock**
 
 GM emergency tracker
 
@@ -279,7 +279,7 @@ Successful repairs may reverse a stage or prevent the clock from advancing.
 
 This is a narrative pacing mechanic rather than a precise simulation of spacecraft environmental systems.
 
-### **Ending Act II**
+## **Ending Act II**
 
 Once the characters have regained engineering or otherwise established meaningful resistance, [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) contacts them.
 

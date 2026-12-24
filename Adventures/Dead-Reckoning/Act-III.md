@@ -1,4 +1,4 @@
-## Act III – The Fight for the Bridge
+# Act III – The Fight for the Bridge
 
 **Primary Focus:** Negotiation, moral decisions, combat and emergency resolution.
 
@@ -8,7 +8,7 @@ The pirates are running out of time. Their cargo transfer has been delayed, thei
 
 The characters now have leverage.
 
-### **Scene 1 – Negotiating with Voss**
+## **Scene 1 – Negotiating with Voss**
 
 [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss) opens negotiations with the characters through the ship's communications system.
 
@@ -61,7 +61,7 @@ Several NPCs have strong opinions.
 
 These conflicting opinions should encourage discussion without taking decision-making away from the player characters.
 
-### **Scene 2 – The Pirate Mutiny**
+## **Scene 2 – The Pirate Mutiny**
 
 [Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler) overhears the negotiations and becomes furious.
 
@@ -77,7 +77,7 @@ Depending on earlier events, they may convince Voss to oppose Kessler, encourage
 
 If the characters have already defeated Kessler, this complication can be omitted.
 
-### **Scene 3 – Retaking the Bridge**
+## **Scene 3 – Retaking the Bridge**
 
 The bridge remains a microgravity environment throughout the adventure.
 
@@ -87,7 +87,7 @@ Their objectives are to rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfar
 
 The bridge contains Voss, two armed pirates, Captain Rourke, and the navigation officer. Kessler may also be present depending on previous events.
 
-#### **Encounter Objectives**
+### **Encounter Objectives**
 
 The characters should have several objectives beyond simply defeating the pirates.
 
@@ -103,7 +103,7 @@ The bridge's equipment provides obstacles and limited cover. Microgravity, wound
 If the pirates realize that they have lost control of engineering, cargo and the bridge, most will surrender rather than fight to the death.
 
 [Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler) is the most likely exception.
-### **Scene 4 – Thirty-Three Days from Callisto**
+## **Scene 4 – Thirty-Three Days from Callisto**
 
 Even after defeating the pirates, the characters remain far from their destination.
 

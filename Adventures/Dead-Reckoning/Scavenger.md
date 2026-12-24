@@ -4,7 +4,7 @@
 
 A converted asteroid mining and survey vessel commanded by Captain Mara Voss. Its exposed structural framework, weathered hull, external propellant tanks, and industrial equipment reflect its original commercial purpose.
 
-### **Proposed Ship Specifications**
+## **Proposed Ship Specifications**
 
 |Characteristic|Description|
 |---|---|

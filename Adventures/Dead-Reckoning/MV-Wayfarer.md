@@ -62,13 +62,11 @@ This configuration provides three distinct environments for the adventure:
 - **Microgravity Operations:** Movement and combat in the bridge, cargo holds, central spine and engineering.  
 - **Transition Zones:** Encounters involving movement between rotating and stationary sections of the ship.
 
-# **MV WayFarer – Rotating Habitation Hub**
-
 The central habitation hub is a cylindrical structure measuring approximately **64 meters in diameter and 42 meters in length**. It rotates independently of the ship's stationary central spine at approximately 3.35 revolutions per minute, providing artificial gravity of approximately 0.4g along its outermost deck.
 
 The hub is divided into four concentric habitation decks. Unlike a terrestrial building, the floors are arranged around the circumference of the cylinder, with the direction of gravity pointing outward from the rotational axis. Gravity decreases as individuals move toward the center of the hub.
 
-## **Habitation Hub Cross Section**
+#### **Habitation Hub Cross Section**
 
 1 – Passenger Habitation
 
@@ -91,7 +89,7 @@ Conceptual cross section. Room dimensions and deck spacing are not to scale.
 
 ![WayfarerHubDiagram2](Images/WayfarerHubDiagram2.png)
 
-# **Deck 1 – Passenger Habitation**
+#### **Deck 1 – Passenger Habitation**
 
 ![WayfarerHubDeck1Diagram](Images/WayfarerHubDeck1Diagram.png)
 The outermost deck provides the highest artificial gravity and contains the majority of the passenger accommodations. A continuous circular corridor connects the various residential compartments.
@@ -113,7 +111,7 @@ The WayFarer's accommodations were designed for practicality rather than luxury.
 
 **Maximum Passenger Capacity:** 48.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Passengers barricaded inside their cabins.
 - Personal belongings that can be used as improvised equipment.
@@ -121,7 +119,7 @@ The WayFarer's accommodations were designed for practicality rather than luxury.
 - Evidence of suspicious activity discovered in personal quarters.
 - Characters moving between residential compartments without attracting attention.
 
-# **Deck 2 – Common Facilities**
+#### **Deck 2 – Common Facilities**
 
 ![WayfarerHubDeck2Diagram](Images/WayfarerHubDeck2Diagram.png)
 This deck serves as the social center of the WayFarer. Passengers spend much of their waking time here during the lengthy voyage to Callisto.
@@ -143,7 +141,7 @@ This deck serves as the social center of the WayFarer. Passengers spend much of 
 
 The WayFarer does not employ a physician. The medical bay is normally maintained by [Elena Reyes](Adventures/Dead-Reckoning/Wayfarer-Crew/Elena-Reyes), who has basic emergency medical training. [Dr. Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor) has volunteered his services during the voyage.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - The characters are gathered here when the pirate attack begins.
 - The pirates establish a passenger detention area in the main common room.
@@ -152,7 +150,7 @@ The WayFarer does not employ a physician. The medical bay is normally maintained
 - [Marcus Hale](Adventures/Dead-Reckoning/Passengers/Marcus-Hale) helps maintain order among frightened passengers.
 - The galley and storage compartments provide opportunities for exploration and concealment.
 
-# **Deck 3 – Crew Habitation and Operations**
+#### **Deck 3 – Crew Habitation and Operations**
 
 ![WayfarerHubDeck3Diagram](Images/WayfarerHubDeck3Diagram.png)
 The inner habitation deck is restricted to authorized personnel. It contains crew accommodations, administrative facilities, and the systems responsible for operating the rotating hub.
@@ -177,7 +175,7 @@ Although the WayFarer currently operates with eleven crew members, this deck was
 |Crew Storage|2|Uniforms, personal equipment and general supplies.|
 |Emergency Equipment Room|1|Pressure suits, breathing equipment and rescue supplies.|
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - [First Officer Solberg](Adventures/Dead-Reckoning/Wayfarer-Crew/Ingrid-Solberg) is hiding in the crew accommodations.
 - Evidence of [Mercer's](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer) betrayal can be discovered in his office or cabin.
@@ -186,7 +184,7 @@ Although the WayFarer currently operates with eleven crew members, this deck was
 - Corporate correspondence reveals the company's history of ignoring maintenance requests.
 - Characters can investigate problems with the habitation hub's rotation system.
 
-# **Deck 4 – Maintenance and Utilities**
+#### **Deck 4 – Maintenance and Utilities**
 
 ![WayfarerHubDeck4Diagram](Images/WayfarerHubDeck4Diagram.png)
 The innermost deck is primarily dedicated to the equipment necessary to maintain a habitable environment within the rotating hub.
@@ -210,7 +208,7 @@ It is considerably noisier, warmer, and more cramped than the other decks. Passe
 | Maintenance Access Junctions | 4        | Entrances to the hub's maintenance passage network.                               |
 | Emergency Shelter            | 1        | Shielded compartment providing temporary protection during radiation emergencies. |
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - [Tessa Ward](Adventures/Dead-Reckoning/Wayfarer-Crew/Tessa-Ward) initially hides within the maintenance network.
 - Characters investigate and repair damaged environmental systems.
@@ -219,7 +217,7 @@ It is considerably noisier, warmer, and more cramped than the other decks. Passe
 - The characters may discover alternative routes between habitation decks.
 - Failures of the rotation-control and electrical systems contribute to the Ship Emergency Clock.
 
-# **Axial Transfer Assembly**
+### **Axial Transfer Assembly**
 
 The axial transfer assembly connects the rotating habitation hub to the nonrotating central spine.
 
@@ -245,7 +243,7 @@ The stationary transfer chamber provides access to both ends of the central spin
 - **Forward:** Bridge, navigation, communications and command systems.
 - **Aft:** Cargo holds, docking ports, engineering, reactor and propulsion systems.
 
-## **Habitation Hub Access Restrictions**
+### **Habitation Hub Access Restrictions**
 
 | Area                               | Passenger Access                   | Gravity  |
 | ---------------------------------- | ---------------------------------- | -------- |
@@ -256,7 +254,7 @@ The stationary transfer chamber provides access to both ends of the central spin
 | Axial Transfer Assembly            | Crew authorization required        | Near 0 g |
 | Stationary Central Spine           | Crew authorization required        | Near 0 g |
 
-# **Forward Command Section – Bridge**
+## **Forward Command Section – Bridge**
 
 The forward command section of the _MV WayFarer_ is located at the bow of the vessel, connected to the rotating habitation hub through the stationary central spine. It serves as the primary command, navigation, flight control, and communications center for the spacecraft.
 
@@ -264,7 +262,7 @@ Unlike the habitation hub, the forward command section does not rotate. Personne
 
 Designed more than three decades ago, the bridge is a mixture of original equipment, refurbished components, and newer systems retrofitted over the years. Several displays occasionally malfunction, and handwritten maintenance notes are attached to various consoles.
 
-## **Bridge Stations**
+### **Bridge Stations**
 
 | Station            | Primary Functions                                                                     | Assigned Officer                                                         |     |     |
 | ------------------ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | --- | --- |
@@ -277,7 +275,7 @@ Designed more than three decades ago, the bridge is a mixture of original equipm
 
 Due to the reduced crew complement, officers frequently operate multiple stations simultaneously.
 
-### **Command Station**
+#### **Command Station**
 
 Located near the center of the bridge, the captain's station provides access to an overview of all major spacecraft systems.
 
@@ -288,7 +286,7 @@ Located near the center of the bridge, the captain's station provides access to 
 - Access to voyage and incident logs.
 - Coordination with engineering and other departments.
 
-### **Operations Station**
+#### **Operations Station**
 
 Responsible for coordinating the ship's internal activities and monitoring the status of its compartments.
 
@@ -299,7 +297,7 @@ Responsible for coordinating the ship's internal activities and monitoring the s
 - Emergency evacuation coordination.
 - Habitation hub status monitoring.
 
-### **Flight Control Station**
+#### **Flight Control Station**
 
 Responsible for the physical movement and orientation of the spacecraft.
 
@@ -310,7 +308,7 @@ Responsible for the physical movement and orientation of the spacecraft.
 - Automated flight control.
 - Manual emergency flight operations.
 
-### **Navigation Station**
+#### **Navigation Station**
 
 Responsible for determining the spacecraft's position and calculating its trajectory.
 
@@ -321,7 +319,7 @@ Responsible for determining the spacecraft's position and calculating its trajec
 - Sensor interpretation.
 - Fuel and propellant consumption projections.
 
-### **Communications Station**
+#### **Communications Station**
 
 Responsible for communications between the WayFarer and other spacecraft, stations, settlements, and its shipping company.
 
@@ -332,7 +330,7 @@ Responsible for communications between the WayFarer and other spacecraft, statio
 - Communications records.
 - Automated distress beacon monitoring.
 
-### **Systems Monitoring Station**
+#### **Systems Monitoring Station**
 
 Provides a centralized overview of the spacecraft's operational condition.
 
@@ -346,7 +344,7 @@ Provides a centralized overview of the spacecraft's operational condition.
 
 Although the bridge can monitor and issue commands to most ship systems, physical repairs and certain safety-critical operations must be performed locally by engineering personnel.
 
-# **Forward Section Compartments**
+### **Forward Section Compartments**
 
 
 In addition to the main bridge, the forward command section contains several supporting compartments.
@@ -368,7 +366,7 @@ In addition to the main bridge, the forward command section contains several sup
 
 ![WayfarerBridgeDiagram](Images/WayfarerBridgeDiagram.png)
 
-## **Division of Ship Control**
+### **Division of Ship Control**
 
 The WayFarer's control systems are divided between three principal control centers.
 
@@ -389,13 +387,13 @@ This division ensures that control of the bridge does not necessarily constitute
 
 Engineering retains independent safety controls over the reactor and propulsion systems, while the habitation hub can maintain essential environmental functions independently of the bridge.
 
-# **During the Pirate Takeover**
+## **During the Pirate Takeover**
 
 [Captain Voss](Adventures/Dead-Reckoning/Pirates/Mara-Voss), [Darius Holt](Adventures/Dead-Reckoning/Pirates/Darius-Holt), and [Irina Volkov](Adventures/Dead-Reckoning/Pirates/Irina-Volkov) occupy the bridge. [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and Navigation Officer [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta) are held captive.
 
 The pirates have acquired control over navigation, external communications, flight commands, and shipwide announcements. However, their authority over other systems depends upon the cooperation of the pirates occupying engineering and the functionality of the ship's deteriorating equipment.
 
-## **Potential Adventure Objectives**
+### **Potential Adventure Objectives**
 
 - Rescue [Captain Rourke](Adventures/Dead-Reckoning/Wayfarer-Crew/Daniel-Rourke) and [Arjun Mehta](Adventures/Dead-Reckoning/Wayfarer-Crew/Arjun-Mehta).
 - Restore external communications.
@@ -408,7 +406,7 @@ The pirates have acquired control over navigation, external communications, flig
 
 The bridge should represent the final major objective of the adventure, where combat, negotiation, technical expertise, and leadership can all contribute to the characters' success.
 
-# **MV WayFarer – Aft Engineering and Cargo Section**
+## **MV WayFarer – Aft Engineering and Cargo Section**
 
 The aft section of the _MV WayFarer_ contains the spacecraft's cargo facilities, docking ports, engineering compartments, reactor, and propulsion systems. It is connected to the rotating habitation hub through the stationary central spine.
 
@@ -416,7 +414,7 @@ Unlike the habitation hub, the aft section does not rotate. Personnel operate in
 
 The aft section is strictly restricted to authorized crew members. It is the least comfortable portion of the spacecraft, characterized by exposed conduits, industrial machinery, cramped maintenance passages, mechanical vibrations, and decades of accumulated repairs.
 
-## **Aft Section Configuration**
+### **Aft Section Configuration**
 
 The aft section is divided into five principal zones, arranged along the ship's longitudinal axis.
 
@@ -430,14 +428,14 @@ The aft section is divided into five principal zones, arranged along the ship's 
 |A4 – Reactor|Power generation, radiation protection and thermal management|Microgravity|
 |A5 – Propulsion|Main drive, maneuvering systems and propellant storage|Microgravity|
 
-# **Section A1 – Aft Transfer**
+#### **Section A1 – Aft Transfer**
 
 The aft transfer section provides the primary connection between the rotating habitation hub and the rest of the aft spacecraft. It acts as a personnel transit area, equipment storage location, and emergency isolation point.
 
 Crew members report here before proceeding to their assigned workstations.
 
 ![WayfarerAftTransferDiagram](Images/WayfarerAftTransferDiagram.png)
-## **Compartments**
+##### **Compartments**
 
 |Room|Quantity|Description|
 |---|---|---|
@@ -450,7 +448,7 @@ Crew members report here before proceeding to their assigned workstations.
 |Maintenance Access Junction|1|Connects the central spine to secondary maintenance passages.|
 |Emergency Isolation Bulkhead|1|Separates the habitation hub from the aft section during emergencies.|
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Characters adjusting to movement in microgravity.
 - Rescuing stranded or injured crew members.
@@ -458,32 +456,32 @@ Crew members report here before proceeding to their assigned workstations.
 - Recovering emergency equipment.
 - Encountering malfunctioning access mechanisms.
 
-# **Section A2 – Cargo and Docking**
+#### **Section A2 – Cargo and Docking**
 
 The cargo section occupies the largest portion of the aft spacecraft. It consists of multiple pressurized cargo holds, external freight attachment points, docking facilities, and equipment used for loading and transferring cargo.
 
 The WayFarer has a rated cargo capacity of approximately 1,800 metric tons, subject to cargo density, volume, propulsion requirements, and structural loading limits.
 
 ![WayfarerAftCargoDiagram](Images/WayfarerAftCargoDiagram.png)
-## **Compartments**
+##### **Compartments**
 
-|Room|Quantity|Description|
-|---|---|---|
-|Main Cargo Hold|1|Large compartment for standardized cargo containers and industrial equipment.|
-|Secondary Cargo Hold|1|Storage for smaller shipments, spare machinery and commercial supplies.|
-|Secure Cargo Vault|1|Restricted compartment containing valuable or sensitive shipments.|
-|Refrigerated Cargo Hold|1|Temperature-controlled storage for medical supplies, food and biological materials.|
-|Hazardous Materials Storage|1|Isolated storage for regulated industrial materials.|
-|Cargo Control Station|1|Monitors cargo manifests, loading equipment and freight movement.|
-|Cargo Handling Workshop|1|Repairs and maintains freight handling equipment.|
-|Cargo Equipment Storage|1|Restraints, lifting equipment, portable tools and replacement components.|
-|Port Docking Chamber|1|Primary spacecraft docking interface.|
-|Starboard Docking Chamber|1|Secondary spacecraft docking interface.|
-|Docking Control Room|1|Monitors docking operations, alignment and pressure equalization.|
-|External Maintenance Airlock|1|Provides suited access to the ship's exterior.|
-|External Cargo Racks|4|Unpressurized mounting points for bulk industrial cargo.|
+| Room                         | Quantity | Description                                                                         |
+| ---------------------------- | -------- | ----------------------------------------------------------------------------------- |
+| Main Cargo Hold              | 1        | Large compartment for standardized cargo containers and industrial equipment.       |
+| Secondary Cargo Hold         | 1        | Storage for smaller shipments, spare machinery and commercial supplies.             |
+| Secure Cargo Vault           | 1        | Restricted compartment containing valuable or sensitive shipments.                  |
+| Refrigerated Cargo Hold      | 1        | Temperature-controlled storage for medical supplies, food and biological materials. |
+| Hazardous Materials Storage  | 1        | Isolated storage for regulated industrial materials.                                |
+| Cargo Control Station        | 1        | Monitors cargo manifests, loading equipment and freight movement.                   |
+| Cargo Handling Workshop      | 1        | Repairs and maintains freight handling equipment.                                   |
+| Cargo Equipment Storage      | 1        | Restraints, lifting equipment, portable tools and replacement components.           |
+| Port Docking Chamber         | 1        | Primary spacecraft docking interface.                                               |
+| Starboard Docking Chamber    | 1        | Secondary spacecraft docking interface.                                             |
+| Docking Control Room         | 1        | Monitors docking operations, alignment and pressure equalization.                   |
+| External Maintenance Airlock | 1        | Provides suited access to the ship's exterior.                                      |
+| External Cargo Racks         | 4        | Unpressurized mounting points for bulk industrial cargo.                            |
 
-## **Cargo Handling Equipment**
+##### **Cargo Handling Equipment**
 
 Because the cargo section operates in microgravity, freight can be moved without conventional lifting machinery. However, heavy cargo retains its full inertial mass and can be extremely dangerous if improperly controlled.
 
@@ -497,7 +495,7 @@ Equipment includes:
 - Cargo monitoring cameras.
 - Remote-controlled inspection drones.
 
-## **Docking Chambers**
+##### **Docking Chambers**
 
 The port and starboard docking chambers are designed to accommodate visiting shuttles, service vessels, and other compatible spacecraft.
 
@@ -505,7 +503,7 @@ Each chamber contains pressure monitoring equipment, communications terminals, e
 
 The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) is attached to the port docking interface during the adventure.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Discovering the true value of the targeted cargo.
 - Investigating altered cargo manifests.
@@ -515,7 +513,7 @@ The [_Scavenger_](Adventures/Dead-Reckoning/Scavenger) is attached to the port
 - Recovering stolen property.
 - Preventing the loss of essential medical supplies.
 
-# **Section A3 – Engineering**
+#### **Section A3 – Engineering**
 
 
 Engineering is responsible for maintaining the WayFarer's propulsion equipment, electrical distribution, thermal regulation, mechanical systems, and the supporting equipment required for spacecraft operation.
@@ -527,7 +525,7 @@ Decades of modifications have transformed the engineering section into a complic
 Many systems require frequent manual intervention to remain operational.
 
 ![WayfarerAftEngineeringDiagram](Images/WayfarerAftEngineeringDiagram.png)
-## **Compartments**
+##### **Compartments**
 
 |Room|Quantity|Description|
 |---|---|---|
@@ -547,7 +545,7 @@ Many systems require frequent manual intervention to remain operational.
 |Emergency Equipment Locker|2|Protective clothing, breathing equipment and first-aid supplies.|
 |Maintenance Access Junctions|3|Entrances to secondary utility and service passages.|
 
-## **Engineering Control Stations**
+##### **Engineering Control Stations**
 
 | Station                              | Primary Functions                                                  | Assigned Crew Member                                                     |
 | ------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------------ |
@@ -559,7 +557,7 @@ Many systems require frequent manual intervention to remain operational.
 | Reactor Monitoring                   | Reactor output, operating temperatures and safety status.          | [Malik Adeyemi](Adventures/Dead-Reckoning/Wayfarer-Crew/Malik-Adeyemi)   |
 
 
-## **Common Engineering Problems**
+##### **Common Engineering Problems**
 
 |D6|Existing Problem|
 |---|---|
@@ -572,7 +570,7 @@ Many systems require frequent manual intervention to remain operational.
 
 These problems existed before the pirate attack and help explain why the situation deteriorates so rapidly afterward.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Rescuing [Chen](Adventures/Dead-Reckoning/Wayfarer-Crew/Naomi-Chen), [Sokolov](Adventures/Dead-Reckoning/Wayfarer-Crew/Viktor-Sokolov), and [Adeyemi](Adventures/Dead-Reckoning/Wayfarer-Crew/Malik-Adeyemi).
 - Negotiating with [Jonah Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers).
@@ -581,7 +579,7 @@ These problems existed before the pirate attack and help explain why the situati
 - Stabilizing electrical and thermal management systems.
 - Coordinating repairs with the habitation hub.
 
-# **Section A4 – Reactor and Thermal Management**
+#### **Section A4 – Reactor and Thermal Management**
 
 The WayFarer's nuclear reactor provides electrical power for propulsion, environmental systems, habitation equipment, communications, and other spacecraft functions.
 
@@ -590,7 +588,7 @@ The reactor is located aft of the engineering section to maximize its separation
 Most reactor equipment is remotely monitored. Personnel access is restricted during power generation, with maintenance undertaken according to established safety procedures.
 
 ![WayfarerAftReactorDiagram](Images/WayfarerAftReactorDiagram.png)
-## **Compartments and Equipment**
+##### **Compartments and Equipment**
 
 |Room or System|Quantity|Description|
 |---|---|---|
@@ -607,7 +605,7 @@ Most reactor equipment is remotely monitored. Personnel access is restricted dur
 |Shielded Maintenance Chamber|1|Provides controlled access during approved maintenance operations.|
 |External Radiator Arrays|4|Reject waste heat into space.|
 
-## **Environmental Hazards**
+##### **Environmental Hazards**
 
 |Hazard|Potential Consequences|
 |---|---|
@@ -620,7 +618,7 @@ Most reactor equipment is remotely monitored. Personnel access is restricted dur
 
 A reactor shutdown does not eliminate the need for cooling. Residual heat must still be managed, making the condition of emergency systems particularly important.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Diagnosing reactor-related alarms.
 - Recovering critical monitoring information.
@@ -631,14 +629,14 @@ A reactor shutdown does not eliminate the need for cooling. Residual heat must s
 
 The reactor itself should not be a conventional combat encounter location. Its dangers arise primarily from mechanical failures, environmental conditions, and the consequences of electrical power loss.
 
-# **Section A5 – Propulsion and Maneuvering**
+#### **Section A5 – Propulsion and Maneuvering**
 
 The propulsion section occupies the rearmost portion of the spacecraft. It consists primarily of unpressurized machinery, external propellant tanks, power transmission equipment, and the main nuclear-electric propulsion assembly.
 
 Only a small number of compartments are pressurized for personnel access.
 
 ![WayfarerAftPropulsionDiagram](Images/WayfarerAftPropulsionDiagram.png)
-## **Compartments and Equipment**
+##### **Compartments and Equipment**
 
 | Room or System                  | Quantity | Description                                                       |
 | ------------------------------- | -------- | ----------------------------------------------------------------- |
@@ -653,7 +651,7 @@ Only a small number of compartments are pressurized for personnel access.
 | External Inspection Points      | 4        | Access locations for maintenance personnel and inspection drones. |
 | Emergency Maintenance Airlock   | 1        | Allows suited personnel to access external machinery.             |
 
-### **Propulsion Modes**
+##### **Propulsion Modes**
 
 |Mode|Description|
 |---|---|
@@ -666,7 +664,7 @@ Only a small number of compartments are pressurized for personnel access.
 
 The WayFarer's nuclear-electric propulsion system is designed for sustained, efficient acceleration rather than rapid maneuverability.
 
-### **Adventure Opportunities**
+##### **Adventure Opportunities**
 
 - Assessing whether the propulsion system can be restored.
 - Recovering malfunctioning monitoring equipment.
@@ -674,7 +672,7 @@ The WayFarer's nuclear-electric propulsion system is designed for sustained, eff
 - Conducting external maintenance in pressure suits.
 - Determining whether the ship can continue to Callisto.
 
-# **Aft Section Personnel**
+#### **Aft Section Personnel**
 
 | Crew Member                                                              | Primary Work Location                          |
 | ------------------------------------------------------------------------ | ---------------------------------------------- |
@@ -685,7 +683,7 @@ The WayFarer's nuclear-electric propulsion system is designed for sustained, eff
 | [Elias Mercer](Adventures/Dead-Reckoning/Wayfarer-Crew/Elias-Mercer)     | Cargo Control and Logistics                    |
 | [Koa Tanielu](Adventures/Dead-Reckoning/Wayfarer-Crew/Koa-Tanielu)       | Cargo Holds and Docking Chambers               |
 
-# **Major Ship Systems**
+## **Major Ship Systems**
 
 The following systems connect the various sections of the WayFarer and provide opportunities for technical challenges throughout the adventure.
 

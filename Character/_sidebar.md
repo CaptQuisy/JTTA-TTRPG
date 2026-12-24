@@ -31,7 +31,7 @@
   - [Start Here](CharacterCreator/README.md)
 
 - **Adventures**
-  - [WW2 D-Day Broken Causeway](Adventures/WW2/BrokenCausewaySummary.md)
+  - [Adventure Summary](Adventures/Adventure-Summary.md)
   - [QuickStart](Adventures/JTTA_QuickStart.md)
     
 - **Additional Information**

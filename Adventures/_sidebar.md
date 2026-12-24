@@ -2,9 +2,9 @@
   - [Welcome to Journey Through The Ages](01.0-Welcome-to-Journey-Through-The-Ages.md)
    
 - **Adventures**
+  - [Adventure Summary](Adventures/Adventure-Summary.md)
   - [Broken Causeway Summary](Adventures/WW2/BrokenCausewaySummary.md)
-  - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
-  - [Dead Reckoning](Adventures/Dead-Reckoning/Dead-Reckoning.md)
+  - [Dead Reckoning Summary](Adventures/Dead-Reckoning/Dead-Reckoning-Summary.md)
   - [QuickStart](../JTTA_QuickStart.md)
 
 - **Rules Reference**

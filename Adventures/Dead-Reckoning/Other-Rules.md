@@ -132,39 +132,17 @@ The GM should emphasize the consequences of violence without making every missed
 
 ## **Pirate Alert Level**
 
-```ttrpg-clock
-{
-  "id": "clock-5afca6e8-7be1-4de9-91f2-a1469d65f6d4",
-  "title": "Pirate Alert Level",
-  "stages": [
-    {
-      "title": "Unaware",
-      "description": "Pirates believe the ship is secure and follow their normal assignments."
-    },
-    {
-      "title": "Suspicious",
-      "description": "Pirates investigate missing personnel and unusual activity."
-    },
-    {
-      "title": "Alerted",
-      "description": "Pirates increase patrols and guard important access points."
-    },
-    {
-      "title": "Hostile",
-      "description": "Pirates actively search for the characters and restrict passenger movement."
-    },
-    {
-      "title": "Desperate",
-      "description": "Pirates threaten hostages, negotiate surrender or attempt to escape."
-    }
-  ]
-}
-```
-
 The Pirate Alert Level represents the pirates' awareness of resistance aboard the [_MV WayFarer_](Adventures/Dead-Reckoning/MV-Wayfarer). As the characters explore the spacecraft, gather information, and attempt to regain control, their actions may cause the pirates to become increasingly suspicious or aggressive.
 
 The Pirate Alert Level begins at its lowest stage following the initial capture of the spacecraft.
 
+##### 5 Stages
+
+- Stage 1: Unaware - Pirates believe the ship is secure and follow their normal assignments.
+- Stage 2: Suspicious - Pirates investigate missing personnel and unusual activity.
+- Stage 3: Alerted - Pirates increase patrols and guard important access points.
+- Stage 4: Hostile - Pirates actively search for the characters and restrict passenger movement.
+- Stage 5: Desperate - Pirates threaten hostages, negotiate surrender or attempt to escape.
 ### **Increasing the Alert Level**
 
 The GM should advance the Pirate Alert Clock when an event occurs that gives the pirates reason to suspect or confirm organized resistance.

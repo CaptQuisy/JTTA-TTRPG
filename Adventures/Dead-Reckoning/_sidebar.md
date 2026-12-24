@@ -9,6 +9,7 @@
   - [Act II](Adventures/Dead-Reckoning/Act-II.md)
   - [Act III](Adventures/Dead-Reckoning/Act-III.md)
   - [Wayfarer](Adventures/Dead-Reckoning/MV-Wayfarer.md)
+  - [Scavenger](Adventures/Dead-Reckoning/Scavenger.md)
   
 - **Rules Reference**
   - [Character Creation](Character/02.0-Character-Creation.md)

@@ -63,45 +63,197 @@ Gravity decreases as the characters move toward the rotational axis. Upon enteri
 |Assisting an injured person through the transfer|Athletics|Difficult|
 |Avoiding detection by pirates|Stealth|Moderate|
 |Diagnosing a fault in the hub's rotation system|Technology – Electrical|Difficult|
-### **Gathering Resources**
+## **Gathering Resources**
 
 The characters have several potential objectives that can improve their chances of retaking the ship.
 
 
-**Objective A – The Security Locker**
+### Objective A – The Security Locker
 
-==<Deck 2>==
+< Hub Deck 3>
 
 Contains two security sidearms, protective vests, restraints, flashlights and emergency communication equipment.
 
 The locker is electronically secured. Tessa knows its location but does not have authorization to open it.
 
 
-**Objective B – The Medical Bay**
+### Objective B – The Medical Bay
 
-==<Deck 2>==
+< Hub Deck 2>
 
 [Dr. Okafor](Adventures/Dead-Reckoning/Passengers/Samuel-Okafor) is treating wounded passengers and crew. He can provide medical equipment and treat the characters' injuries.
 
 An injured pirate is also receiving treatment. How the characters treat this prisoner may influence later negotiations.
 
 
-**Objective C – Environmental Controls**
+### Objective C – Environmental Controls
 
-==<Deck 4>==
+< Hub Deck 4>
 
 Characters can restore damaged environmental systems, monitor conditions throughout the ship, and access local maintenance controls.
 
 Restoring these systems provides additional time before the developing emergency becomes critical.
 
 
-**Objective D – The Cargo Hold**
+### Objective D – The Cargo Hold
 
-==<Deck 5>==
+< A2 - Cargo Hold>
 
 The pirates are preparing the valuable reactor components for transfer.
 
 Characters can discover the true purpose of the attack, delay cargo operations, or acquire evidence of Mercer's involvement.
+
+
+### Objective E – The First Officer
+
+< Hub Deck 3 >
+
+First Officer Ingrid Solberg has evaded capture and is hiding in the crew quarters. She possesses command authorization, extensive knowledge of the spacecraft, and information concerning the initial boarding.
+
+Locating and protecting Solberg provides the characters with an experienced ally who can help coordinate efforts to regain control of the spacecraft.
+
+### Objective F – The Passenger Common Room
+
+< Hub Deck 2 >
+
+Elena Reyes is attempting to maintain order among increasingly frightened passengers. Several passengers are demanding that everyone cooperate with the pirates, while others are advocating resistance.
+
+Characters can calm the passengers, recruit capable volunteers, organize assistance for the wounded, or prevent a confrontation that might increase the Pirate Alert Level.
+
+### Objective G – The Communications Station
+
+< Forward Section – Communications and Systems >
+
+The pirates have restricted external communications, preventing the transmission of a distress signal.
+
+Characters can attempt to restore communications, contact Valhalla Station, or establish contact with nearby spacecraft. Due to interplanetary distances, outside assistance may not arrive in time to resolve the immediate crisis.
+
+### Objective H – The Captain's Ready Room
+
+< Forward Section >
+
+The captain's personal workstation contains maintenance reports, corporate correspondence, cargo documentation, and records of recent crew complaints.
+
+An investigation reveals the extent of the WayFarer's neglected maintenance and may uncover discrepancies involving Mercer's authorization of cargo movements.
+
+### Objective I – Emergency Equipment
+
+< A1 – Aft Transfer >
+
+The pressure suit room and emergency supply room contain pressure suits, portable oxygen supplies, rescue equipment, and emergency communication devices.
+
+Recovering this equipment allows characters to better respond to decompression emergencies and explore otherwise inaccessible areas of the spacecraft.
+
+### Objective J – The Missing Cargo Technician
+
+< A2 – Cargo Equipment Storage >
+
+Koa Tanielu was injured while resisting the boarding party and has concealed himself among stored cargo equipment.
+
+If rescued and treated, Koa can provide information about the pirates, docking operations, and cargo handling equipment. He also witnessed suspicious interactions between Mercer and the boarding party.
+
+### Objective K – The Docking Control Room
+
+< A2 – Cargo and Docking >
+
+The pirate spacecraft _Scavenger_ remains attached to the WayFarer's port docking interface.
+
+Characters who regain access to docking control can monitor the status of both spacecraft, communicate with the Scavenger, and influence the pirates' departure arrangements.
+
+Control of this compartment may provide significant leverage during negotiations with Captain Voss.
+
+### Objective L – The Engineering Workshop
+
+< A3 – Engineering >
+
+The mechanical workshop and engineering stores contain replacement components, diagnostic equipment, portable tools, and maintenance supplies.
+
+Characters can recover equipment needed to repair damaged systems elsewhere aboard the spacecraft. Tessa can help identify the appropriate supplies and explain which repairs should receive priority.
+
+Completing this objective may provide bonus dice to subsequent Technology checks when the recovered equipment is relevant.
+
+### Objective M – The Emergency Power Supply
+
+< A3 – Engineering >
+
+The WayFarer's emergency power systems are deteriorating under the strain of the developing crisis. Several essential systems are operating intermittently.
+
+Characters can diagnose the problems and restore reliable backup power to emergency lighting, communications, environmental controls, and other essential equipment.
+
+Successful repairs may reduce or delay advancement of the Ship Emergency Clock.
+
+### Objective N – The Pirate Engineer
+
+< A3 – Engineering >
+
+Jonah Vickers has discovered that the WayFarer is in considerably worse mechanical condition than the pirates anticipated. He is increasingly concerned that the operation may result in catastrophic equipment failure.
+
+Characters may persuade Vickers to cooperate, share technical information, assist with emergency repairs, or influence Captain Voss to reconsider the operation.
+
+Winning his cooperation could create divisions within the pirate crew and open additional opportunities for negotiation.
+
+### Objective O – Reactor Monitoring
+
+< A4 – Reactor and Thermal Management >
+
+The independent reactor monitoring station continues to provide information about the condition of the ship's power generation and thermal management systems.
+
+Characters can identify emerging problems, assess the seriousness of the emergency, and determine which systems require immediate attention.
+
+Discovering the severity of the situation may provide compelling evidence that cooperation is necessary for the survival of both the passengers and the pirates.
+
+### Objective P – Propulsion Assessment
+
+< A5 – Propulsion and Maneuvering >
+
+The propulsion service compartment contains independent diagnostic equipment for monitoring the condition of the main propulsion and maneuvering systems.
+
+Characters can assess damage, identify equipment requiring repairs, and determine whether the WayFarer remains capable of safely continuing its journey to Callisto.
+
+This information may become essential after control of the spacecraft has been restored.
+
+### Objective Q – The Captured Engineers
+
+< A3 – Main Engineering Control Room >
+
+Naomi Chen, Viktor Sokolov, and Malik Adeyemi are being held under pirate supervision.
+
+Rescuing the engineers restores access to the crew members most qualified to stabilize the spacecraft. Their knowledge and experience may be essential in resolving the later stages of the Ship Emergency Clock.
+
+### Objective R – The Bridge
+
+< Forward Section – Deck F1 >
+
+Captain Daniel Rourke and Arjun Mehta remain captive aboard the bridge, where Captain Voss directs the pirate operation.
+
+Characters may confront Voss, negotiate the release of the captives, present evidence of the developing emergency, or attempt to regain command of the spacecraft.
+
+Restoring control of the bridge is one of the primary objectives necessary to bring the adventure to a successful conclusion.
+
+## **Objective Summary**
+
+| Objective                     | Location          | Primary Skills                    |
+| ----------------------------- | ----------------- | --------------------------------- |
+| A - The Security Locker       | Hub Deck 3        | Technology, Finesse               |
+| B – The Medical Bay           | Hub Deck 2        | Influence                         |
+| C – Environmental Controls    | Hub Deck 4        | Technology                        |
+| D – The Cargo Hold            | A2 - Cargo Hold   | Investigation, Combat Skills      |
+| E – The First Officer         | Hub Deck 3        | Perception, Stealth               |
+| F – The Passenger Common Room | Hub Deck 2        | Influence                         |
+| G – Communications Station    | Forward Section   | Technology                        |
+| H – Captain's Ready Room      | Forward Section   | Investigation                     |
+| I – Emergency Equipment       | A1 – Aft Transfer | Investigation, Technology         |
+| J – Missing Cargo Technician  | A2 – Cargo        | Perception, Medicine              |
+| K – Docking Control Room      | A2 – Cargo        | Technology, Influence             |
+| L – Engineering Workshop      | A3 – Engineering  | Investigation, Technology         |
+| M – Emergency Power Supply    | A3 – Engineering  | Technology                        |
+| N – Pirate Engineer           | A3 – Engineering  | Influence, Technology             |
+| O – Reactor Monitoring        | A4 – Reactor      | Science, Technology               |
+| P – Propulsion Assessment     | A5 – Propulsion   | Technology                        |
+| Q – Captured Engineers        | A3 – Engineering  | Stealth, Influence, Combat Skills |
+| R – The Bridge                | Forward Section   | Command, Influence, Combat Skills |
+
+**GM Guidance:** Treat these objectives as a collection of opportunities rather than a predetermined sequence of encounters. Some objectives provide equipment, others provide allies or information, and several directly influence the Ship Emergency Level or Pirate Alert Level. The characters must decide which objectives are worth pursuing given the limited time available.
 
 
 ## **Scene 3 – Discovering the Betrayal**
@@ -230,7 +382,40 @@ This creates a problem that cannot be solved simply by defeating the pirates.
 
 GM emergency tracker
 
-##### **Stage** **1** **of 6**
+```ttrpg-clock
+{
+  "id": "clock-9bb74783-340f-4c88-9aad-3d838f0e1d6b",
+  "title": "Ship Emergency Level",
+  "stages": [
+    {
+      "title": "Operational",
+      "description": "The ship is functioning on backup systems."
+    },
+    {
+      "title": "System Warnings",
+      "description": "Lighting flickers and nonessential equipment shuts down."
+    },
+    {
+      "title": "Power Shortages",
+      "description": "Some doors, terminals and ventilation systems become unreliable."
+    },
+    {
+      "title": "Environmental Failure",
+      "description": "Temperatures rise and localized air quality deteriorates."
+    },
+    {
+      "title": "Critical Conditions",
+      "description": "Several compartments become unsafe. Emergency evacuation is considered."
+    },
+    {
+      "title": "System Collapse",
+      "description": "The ship loses essential services. Immediate rescue or evacuation is required."
+    }
+  ]
+}
+```
+
+##### **6 Stages**
 
 - Stage 1: Operational - The ship is functioning on backup systems.
 - Stage 2: System Warnings - Lighting flickers and nonessential equipment shuts down.

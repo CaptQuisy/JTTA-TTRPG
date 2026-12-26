@@ -3,7 +3,7 @@
 
 ## **Journeys Through the Ages – Near-Future Space Adventure**
 
-A Near-Future Space Adventure (Change)
+A Near-Future Space Adventure
 
 | Adventure Information | Details                                         |
 | --------------------- | ----------------------------------------------- |
@@ -136,7 +136,7 @@ The pirates' vessel, the [_Scavenger_](Adventures/Dead-Reckoning/Scavenger), is
 
 [ Boarding Commander Rafe Kessler](Adventures/Dead-Reckoning/Pirates/Rafe-Kessler)
 
-[Engineer Jonah Vickers](Adventures/Dead-Reckoning//Jonah-Vickers)
+[Engineer Jonah Vickers](Adventures/Dead-Reckoning/Pirates/Jonah-Vickers)
 
 ### **The Scavenger — Pirate Crew**
 
